@@ -1,0 +1,186 @@
+{
+  "draw_number": 4981,
+  "draw_date": "2026-11-28",
+  "evaluated_at": "2026-12-04T17:31:45.138760+00:00",
+  "results": [
+    {
+      "game_number": 1,
+      "home_team": "Ipswich",
+      "away_team": "Aston Villa",
+      "our_prediction": [
+        "X",
+        "2"
+      ],
+      "selection_type": "double",
+      "actual_result": "X",
+      "correct": true,
+      "confidence": 0.6,
+      "post_mortem": ""
+    },
+    {
+      "game_number": 2,
+      "home_team": "Manchester United",
+      "away_team": "Brentford",
+      "our_prediction": [
+        "X",
+        "1"
+      ],
+      "selection_type": "double",
+      "actual_result": "2",
+      "correct": false,
+      "confidence": 0.6,
+      "post_mortem": "Predicted X/1 (double, conf=0.60) but result was 2. IGNORED RISKS: Risk flags were noted but not weighted enough: DROPPED [1]: Man Utd 19th with worst home record in league, depleted squad, 48hr turnaround after European away trip; United's season xPts (13) vs actual Pts (8) — marginally unlucky but defence genuinely porous. WRONG DROPOUT: The dropped outcome (2) was the actual result. Market or form signals may have been misleading."
+    },
+    {
+      "game_number": 3,
+      "home_team": "Leeds",
+      "away_team": "Coventry",
+      "our_prediction": [
+        "1"
+      ],
+      "selection_type": "single",
+      "actual_result": "1",
+      "correct": true,
+      "confidence": 0.85,
+      "post_mortem": ""
+    },
+    {
+      "game_number": 4,
+      "home_team": "Birmingham",
+      "away_team": "Bolton",
+      "our_prediction": [
+        "1"
+      ],
+      "selection_type": "single",
+      "actual_result": "2",
+      "correct": false,
+      "confidence": 0.85,
+      "post_mortem": "Predicted 1 (single, conf=0.85) but result was 2. OVERCONFIDENCE: High-confidence single failed. Were multiple independent signals truly aligned, or were they correlated? IGNORED RISKS: Risk flags were noted but not weighted enough: DROPPED [2]: Bolton missing 5 first-team players, DOWN-FORM, 19th in table, 0 wins in last 5; Birmingham slight season overperformance (32pts vs xPts 28) — marginal regression risk, not enough to undermine confidence."
+    },
+    {
+      "game_number": 5,
+      "home_team": "Derby",
+      "away_team": "Watford",
+      "our_prediction": [
+        "X",
+        "1"
+      ],
+      "selection_type": "double",
+      "actual_result": "X",
+      "correct": true,
+      "confidence": 0.57,
+      "post_mortem": ""
+    },
+    {
+      "game_number": 6,
+      "home_team": "Millwall",
+      "away_team": "Burnley",
+      "our_prediction": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "actual_result": "2",
+      "correct": false,
+      "confidence": 0.63,
+      "post_mortem": "Predicted 1/X (double, conf=0.63) but result was 2. IGNORED RISKS: Risk flags were noted but not weighted enough: DROPPED [2]: Burnley missing Roberts (SUSPENDED) plus Mejbri/Satpaev, away record poor, in relegation zone; Millwall's season overperformance in reverse (Pts 18 vs xPts 25) — their actual xG has been consistently above results, suggesting bad luck rather than quality gap. WRONG DROPOUT: The dropped outcome (2) was the actual result. Market or form signals may have been misleading."
+    },
+    {
+      "game_number": 7,
+      "home_team": "West Bromwich",
+      "away_team": "Bristol City",
+      "our_prediction": [
+        "1"
+      ],
+      "selection_type": "single",
+      "actual_result": "1",
+      "correct": true,
+      "confidence": 0.7,
+      "post_mortem": ""
+    },
+    {
+      "game_number": 8,
+      "home_team": "Queens Park Rangers",
+      "away_team": "Sheffield U",
+      "our_prediction": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "actual_result": "X",
+      "correct": true,
+      "confidence": 0.63,
+      "post_mortem": ""
+    },
+    {
+      "game_number": 9,
+      "home_team": "West Ham",
+      "away_team": "Stoke",
+      "our_prediction": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "actual_result": "1",
+      "correct": true,
+      "confidence": 0.58,
+      "post_mortem": ""
+    },
+    {
+      "game_number": 10,
+      "home_team": "Wrexham",
+      "away_team": "Portsmouth",
+      "our_prediction": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "actual_result": "1",
+      "correct": true,
+      "confidence": 0.65,
+      "post_mortem": ""
+    },
+    {
+      "game_number": 11,
+      "home_team": "Luton",
+      "away_team": "Oxford",
+      "our_prediction": [
+        "1"
+      ],
+      "selection_type": "single",
+      "actual_result": "X",
+      "correct": false,
+      "confidence": 0.72,
+      "post_mortem": "Predicted 1 (single, conf=0.72) but result was X. IGNORED RISKS: Risk flags were noted but not weighted enough: DROPPED [2]: Oxford's away record W3 D2 L1 is decent but their overperformance regression risk and fatigue make a road win the weakest probability outcome; Oxford's raw xGF (2.17 last 5) suggests genuine quality — if regression bites and Luton underperform, a draw is live. DRAW MISSED: Draws are underrated when teams are closely matched. Check if league position differential was <5 and odds were tight."
+    },
+    {
+      "game_number": 12,
+      "home_team": "Sheffield W",
+      "away_team": "Reading",
+      "our_prediction": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "actual_result": "2",
+      "correct": false,
+      "confidence": 0.6,
+      "post_mortem": "Predicted 1/X (double, conf=0.60) but result was 2. IGNORED RISKS: Risk flags were noted but not weighted enough: DROPPED [2]: Reading's away record W1 D3 L4 is a persistent pattern; their underlying quality hasn't translated to road wins despite strong home xG numbers; Sheffield W slight overperformance (27pts vs xPts 23) — regression could flatter Reading's chances. WRONG DROPOUT: The dropped outcome (2) was the actual result. Market or form signals may have been misleading."
+    },
+    {
+      "game_number": 13,
+      "home_team": "Wycombe",
+      "away_team": "Bradford",
+      "our_prediction": [
+        "1",
+        "X",
+        "2"
+      ],
+      "selection_type": "full",
+      "actual_result": "X",
+      "correct": true,
+      "confidence": 0.52,
+      "post_mortem": ""
+    }
+  ]
+}
