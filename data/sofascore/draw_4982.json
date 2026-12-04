@@ -1,0 +1,640 @@
+{
+  "draw_number": 4982,
+  "collected_at": "2026-12-04T17:50:48.870055+00:00",
+  "games": [
+    {
+      "game_number": 1,
+      "home_team": "Brentford",
+      "away_team": "Manchester City",
+      "home": {
+        "xg": null,
+        "absences": [
+          {
+            "player_name": "Aaron Hickey",
+            "position": "D",
+            "status": "out"
+          },
+          {
+            "player_name": "Callum Wilson",
+            "position": "F",
+            "status": "out"
+          },
+          {
+            "player_name": "Kaye Furo",
+            "position": "F",
+            "status": "out"
+          },
+          {
+            "player_name": "Nathan Collins",
+            "position": "D",
+            "status": "out"
+          },
+          {
+            "player_name": "Rico Henry",
+            "position": "D",
+            "status": "out"
+          }
+        ],
+        "absences_checked": true
+      },
+      "away": {
+        "xg": null,
+        "absences": [
+          {
+            "player_name": "Elliot Anderson",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Matheus Nunes",
+            "position": "D",
+            "status": "doubt"
+          }
+        ],
+        "absences_checked": true
+      }
+    },
+    {
+      "game_number": 2,
+      "home_team": "Manchester United",
+      "away_team": "Coventry",
+      "home": {
+        "xg": null,
+        "absences": [
+          {
+            "player_name": "Benjamin Šeško",
+            "position": "F",
+            "status": "out"
+          },
+          {
+            "player_name": "Carlos Baleba",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Manuel Ugarte",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Noussair Mazraoui",
+            "position": "D",
+            "status": "doubt"
+          },
+          {
+            "player_name": "Shea Lacey",
+            "position": "M",
+            "status": "doubt"
+          }
+        ],
+        "absences_checked": true
+      },
+      "away": {
+        "xg": null,
+        "absences": [
+          {
+            "player_name": "Aurèle Amenda",
+            "position": "D",
+            "status": "out"
+          },
+          {
+            "player_name": "Haji Wright",
+            "position": "F",
+            "status": "out"
+          },
+          {
+            "player_name": "Josh Eccles",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Luke Woolfenden",
+            "position": "D",
+            "status": "out"
+          },
+          {
+            "player_name": "Taiwo Awoniyi",
+            "position": "F",
+            "status": "out"
+          }
+        ],
+        "absences_checked": true
+      }
+    },
+    {
+      "game_number": 3,
+      "home_team": "Aston Villa",
+      "away_team": "Crystal Palace",
+      "home": {
+        "xg": null,
+        "absences": [
+          {
+            "player_name": "Amadou Onana",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Matteo Ruggeri",
+            "position": "D",
+            "status": "out"
+          }
+        ],
+        "absences_checked": true
+      },
+      "away": {
+        "xg": null,
+        "absences": [
+          {
+            "player_name": "Evann Guessand",
+            "position": "F",
+            "status": "out"
+          },
+          {
+            "player_name": "Chadi Riad",
+            "position": "D",
+            "status": "out"
+          },
+          {
+            "player_name": "Ismaïla Sarr",
+            "position": "F",
+            "status": "out"
+          },
+          {
+            "player_name": "Tyrick Mitchell",
+            "position": "M",
+            "status": "doubt"
+          }
+        ],
+        "absences_checked": true
+      }
+    },
+    {
+      "game_number": 4,
+      "home_team": "Leeds",
+      "away_team": "Ipswich",
+      "home": {
+        "xg": null,
+        "absences": [
+          {
+            "player_name": "Daniel James",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Mateo Joseph",
+            "position": "F",
+            "status": "out"
+          },
+          {
+            "player_name": "Gabriel Gudmundsson",
+            "position": "M",
+            "status": "doubt"
+          }
+        ],
+        "absences_checked": true
+      },
+      "away": {
+        "xg": null,
+        "absences": [],
+        "absences_checked": true
+      }
+    },
+    {
+      "game_number": 5,
+      "home_team": "Nottingham",
+      "away_team": "Brighton",
+      "home": {
+        "xg": null,
+        "absences": [],
+        "absences_checked": false
+      },
+      "away": {
+        "xg": null,
+        "absences": [],
+        "absences_checked": false
+      }
+    },
+    {
+      "game_number": 6,
+      "home_team": "Bournemouth",
+      "away_team": "Hull",
+      "home": {
+        "xg": null,
+        "absences": [
+          {
+            "player_name": "Alex Tóth",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Juanlu Sánchez",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Julián Araujo",
+            "position": "D",
+            "status": "out"
+          }
+        ],
+        "absences_checked": true
+      },
+      "away": {
+        "xg": null,
+        "absences": [
+          {
+            "player_name": "Oliver McBurnie",
+            "position": "F",
+            "status": "out"
+          },
+          {
+            "player_name": "Eliot Matazo",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Hidemasa Morita",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Joe Gelhardt",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Matt Targett",
+            "position": "D",
+            "status": "out"
+          },
+          {
+            "player_name": "Tim Iroegbunam",
+            "position": "M",
+            "status": "out"
+          }
+        ],
+        "absences_checked": true
+      }
+    },
+    {
+      "game_number": 7,
+      "home_team": "Cardiff",
+      "away_team": "Lincoln",
+      "home": {
+        "xg": {
+          "xg_for_5g": 1.73,
+          "xg_against_5g": 2.6,
+          "goals_for_5g": 1.8,
+          "goals_against_5g": 3.2,
+          "matches_available": 5
+        },
+        "absences": [],
+        "absences_checked": false
+      },
+      "away": {
+        "xg": {
+          "xg_for_5g": 0.86,
+          "xg_against_5g": 1.81,
+          "goals_for_5g": 0.2,
+          "goals_against_5g": 1.6,
+          "matches_available": 5
+        },
+        "absences": [],
+        "absences_checked": false
+      }
+    },
+    {
+      "game_number": 8,
+      "home_team": "Charlton",
+      "away_team": "Birmingham",
+      "home": {
+        "xg": {
+          "xg_for_5g": 1.49,
+          "xg_against_5g": 1.26,
+          "goals_for_5g": 1.4,
+          "goals_against_5g": 1.0,
+          "matches_available": 5
+        },
+        "absences": [
+          {
+            "player_name": "Collins Sichenje",
+            "position": "D",
+            "status": "out"
+          }
+        ],
+        "absences_checked": true
+      },
+      "away": {
+        "xg": {
+          "xg_for_5g": 1.95,
+          "xg_against_5g": 1.56,
+          "goals_for_5g": 1.8,
+          "goals_against_5g": 1.2,
+          "matches_available": 5
+        },
+        "absences": [
+          {
+            "player_name": "James Beadle",
+            "position": "G",
+            "status": "out"
+          },
+          {
+            "player_name": "Ethan Laird",
+            "position": "D",
+            "status": "out"
+          }
+        ],
+        "absences_checked": true
+      }
+    },
+    {
+      "game_number": 9,
+      "home_team": "Norwich",
+      "away_team": "Wrexham",
+      "home": {
+        "xg": {
+          "xg_for_5g": 2.06,
+          "xg_against_5g": 1.17,
+          "goals_for_5g": 2.6,
+          "goals_against_5g": 0.6,
+          "matches_available": 5
+        },
+        "absences": [
+          {
+            "player_name": "Mohamed Touré",
+            "position": "F",
+            "status": "out"
+          },
+          {
+            "player_name": "Oscar Schwartau",
+            "position": "M",
+            "status": "out"
+          }
+        ],
+        "absences_checked": true
+      },
+      "away": {
+        "xg": {
+          "xg_for_5g": 1.06,
+          "xg_against_5g": 1.05,
+          "goals_for_5g": 1.2,
+          "goals_against_5g": 0.4,
+          "matches_available": 5
+        },
+        "absences": [
+          {
+            "player_name": "Ben Sheaf",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Callum O'Hare",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Josh Windass",
+            "position": "F",
+            "status": "out"
+          },
+          {
+            "player_name": "Sam Smith",
+            "position": "F",
+            "status": "out"
+          },
+          {
+            "player_name": "Issa Kaboré",
+            "position": "M",
+            "status": "doubt"
+          }
+        ],
+        "absences_checked": true
+      }
+    },
+    {
+      "game_number": 10,
+      "home_team": "Portsmouth",
+      "away_team": "West Bromwich",
+      "home": {
+        "xg": {
+          "xg_for_5g": 0.86,
+          "xg_against_5g": 1.48,
+          "goals_for_5g": 1.2,
+          "goals_against_5g": 1.0,
+          "matches_available": 5
+        },
+        "absences": [
+          {
+            "player_name": "Colby Bishop",
+            "position": "F",
+            "status": "out"
+          },
+          {
+            "player_name": "Conor Shaughnessy",
+            "position": "D",
+            "status": "out"
+          },
+          {
+            "player_name": "Daniel Bielica",
+            "position": "G",
+            "status": "out"
+          },
+          {
+            "player_name": "Jayden Meghoma",
+            "position": "D",
+            "status": "out"
+          },
+          {
+            "player_name": "John Swift",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Keshi Anderson",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Luke Brooke-Smith",
+            "position": "F",
+            "status": "out"
+          },
+          {
+            "player_name": "Marko Milovanović",
+            "position": "F",
+            "status": "out"
+          },
+          {
+            "player_name": "Thomas Waddingham",
+            "position": "F",
+            "status": "out"
+          },
+          {
+            "player_name": "Zak Swanson",
+            "position": "D",
+            "status": "out"
+          }
+        ],
+        "absences_checked": true
+      },
+      "away": {
+        "xg": {
+          "xg_for_5g": 2.83,
+          "xg_against_5g": 0.99,
+          "goals_for_5g": 2.0,
+          "goals_against_5g": 0.8,
+          "matches_available": 5
+        },
+        "absences": [
+          {
+            "player_name": "Isaac Price",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Nolan Galves",
+            "position": "D",
+            "status": "out"
+          },
+          {
+            "player_name": "Ousmane Diakité",
+            "position": "M",
+            "status": "out"
+          }
+        ],
+        "absences_checked": true
+      }
+    },
+    {
+      "game_number": 11,
+      "home_team": "Stoke",
+      "away_team": "Queens Park Rangers",
+      "home": {
+        "xg": {
+          "xg_for_5g": 1.15,
+          "xg_against_5g": 1.11,
+          "goals_for_5g": 1.4,
+          "goals_against_5g": 0.8,
+          "matches_available": 5
+        },
+        "absences": [
+          {
+            "player_name": "Ato Ampah",
+            "position": "M",
+            "status": "out"
+          },
+          {
+            "player_name": "Djibril Soumaré",
+            "position": "M",
+            "status": "out"
+          }
+        ],
+        "absences_checked": true
+      },
+      "away": {
+        "xg": {
+          "xg_for_5g": 1.5,
+          "xg_against_5g": 0.64,
+          "goals_for_5g": 1.2,
+          "goals_against_5g": 0.8,
+          "matches_available": 5
+        },
+        "absences": [
+          {
+            "player_name": "Amadou Salif Mbengue",
+            "position": "D",
+            "status": "out"
+          },
+          {
+            "player_name": "Jimmy Dunne",
+            "position": "D",
+            "status": "out"
+          }
+        ],
+        "absences_checked": true
+      }
+    },
+    {
+      "game_number": 12,
+      "home_team": "Wolverhampton",
+      "away_team": "Southampton",
+      "home": {
+        "xg": {
+          "xg_for_5g": 2.23,
+          "xg_against_5g": 0.81,
+          "goals_for_5g": 1.6,
+          "goals_against_5g": 0.6,
+          "matches_available": 5
+        },
+        "absences": [
+          {
+            "player_name": "Ghislain Konan",
+            "position": "D",
+            "status": "out"
+          },
+          {
+            "player_name": "Nasser Djiga",
+            "position": "D",
+            "status": "out"
+          },
+          {
+            "player_name": "Raúl Jiménez",
+            "position": "F",
+            "status": "out"
+          }
+        ],
+        "absences_checked": true
+      },
+      "away": {
+        "xg": {
+          "xg_for_5g": 1.9,
+          "xg_against_5g": 1.49,
+          "goals_for_5g": 1.2,
+          "goals_against_5g": 0.6,
+          "matches_available": 5
+        },
+        "absences": [
+          {
+            "player_name": "Flynn Downes",
+            "position": "M",
+            "status": "out"
+          }
+        ],
+        "absences_checked": true
+      }
+    },
+    {
+      "game_number": 13,
+      "home_team": "Peterborough ",
+      "away_team": "Oxford",
+      "home": {
+        "xg": {
+          "xg_for_5g": 1.63,
+          "xg_against_5g": 1.32,
+          "goals_for_5g": 1.2,
+          "goals_against_5g": 1.8,
+          "matches_available": 5
+        },
+        "absences": [
+          {
+            "player_name": "Rio Adebisi",
+            "position": "D",
+            "status": "out"
+          }
+        ],
+        "absences_checked": true
+      },
+      "away": {
+        "xg": {
+          "xg_for_5g": 2.11,
+          "xg_against_5g": 1.44,
+          "goals_for_5g": 1.6,
+          "goals_against_5g": 1.2,
+          "matches_available": 5
+        },
+        "absences": [],
+        "absences_checked": true
+      }
+    }
+  ]
+}
