@@ -1,0 +1,55 @@
+{
+ "event_id": 214218,
+ "lineup_status": "predicted",
+ "beta": true,
+ "lineups": null,
+ "unavailable_players": {
+  "home": [
+   {
+    "id": 33536,
+    "name": "Conor McGrandles",
+    "short_name": "C. McGrandles",
+    "status": "injured",
+    "reason": "Muscle Injury"
+   },
+   {
+    "id": 33537,
+    "name": "Ivan Varfolomeev",
+    "short_name": "V. Ivan",
+    "status": "injured",
+    "reason": "Muscle Injury"
+   },
+   {
+    "id": 33531,
+    "name": "Tendayi Darikwa",
+    "short_name": "T. Darikwa",
+    "status": "injured",
+    "reason": "Knee Injury"
+   }
+  ],
+  "away": [
+   {
+    "id": 8991,
+    "name": "Mohamed Touré",
+    "short_name": "M. Touré",
+    "status": "injured",
+    "reason": "Shoulder Injury"
+   },
+   {
+    "id": 6390,
+    "name": "Oscar Schwartau",
+    "short_name": "O. Schwartau",
+    "status": "injured",
+    "reason": "Hamstring Injury"
+   },
+   {
+    "id": 6387,
+    "name": "Pelle Mattsson",
+    "short_name": "P. Mattsson",
+    "status": "injured",
+    "reason": "Knee Injury"
+   }
+  ]
+ },
+ "updated_at": "2026-12-12T08:36:02Z"
+}

@@ -65,7 +65,8 @@ def test_short_names_and_missing_text():
         "players": [{"name": "Semenyo", "detail": "RW, top assister", "key": True}],
     }
     assert renderer._missing(m.away_stats) == {"empty": "Nobody missing"}   # checked by FPL, none out
-    assert renderer._missing(TeamStats(team_name="X")) == {}                # no source: show nothing
+    assert renderer._missing(TeamStats(team_name="X")) == {"empty": "No data"}   # no source: say so, never "fit"
+    assert renderer._missing(None) == {"empty": "No data"}
 
 
 def test_chips_cover_form_fatigue_and_key_absence():

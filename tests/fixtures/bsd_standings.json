@@ -1,0 +1,166 @@
+{
+ "league_id": 12,
+ "season": {
+  "id": 1111,
+  "name": "Championship 26/27",
+  "year": 2026,
+  "start_date": "2026-07-01",
+  "end_date": "2027-06-30",
+  "is_current": true,
+  "stages": [
+   {
+    "stage": "regular-season",
+    "stage_name": "Regular season",
+    "matches": 554,
+    "rounds": 46,
+    "start_date": "2026-08-14",
+    "end_date": "2027-05-01"
+   }
+  ]
+ },
+ "grouped": false,
+ "zones": [
+  {
+   "key": "promo",
+   "label": "Promotion",
+   "type": "promotion",
+   "from": 1,
+   "to": 2
+  },
+  {
+   "key": "playoff",
+   "label": "Promotion Playoffs",
+   "type": "promotion",
+   "from": 3,
+   "to": 4
+  },
+  {
+   "key": "playoff",
+   "label": "Qualification Playoffs",
+   "type": "playoff",
+   "from": 5,
+   "to": 8
+  },
+  {
+   "key": "rel",
+   "label": "Relegation",
+   "type": "relegation",
+   "from": 22,
+   "to": 24
+  }
+ ],
+ "standings": [
+  {
+   "position": 15,
+   "team_id": 209,
+   "team_name": "Norwich City",
+   "played": 20,
+   "won": 8,
+   "drawn": 4,
+   "lost": 8,
+   "gf": 39,
+   "ga": 30,
+   "gd": 9,
+   "pts": 28,
+   "xgf": 29.2,
+   "xga": 25.9,
+   "xgd": 3.3,
+   "xg_games": 20,
+   "form": "DDDDW",
+   "live": false,
+   "zone": null
+  },
+  {
+   "position": 19,
+   "team_id": 1415,
+   "team_name": "Lincoln City",
+   "played": 20,
+   "won": 5,
+   "drawn": 4,
+   "lost": 11,
+   "gf": 19,
+   "ga": 34,
+   "gd": -15,
+   "pts": 19,
+   "xgf": 23.2,
+   "xga": 29.1,
+   "xgd": -5.8,
+   "xg_games": 20,
+   "form": "WLDLL",
+   "live": false,
+   "zone": null
+  },
+  {
+   "position": 1,
+   "team_id": 11,
+   "team_name": "Wolverhampton",
+   "played": 20,
+   "won": 12,
+   "drawn": 5,
+   "lost": 3,
+   "gf": 36,
+   "ga": 20,
+   "gd": 16,
+   "pts": 41,
+   "xgf": 34.1,
+   "xga": 17.6,
+   "xgd": 16.5,
+   "xg_games": 20,
+   "form": "WWDWW",
+   "live": false,
+   "zone": {
+    "key": "promo",
+    "label": "Promotion",
+    "type": "promotion"
+   }
+  },
+  {
+   "position": 2,
+   "team_id": 207,
+   "team_name": "Middlesbrough",
+   "played": 20,
+   "won": 11,
+   "drawn": 6,
+   "lost": 3,
+   "gf": 37,
+   "ga": 23,
+   "gd": 14,
+   "pts": 39,
+   "xgf": 39.2,
+   "xga": 18.1,
+   "xgd": 21.1,
+   "xg_games": 20,
+   "form": "WDLWW",
+   "live": false,
+   "zone": {
+    "key": "promo",
+    "label": "Promotion",
+    "type": "promotion"
+   }
+  },
+  {
+   "position": 3,
+   "team_id": 217,
+   "team_name": "West Bromwich Albion",
+   "played": 20,
+   "won": 11,
+   "drawn": 6,
+   "lost": 3,
+   "gf": 32,
+   "ga": 19,
+   "gd": 13,
+   "pts": 39,
+   "xgf": 35.1,
+   "xga": 24.5,
+   "xgd": 10.6,
+   "xg_games": 20,
+   "form": "DWWWD",
+   "live": false,
+   "zone": {
+    "key": "playoff",
+    "label": "Promotion Playoffs",
+    "type": "promotion"
+   }
+  }
+ ]
+}

@@ -46,6 +46,11 @@ on:
         required: false
         type: boolean
         default: false
+      allow_thin:
+        description: "Send to everyone even if the send guard judges the data too thin"
+        required: false
+        type: boolean
+        default: false
 
 # Never run two pipelines at once. Don't cancel in-progress runs — a cancelled
 # run could have sent the email without committing predictions.
@@ -111,6 +116,9 @@ jobs:
           if [ "${{ github.event.inputs.force_rerun }}" = "true" ]; then
             ARGS="$ARGS --force"
           fi
+          if [ "${{ github.event.inputs.allow_thin }}" = "true" ]; then
+            ARGS="$ARGS --allow-thin"
+          fi
           if [ -n "${{ github.event.inputs.draw_number }}" ]; then
             ARGS="$ARGS --draw ${{ github.event.inputs.draw_number }}"
           fi
@@ -128,6 +136,8 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           NEWSLETTER_RECIPIENTS: ${{ secrets.NEWSLETTER_RECIPIENTS }}
           FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+          BSD_API_KEY: ${{ secrets.BSD_API_KEY }}
+          OWNER_EMAIL: ${{ secrets.OWNER_EMAIL }}
 
       # Upload the dry-run HTML as a downloadable artifact (useful for previewing)
       - name: Upload dry-run HTML

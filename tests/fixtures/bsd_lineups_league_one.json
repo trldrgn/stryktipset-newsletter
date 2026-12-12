@@ -1,0 +1,11 @@
+{
+ "event_id": 224273,
+ "lineup_status": "predicted",
+ "beta": true,
+ "lineups": null,
+ "unavailable_players": {
+  "home": [],
+  "away": []
+ },
+ "updated_at": "2026-12-12T08:33:29Z"
+}

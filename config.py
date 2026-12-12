@@ -33,6 +33,9 @@ ANTHROPIC_API_KEY: str = os.environ["ANTHROPIC_API_KEY"]
 PERPLEXITY_API_KEY: str = os.environ["PERPLEXITY_API_KEY"]
 API_FOOTBALL_KEY: str = os.environ["API_FOOTBALL_KEY"]
 FOOTBALL_DATA_API_KEY: str = os.getenv("FOOTBALL_DATA_API_KEY", "")
+# Bzzoiro Sports Data — primary stats source. Optional: without it the pipeline
+# runs on the backup sources only (and the send guard will hold the newsletter).
+BSD_API_KEY: str = os.getenv("BSD_API_KEY", "")
 
 # Gmail SMTP — App Password auth (no Google Cloud Console needed)
 GMAIL_SENDER: str = os.environ["GMAIL_SENDER"]           # e.g. stryktipset.tips@gmail.com
@@ -48,6 +51,10 @@ def _parse_recipients() -> list[str]:
     return [r.strip() for r in raw.split(",") if r.strip()]
 
 NEWSLETTER_RECIPIENTS: list[str] = _parse_recipients()
+
+# Who gets a held newsletter when the data is too thin to send to everyone.
+# Defaults to the first recipient.
+OWNER_EMAIL: str = os.getenv("OWNER_EMAIL", "").strip() or (NEWSLETTER_RECIPIENTS[0] if NEWSLETTER_RECIPIENTS else "")
 
 
 # ---------------------------------------------------------------------------

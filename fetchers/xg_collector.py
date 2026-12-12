@@ -350,6 +350,9 @@ class TeamXGProfile:
     goals_for_10g: Optional[float] = None
     goals_against_10g: Optional[float] = None
 
+    # How many of the 5-game xG values are the provider's own estimate (BSD)
+    estimated_games: int = 0
+
     @property
     def overperf_5g(self) -> Optional[float]:
         """Goals scored minus xG (5g). Positive = clinical, negative = wasteful."""
@@ -381,6 +384,7 @@ class TeamXGProfile:
                 f"5g: xGF:{self.xg_for_5g:.2f} xGA:{self.xg_against_5g:.2f} "
                 f"| GF:{self.goals_for_5g:.1f} GA:{self.goals_against_5g:.1f} "
                 f"| overperf:{op_str}"
+                + (f" ({self.estimated_games} of {self.matches_available} xG est.)" if self.estimated_games else "")
             )
         if self.xg_for_10g is not None:
             op = self.overperf_10g

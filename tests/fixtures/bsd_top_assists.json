@@ -1,0 +1,106 @@
+{
+ "league_id": 12,
+ "team_id": null,
+ "season": {
+  "id": 1111,
+  "name": "Championship 26/27",
+  "year": 2026,
+  "start_date": "2026-07-01",
+  "end_date": "2027-06-30",
+  "is_current": true,
+  "stages": [
+   {
+    "stage": "regular-season",
+    "stage_name": "Regular season",
+    "matches": 554,
+    "rounds": 46,
+    "start_date": "2026-08-14",
+    "end_date": "2027-05-01"
+   }
+  ]
+ },
+ "stat": "assists",
+ "label": "Assists",
+ "leaders": [
+  {
+   "rank": 1,
+   "player_id": 1641,
+   "player_name": "Jarrod Bowen",
+   "position": "M",
+   "team_id": 8,
+   "team_name": "West Ham United",
+   "value": 7,
+   "matches": 18
+  },
+  {
+   "rank": 2,
+   "player_id": 26761,
+   "player_name": "Amario Cozier-Duberry",
+   "position": "M",
+   "team_id": 207,
+   "team_name": "Middlesbrough",
+   "value": 6,
+   "matches": 16
+  },
+  {
+   "rank": 3,
+   "player_id": 6409,
+   "player_name": "Finn Azaz",
+   "position": "M",
+   "team_id": 205,
+   "team_name": "Southampton",
+   "value": 6,
+   "matches": 20
+  },
+  {
+   "rank": 4,
+   "player_id": 2266,
+   "player_name": "Gaizka Larrazabal",
+   "position": "M",
+   "team_id": 1247,
+   "team_name": "Bolton Wanderers",
+   "value": 6,
+   "matches": 20
+  },
+  {
+   "rank": 5,
+   "player_id": 420,
+   "player_name": "Lucas Pires",
+   "position": "D",
+   "team_id": 10,
+   "team_name": "Burnley",
+   "value": 6,
+   "matches": 16
+  },
+  {
+   "rank": 6,
+   "player_id": 4306,
+   "player_name": "Rio Cardines",
+   "position": "F",
+   "team_id": 220,
+   "team_name": "Bristol City",
+   "value": 6,
+   "matches": 20
+  },
+  {
+   "rank": 7,
+   "player_id": 3388,
+   "player_name": "Arne Engels",
+   "position": "M",
+   "team_id": 8,
+   "team_name": "West Ham United",
+   "value": 5,
+   "matches": 19
+  },
+  {
+   "rank": 8,
+   "player_id": 28856,
+   "player_name": "Jimmy-Jay Morgan",
+   "position": "M",
+   "team_id": 217,
+   "team_name": "West Bromwich Albion",
+   "value": 5,
+   "matches": 20
+  }
+ ]
+}

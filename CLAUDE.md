@@ -15,7 +15,7 @@ Svenska Spel API → 13 Match objects
        ↓
 API-Football (suspended — degrades to nothing)
        ↓
-FotMob (primary) → xG, injuries/suspensions, H2H, home/away tables, referee, schedule
+Bzzoiro / BSD (primary) → xG, injuries/suspensions, H2H, home/away records, referee, schedule
        ↓   (every step below only fills fields still empty = per-field backups)
 football-data.co.uk CSVs → form, standings, shots, H2H backup
        ↓
@@ -29,7 +29,7 @@ Claude API (1 call, extended thinking) → analysis + predictions JSON
        ↓
 Coupon Optimizer → 4 singles / 8 doubles / 1 full = 768 SEK
        ↓
-Jinja2 template → HTML email → Gmail SMTP → subscribers
+Jinja2 template → HTML email → send guard (thin data → owner only) → Gmail SMTP → subscribers
        ↓
 Evaluator → score last week → append to data/performance/history.json
 ```
@@ -40,7 +40,9 @@ Evaluator → score last week → append to data/performance/history.json
 | All data models | `models/match.py` |
 | Config / env | `config.py` |
 | Svenska Spel fetch | `fetchers/svenska_spel.py` |
-| FotMob (primary data) | `fetchers/fotmob.py` |
+| Bzzoiro / BSD (primary data) | `fetchers/bsd.py` |
+| Team-name matching | `fetchers/team_names.py` |
+| FotMob (dead since 2026-12, uncalled) | `fetchers/fotmob.py` |
 | API-Football fetch | `fetchers/api_football.py` |
 | Football-Data.org | `fetchers/football_data.py` |
 | Understat xG | `fetchers/understat_xg.py` |
@@ -114,10 +116,18 @@ python main.py --backfill-xg
 - Responses cached (7 days TTL)
 - Python library: `understatapi`
 
+### Bzzoiro Sports Data (free plan)
+- **7,500 requests/day**, reset at midnight UTC; 25 requests/second burst. A run uses about 350
+- Auth: `Authorization: Token <BSD_API_KEY>`; base `https://sports.bzzoiro.com/api/v2/`
+- Unknown query parameters return 400 — only send documented ones
+- Responses cached (3 h live data, 60 days for finished-match stats)
+- Licence: raw data may not be redistributed; derived output (our analysis) is fine
+
 ### Claude API
 - **One call per pipeline run** (all 13 matches in one prompt) — do not add more calls
 - Model: `claude-sonnet-4-6` (set in `.env` / `CLAUDE_MODEL`)
 - **Extended thinking enabled** (10k token budget) — improves confidence calibration
+- `CLAUDE_MAX_TOKENS` must stay at 32000 or more: thinking counts towards it and a full week's reply is about 16.4k tokens. A cut-off reply now raises a clear error
 - Response must be JSON — the parser in `claude_analyst.py` depends on this
 
 ### Perplexity Sonar
@@ -133,14 +143,21 @@ python main.py --backfill-xg
 
 ---
 
-## Data source status (2026-10-29)
+## Data source status (2026-12-12)
 
-- **FotMob is the primary source** (`fetchers/fotmob.py`, step 3a). It covers xG (last 5 + season xG table/xPts), injuries + suspensions with expected return, H2H (last 5, all competitions), home/away tables, referee, coach, and schedule across all competitions. Unofficial public JSON (`/api/data/...`), no key; verified working from GitHub runners.
-  - **Per-field fallback:** FotMob and every later source only fill fields that are still empty, so one failed FotMob field falls back alone: CSV (form, tables, H2H), Understat (xG), FPL (PL absences), Sofascore snapshot.
-  - A structured source that sets `absences_checked_source` ("checked, none missing") also blocks the absence backups.
-  - FotMob must run **after** API-Football, which resets `TeamStats` when it fails.
-  - A circuit breaker stops calling FotMob after 4 consecutive failures. `FotMob coverage:` and `DATA COVERAGE:` log lines show the gaps for each field.
-  - No FotMob xG for Superettan or the National League.
+- **Bzzoiro Sports Data (BSD) is the primary source** (`fetchers/bsd.py`, step 3a2). Free plan, token in `BSD_API_KEY`, 7,500 requests/day; a run uses about 350. It took FotMob's slot on 2026-12-12.
+  - Covers: last-5 xG (from each finished game's stats), season xG for/against (standings; no xPts), injuries + suspensions with expected return, H2H, home/away records (computed from the team's league results), referee cards, coach, schedule across all competitions.
+  - **Premier League and Championship have everything. League One and League Two have xG, H2H and results but NO injury or referee data.** BSD reports those squads as all "available" with an empty list, which looks like a fit squad.
+  - **"No data" rule:** an empty absence list only counts as "checked, none missing" when the league demonstrably has injury data that round (`_league_has_absence_data`: at least half of up to 8 fixtures list someone). Otherwise `absences_checked_source` stays empty, the prompt says `[NO INJURY DATA — unknown, do not assume fully fit]` and the email shows "No data".
+  - xG values BSD estimated itself are counted and shown to Claude as "n of 5 xG est.".
+  - **Per-field fallback:** BSD and every later source only fill fields that are still empty: CSV (form, tables, H2H), FPL (PL absences, runs first), Sofascore snapshot.
+  - BSD must run **after** API-Football, which resets `TeamStats` when it fails.
+  - A circuit breaker stops calling BSD after 4 consecutive failures. `BSD coverage:` and `DATA COVERAGE:` log lines show the gaps for each field.
+  - `TeamStats.team_id` is NOT set from BSD ids (the renderer uses it for FotMob crest URLs).
+  - Young service with unnamed upstream sources — treat as a trial; spot-check its numbers.
+- **Send guard** (`thin_data_reason` in `main.py`): if fewer than half the teams have last-5 xG, or fewer than half have known absences, a real run emails only the owner (`OWNER_EMAIL`, default first recipient) with subject `[HOLD – thin data]`. Predictions are still saved. Release with `send_archived`, re-run with `force_rerun` after fixing data, or override with `--allow-thin` / `allow_thin=true`. `--force` does not bypass it.
+- **FotMob: dead.** Every `/api/data/` endpoint returns HTTP 401 since 2026-12-04, from home and from runners. `fetchers/fotmob.py` is kept but no longer called.
+- **Understat: broken** since at least 2026-11-20 — its data endpoint returns an HTML error page (library `understatapi` 0.7.1 is the latest). Still called; it fails fast.
 - **API-Football: account suspended** (still, 2026-10-29). Its free plan only reaches the 2022–2024 seasons anyway. The xG collector (same key) collects nothing.
 - **H2H backup:** football-data.co.uk past-season CSVs (`enrich_with_csv_h2h`, current + 3 seasons, all divisions).
 - **Premier League injuries backup:** official FPL feed (`fetchers/fpl.py`).
@@ -269,6 +286,7 @@ ANTHROPIC_API_KEY
 PERPLEXITY_API_KEY
 API_FOOTBALL_KEY
 FOOTBALL_DATA_API_KEY
+BSD_API_KEY
 GMAIL_SENDER
 GMAIL_APP_PASSWORD
 NEWSLETTER_RECIPIENTS

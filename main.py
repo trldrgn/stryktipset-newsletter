@@ -39,6 +39,7 @@ from analysis.evaluator import (
 )
 from config import (
     NEWSLETTERS_DIR,
+    OWNER_EMAIL,
     PREDICTIONS_DIR,
     SCHEDULE_DAY,
     SCHEDULE_HOUR,
@@ -48,9 +49,9 @@ from config import (
 from email_sender.gmail import send_newsletter
 from email_sender.renderer import render_newsletter
 from fetchers.api_football import enrich_all_matches
+from fetchers.bsd import enrich_with_bsd
 from fetchers.football_data import enrich_with_football_data
 from fetchers.football_data_csv import enrich_with_csv_h2h, enrich_with_csv_stats
-from fetchers.fotmob import enrich_with_fotmob
 from fetchers.fpl import enrich_with_fpl_absences
 from fetchers.perplexity import fetch_all_match_news
 from fetchers.sofascore_collector import apply_sofascore_snapshot
@@ -65,6 +66,33 @@ logger = get_logger(__name__)
 # ---------------------------------------------------------------------------
 # Core pipeline
 # ---------------------------------------------------------------------------
+
+# Send guard: below these shares of the 26 teams the newsletter is held for the owner
+_MIN_XG_SHARE = 0.5
+_MIN_ABSENCE_SHARE = 0.5
+
+
+def thin_data_reason(matches: list[Match]) -> str | None:
+    """
+    Why this week's data is too thin to send to subscribers, or None when it is fine.
+    Thin = last-5 xG for fewer than half the teams, or absences known (a list, or a
+    source that confirmed "none missing") for fewer than half.
+    """
+    sides = [ts for m in matches for ts in (m.home_stats, m.away_stats)]
+    teams = len(sides)
+    if not teams:
+        return "no matches"
+    with_xg = sum(1 for ts in sides if ts and ts.xg_for_avg is not None)
+    with_absences = sum(
+        1 for ts in sides if ts and (ts.injuries or ts.suspensions or ts.absences_checked_source)
+    )
+    problems = []
+    if with_xg < teams * _MIN_XG_SHARE:
+        problems.append(f"xG for only {with_xg}/{teams} teams")
+    if with_absences < teams * _MIN_ABSENCE_SHARE:
+        problems.append(f"absences known for only {with_absences}/{teams} teams")
+    return "; ".join(problems) or None
+
 
 def log_data_coverage(matches: list[Match]) -> None:
     """One line per data field after all sources ran — gaps must not be silent."""
@@ -95,17 +123,18 @@ def enrich_matches(matches: list[Match], current_draw: int) -> list[Match]:
     matches = enrich_all_matches(matches, season)
 
     # --- Step 3a: FPL structured absences (Premier League primary, official feed) ---
-    # Runs before FotMob so the official club-sourced list wins for PL teams;
-    # FotMob then only fills absences for PL teams FPL could not cover.
+    # Runs before Bzzoiro so the official club-sourced list wins for PL teams;
+    # Bzzoiro then only fills absences for PL teams FPL could not cover.
     logger.info("[3a] Enriching with FPL availability (Premier League)...")
     matches = enrich_with_fpl_absences(matches)
 
-    # --- Step 3a2: FotMob (primary: xG, absences outside PL, H2H, tables, referee, schedule) ---
-    # Runs after API-Football, which resets TeamStats when it fails. Every later
-    # step only fills fields that are still empty, so if FotMob misses a field,
-    # only that field falls back to the backup source.
-    logger.info("[3a2] Enriching with FotMob (primary source)...")
-    matches = enrich_with_fotmob(matches)
+    # --- Step 3a2: Bzzoiro (primary: xG, absences outside PL, H2H, tables, referee, schedule) ---
+    # Took FotMob's slot when FotMob closed its endpoints (2026-12). Runs after
+    # API-Football, which resets TeamStats when it fails. Every later step only
+    # fills fields that are still empty, so if Bzzoiro misses a field, only that
+    # field falls back to the backup source.
+    logger.info("[3a2] Enriching with Bzzoiro (primary source)...")
+    matches = enrich_with_bsd(matches)
 
     # --- Step 3b: CSV stats enrichment (standings, form, shots — all leagues) ---
     logger.info("[3b] Enriching with football-data.co.uk CSV stats...")
@@ -134,7 +163,7 @@ def enrich_matches(matches: list[Match], current_draw: int) -> list[Match]:
 
 def run_pipeline(
     draw_number: int | None = None, dry_run: bool = False, force: bool = False,
-    review_to: str | None = None,
+    review_to: str | None = None, allow_thin: bool = False,
 ) -> None:
     """
     Full newsletter pipeline:
@@ -236,6 +265,15 @@ def run_pipeline(
         # Review mode: everything is saved as in a real run, but only the reviewer
         # gets the email. --send-archived then sends this exact HTML to everyone.
         _send_review(subject, html_body, review_to)
+    elif (thin := thin_data_reason(matches)) and not allow_thin:
+        # Send guard: thin data never reaches subscribers by accident. Everything is
+        # saved as in a real run; fix the data and re-run with --force, or release
+        # this exact email with --send-archived (or re-run with --allow-thin).
+        logger.error("SEND GUARD: %s — newsletter HELD, not sent to subscribers", thin)
+        if OWNER_EMAIL and send_newsletter(f"[HOLD – thin data] {subject}", html_body, recipients=[OWNER_EMAIL]):
+            logger.error("Held copy sent to the owner only (%s)", OWNER_EMAIL)
+        else:
+            logger.error("Held copy could NOT be sent to the owner (OWNER_EMAIL=%r)", OWNER_EMAIL)
     else:
         sent = send_newsletter(subject, html_body)
         logger.info("Newsletter sent to %d recipients", sent)
@@ -412,6 +450,11 @@ def main() -> None:
         help="Re-run even if predictions for this draw already exist (resends the newsletter)",
     )
     parser.add_argument(
+        "--allow-thin",
+        action="store_true",
+        help="Send to all subscribers even when the send guard judges the data too thin",
+    )
+    parser.add_argument(
         "--collect-sofascore",
         action="store_true",
         help="LOCAL ONLY: collect Sofascore xG + missing players for the current draw via headless browser",
@@ -509,7 +552,7 @@ def main() -> None:
     if args.run or args.dry_run or args.draw:
         draw_number = args.draw or None
         run_pipeline(draw_number=draw_number, dry_run=args.dry_run, force=args.force,
-                     review_to=args.review_to)
+                     review_to=args.review_to, allow_thin=args.allow_thin)
         return
 
     # Default: start scheduler

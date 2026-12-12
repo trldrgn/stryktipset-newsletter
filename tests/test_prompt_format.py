@@ -30,7 +30,7 @@ def test_h2h_keeps_last_five_meetings_up_to_ten_years():
                     home_team="Bolton", away_team="Bristol City", home_goals=0, away_goals=0)
     text = _format_h2h([old] + meetings, "Bolton", "Bristol City")
     assert text.count("Bolton 1-0 Bristol City") == 5
-    assert "0-0" not in text
+    assert "Bolton 0-0 Bristol City" not in text   # bare "0-0" also matches dates like 2025-10-08
     assert _format_h2h([old], "Bolton", "Bristol City") == "No H2H data within last 10 years"
 
 

@@ -395,3 +395,29 @@ GMAIL_SENDER
 GMAIL_APP_PASSWORD
 NEWSLETTER_RECIPIENTS
 ```
+
+---
+
+## Bzzoiro Sports Data (BSD) — primary source since 2026-12-12
+
+Base `https://sports.bzzoiro.com/api/v2/`, header `Authorization: Token <BSD_API_KEY>`.
+Free plan: 7,500 requests/day (resets midnight UTC), 25 requests/second burst. Lists are
+paginated as `{count, next, results}` with `limit` (max 200) and `offset`. Unknown query
+parameters return 400. Docs: https://sports.bzzoiro.com/docs/football/
+
+| Endpoint | Used for | Key fields |
+|---|---|---|
+| `events/?date_from&date_to` | resolve coupon games to event ids | `id`, `league_id`, `season_id`, `home_team(_id)`, `away_team(_id)`, `event_date`, `status`, `referee_id`, `home_coach.name`, `has_xg` |
+| `events/{id}/lineups/` | absences for the match | `unavailable_players.{home,away}[]`: `id`, `name`, `status` (injured / doubtful / suspended), `reason` |
+| `events/{id}/h2h/` | head-to-head | `recent_matches[]`: `date`, `home_team_id`, `home_score`, `away_score` |
+| `events/{id}/stats/` | xG of a finished game | `stats.{home,away}.xg.{actual, estimated}`, `xg_estimated` |
+| `teams/{id}/squad/` | position, return date | `players[]`: `position` (G/D/M/F), `availability`, `injury_expected_return` |
+| `teams/{id}/fixtures/?date_from&date_to` | form, schedule, home/away records | same shape as events |
+| `leagues/{id}/standings/` | table + season xG | `standings[]`: `position`, `pts`, `xgf`, `xga`, `xg_games` |
+| `leagues/{id}/top/{scorers,assists}/` | top-scorer tags on absences | `leaders[]`: `player_id`, `team_id`, `value` |
+| `referees/{id}/` | cards per game | `avg_yellow_per_match`, `avg_red_per_match` |
+
+Coverage measured 2026-12-12 (draw 4983): Premier League and Championship complete. League
+One / League Two: xG (partly BSD's own estimate), H2H and results, but no injuries and no
+referee — and squads are reported as all "available", so an empty list is never read as
+"fully fit" unless the league shows injury data that round. A run makes about 350 requests.

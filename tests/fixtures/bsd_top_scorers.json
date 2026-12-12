@@ -1,0 +1,106 @@
+{
+ "league_id": 12,
+ "team_id": null,
+ "season": {
+  "id": 1111,
+  "name": "Championship 26/27",
+  "year": 2026,
+  "start_date": "2026-07-01",
+  "end_date": "2027-06-30",
+  "is_current": true,
+  "stages": [
+   {
+    "stage": "regular-season",
+    "stage_name": "Regular season",
+    "matches": 554,
+    "rounds": 46,
+    "start_date": "2026-08-14",
+    "end_date": "2027-05-01"
+   }
+  ]
+ },
+ "stat": "scorers",
+ "label": "Goals",
+ "leaders": [
+  {
+   "rank": 1,
+   "player_id": 6294,
+   "player_name": "Will Lankshear",
+   "position": "F",
+   "team_id": 207,
+   "team_name": "Middlesbrough",
+   "value": 16,
+   "matches": 18
+  },
+  {
+   "rank": 2,
+   "player_id": 33894,
+   "player_name": "Jack Moylan",
+   "position": "M",
+   "team_id": 1249,
+   "team_name": "Cardiff City",
+   "value": 13,
+   "matches": 20
+  },
+  {
+   "rank": 3,
+   "player_id": 6450,
+   "player_name": "Andri Guðjohnsen",
+   "position": "F",
+   "team_id": 218,
+   "team_name": "Blackburn Rovers",
+   "value": 11,
+   "matches": 19
+  },
+  {
+   "rank": 4,
+   "player_id": 8744,
+   "player_name": "August Priske",
+   "position": "F",
+   "team_id": 199,
+   "team_name": "Birmingham City",
+   "value": 9,
+   "matches": 16
+  },
+  {
+   "rank": 5,
+   "player_id": 6410,
+   "player_name": "Adam Armstrong",
+   "position": "F",
+   "team_id": 11,
+   "team_name": "Wolverhampton",
+   "value": 8,
+   "matches": 18
+  },
+  {
+   "rank": 6,
+   "player_id": 4164,
+   "player_name": "Cyle Larin",
+   "position": "F",
+   "team_id": 205,
+   "team_name": "Southampton",
+   "value": 8,
+   "matches": 16
+  },
+  {
+   "rank": 7,
+   "player_id": 6212,
+   "player_name": "Aune Selland Heggebø",
+   "position": "F",
+   "team_id": 217,
+   "team_name": "West Bromwich Albion",
+   "value": 7,
+   "matches": 19
+  },
+  {
+   "rank": 8,
+   "player_id": 3905,
+   "player_name": "Fer López",
+   "position": "M",
+   "team_id": 11,
+   "team_name": "Wolverhampton",
+   "value": 7,
+   "matches": 20
+  }
+ ]
+}

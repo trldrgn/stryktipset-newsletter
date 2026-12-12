@@ -141,12 +141,12 @@ def test_build_snapshot_round_trip():
 
 def test_injury_source_tag():
     ts = TeamStats(team_name="Man City")
-    assert _injury_source_tag(ts) == "[structured empty]"
+    assert _injury_source_tag(ts) == "[NO INJURY DATA — unknown, do not assume fully fit]"
     ts.absences_checked_source = "fpl"
     assert _injury_source_tag(ts) == "[checked: fpl — none missing]"
     ts.injuries = [PlayerAbsence(player_name="Rodri", position="MID", source="fpl")]
     assert _injury_source_tag(ts) == ""
-    assert _injury_source_tag(None) == "[structured empty]"
+    assert _injury_source_tag(None) == "[NO INJURY DATA — unknown, do not assume fully fit]"
 
 
 # ---------------------------------------------------------------------------

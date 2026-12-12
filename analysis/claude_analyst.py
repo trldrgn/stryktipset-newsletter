@@ -221,7 +221,7 @@ def _injury_source_tag(ts) -> str:
     checked = getattr(ts, "absences_checked_source", "") if ts else ""
     if checked:
         return f"[checked: {checked} — none missing]"
-    return "[structured empty]"
+    return "[NO INJURY DATA — unknown, do not assume fully fit]"
 
 
 def _format_match_block(match: Match) -> str:
@@ -285,10 +285,10 @@ def _format_match_block(match: Match) -> str:
             return ""
         n = ts.season_played
         pts = f" vs Pts:{ts.league_points}" if ts.league_points is not None else ""
-        return (
-            f"season({n}g): xGF/g:{ts.season_xg_for / n:.2f} xGA/g:{ts.season_xg_against / n:.2f} "
-            f"xPts:{ts.season_xpoints:.0f}{pts}"
-        )
+        line = f"season({n}g): xGF/g:{ts.season_xg_for / n:.2f} xGA/g:{ts.season_xg_against / n:.2f}"
+        if ts.season_xpoints is None:   # BSD has season xG but no expected points
+            return line
+        return f"{line} xPts:{ts.season_xpoints:.0f}{pts}"
 
     def _fmt_venue_and_rest(ts, venue: str) -> str:
         """'Home record: W5 D1 L0, 16-4, 16pts (#1) | Rest: 3d (EFLC), 3 games/14d, next: UCL in 3d'."""
@@ -360,7 +360,7 @@ def _format_match_block(match: Match) -> str:
 
     # --- Injury source presence flag — each player also carries its own
     # [api-football] / [sofascore] tag via _format_absences. The outer tag
-    # only distinguishes "we have structured data" from "structured empty".
+    # only distinguishes "we have structured data" from "no injury data".
     home_inj_tag = _injury_source_tag(h)
     away_inj_tag = _injury_source_tag(a)
 
@@ -447,9 +447,12 @@ DATA SOURCE HIERARCHY — apply strictly when sources disagree:
      structured data shows manager_weeks_in_post > 8, ignore that framing entirely.
 - "[checked: <source> — none missing]" means a structured source confirmed the squad is fully fit —
   treat that as reliable, not as missing data.
-- When the "Injuries/Suspensions" line reads "[source: structured empty]: None reported" AND
-  Perplexity's preview also has nothing to add, say "injury data unavailable" and move on. Do
-  NOT fabricate an injury crisis from silence.
+- "[NO INJURY DATA — unknown, do not assume fully fit]" means no structured source covers this
+  team (typical for League One and below). The squad is NOT confirmed fit: say "injury data
+  unavailable", lean on Perplexity only as unverified context, and lower your confidence for
+  that game. Do NOT fabricate an injury crisis from silence either.
+- "xG est." on an xG line means some of those values are the provider's own estimate, not
+  reported shot data — weight them a little lower.
 
 INJURY ANALYSIS DEPTH:
 - Don't just note injuries — evaluate the IMPACT. A missing LB matters more if the opponent has a
@@ -673,6 +676,12 @@ def analyse_matches(
 
     if not raw_response:
         raise ValueError("Claude response contained no text block")
+    if message.stop_reason == "max_tokens":
+        # Thinking tokens count towards the cap, so a low CLAUDE_MAX_TOKENS cuts the JSON short
+        raise ValueError(
+            f"Claude's reply was cut off at CLAUDE_MAX_TOKENS={CLAUDE_MAX_TOKENS} "
+            f"({message.usage.output_tokens} output tokens) — raise the limit"
+        )
 
     logger.info(
         "Claude response received. Input tokens: %d, Output tokens: %d",

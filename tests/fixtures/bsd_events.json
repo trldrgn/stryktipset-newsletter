@@ -1,0 +1,271 @@
+{
+ "count": 6,
+ "next": null,
+ "previous": null,
+ "results": [
+  {
+   "id": 214218,
+   "league_id": 12,
+   "season_id": 1111,
+   "home_team_id": 1415,
+   "home_team": "Lincoln City",
+   "away_team_id": 209,
+   "away_team": "Norwich City",
+   "home_coach": {
+    "id": 5667,
+    "name": "Alan Sheehan",
+    "short_name": "A. Sheehan",
+    "country": "Ireland",
+    "tactical_profile": "",
+    "preferred_formation": "",
+    "pressing_intensity": null,
+    "defensive_line": "",
+    "top_styles": []
+   },
+   "away_coach": {
+    "id": 181,
+    "name": "Philippe Clement",
+    "short_name": "P. Clement",
+    "country": "Belgium",
+    "tactical_profile": "balanced",
+    "preferred_formation": "4-2-3-1",
+    "pressing_intensity": 0.652,
+    "defensive_line": "mid",
+    "top_styles": [
+     "gegenpressing",
+     "high_press"
+    ]
+   },
+   "referee_id": 1911,
+   "event_date": "2026-12-13T14:00:00+00:00",
+   "status": "notstarted",
+   "home_score": null,
+   "away_score": null,
+   "has_xg": false,
+   "round_name": "",
+   "stage": "regular-season"
+  },
+  {
+   "id": 214225,
+   "league_id": 12,
+   "season_id": 1111,
+   "home_team_id": 11,
+   "home_team": "Wolverhampton",
+   "away_team_id": 210,
+   "away_team": "Millwall",
+   "home_coach": {
+    "id": 4,
+    "name": "Cesar Peixoto",
+    "short_name": "C. Peixoto",
+    "country": "Portugal",
+    "tactical_profile": "balanced",
+    "preferred_formation": "4-2-3-1",
+    "pressing_intensity": 0.528,
+    "defensive_line": "mid",
+    "top_styles": [
+     "wing_play",
+     "cross_pray"
+    ]
+   },
+   "away_coach": {
+    "id": 169,
+    "name": "Alex Neil",
+    "short_name": "A. Neil",
+    "country": "Scotland",
+    "tactical_profile": "balanced",
+    "preferred_formation": "4-2-3-1",
+    "pressing_intensity": 0.58,
+    "defensive_line": "mid",
+    "top_styles": [
+     "cross_pray",
+     "wing_play"
+    ]
+   },
+   "referee_id": 2328,
+   "event_date": "2026-12-12T15:00:00+00:00",
+   "status": "notstarted",
+   "home_score": null,
+   "away_score": null,
+   "has_xg": false,
+   "round_name": "",
+   "stage": "regular-season"
+  },
+  {
+   "id": 214224,
+   "league_id": 12,
+   "season_id": 1111,
+   "home_team_id": 8,
+   "home_team": "West Ham United",
+   "away_team_id": 220,
+   "away_team": "Bristol City",
+   "home_coach": {
+    "id": 548,
+    "name": "Scott Parker",
+    "short_name": "S. Parker",
+    "country": "England",
+    "tactical_profile": "balanced",
+    "preferred_formation": "4-1-4-1",
+    "pressing_intensity": 0.96,
+    "defensive_line": "high",
+    "top_styles": [
+     "gegenpressing",
+     "high_press"
+    ]
+   },
+   "away_coach": {
+    "id": 857,
+    "name": "Michael Skubala",
+    "short_name": "M. Skubala",
+    "country": "England",
+    "tactical_profile": "balanced",
+    "preferred_formation": "4-2-3-1",
+    "pressing_intensity": 0.451,
+    "defensive_line": "high",
+    "top_styles": [
+     "set_piece",
+     "cross_pray"
+    ]
+   },
+   "referee_id": 1979,
+   "event_date": "2026-12-12T15:00:00+00:00",
+   "status": "notstarted",
+   "home_score": null,
+   "away_score": null,
+   "has_xg": false,
+   "round_name": "",
+   "stage": "regular-season"
+  },
+  {
+   "id": 214222,
+   "league_id": 12,
+   "season_id": 1111,
+   "home_team_id": 219,
+   "home_team": "Sheffield United",
+   "away_team_id": 10,
+   "away_team": "Burnley",
+   "home_coach": {
+    "id": 170,
+    "name": "Chris Wilder",
+    "short_name": "C. Wilder",
+    "country": "England",
+    "tactical_profile": "balanced",
+    "preferred_formation": "4-4-2",
+    "pressing_intensity": 0.602,
+    "defensive_line": "mid",
+    "top_styles": [
+     "gegenpressing",
+     "high_press"
+    ]
+   },
+   "away_coach": {
+    "id": 4603,
+    "name": "Fabio Celestini",
+    "short_name": "F. Celestini",
+    "country": "Switzerland",
+    "tactical_profile": "defensive",
+    "preferred_formation": "4-2-3-1",
+    "pressing_intensity": 0.512,
+    "defensive_line": "mid",
+    "top_styles": [
+     "low_block",
+     "inverted_fb"
+    ]
+   },
+   "referee_id": 1902,
+   "event_date": "2026-12-12T15:00:00+00:00",
+   "status": "notstarted",
+   "home_score": null,
+   "away_score": null,
+   "has_xg": false,
+   "round_name": "",
+   "stage": "regular-season"
+  },
+  {
+   "id": 224273,
+   "league_id": 86,
+   "season_id": 1655,
+   "home_team_id": 1254,
+   "home_team": "Peterborough United",
+   "away_team_id": 1414,
+   "away_team": "Barnsley",
+   "home_coach": {
+    "id": 1259,
+    "name": "Robbie Savage",
+    "short_name": "R. Savage",
+    "country": "Wales",
+    "tactical_profile": "balanced",
+    "preferred_formation": "4-2-3-1",
+    "pressing_intensity": 0.383,
+    "defensive_line": "mid",
+    "top_styles": [
+     "territory",
+     "chaos_football"
+    ]
+   },
+   "away_coach": {
+    "id": 2077,
+    "name": "Daniel Stendel",
+    "short_name": "D. Stendel",
+    "country": "Germany",
+    "tactical_profile": "balanced",
+    "preferred_formation": "4-2-3-1",
+    "pressing_intensity": 0.681,
+    "defensive_line": "high",
+    "top_styles": [
+     "gegenpressing",
+     "high_press"
+    ]
+   },
+   "referee_id": null,
+   "event_date": "2026-12-12T15:00:00+00:00",
+   "status": "notstarted",
+   "home_score": null,
+   "away_score": null,
+   "has_xg": false,
+   "round_name": "",
+   "stage": "regular-season"
+  },
+  {
+   "id": 224272,
+   "league_id": 86,
+   "season_id": 1655,
+   "home_team_id": 211,
+   "home_team": "Oxford United",
+   "away_team_id": 1246,
+   "away_team": "Blackpool",
+   "home_coach": {
+    "id": 1902,
+    "name": "Aaron Ramsey",
+    "short_name": "A. Ramsey",
+    "country": "Wales",
+    "tactical_profile": "balanced",
+    "preferred_formation": "4-2-3-1",
+    "pressing_intensity": 0.868,
+    "defensive_line": "mid",
+    "top_styles": [
+     "gegenpressing",
+     "high_press"
+    ]
+   },
+   "away_coach": {
+    "id": 5509,
+    "name": "Travis Binnion",
+    "short_name": "T. Binnion",
+    "country": "England",
+    "tactical_profile": "",
+    "preferred_formation": "",
+    "pressing_intensity": null,
+    "defensive_line": "",
+    "top_styles": []
+   },
+   "referee_id": null,
+   "event_date": "2026-12-12T15:00:00+00:00",
+   "status": "notstarted",
+   "home_score": null,
+   "away_score": null,
+   "has_xg": false,
+   "round_name": "",
+   "stage": "regular-season"
+  }
+ ]
+}

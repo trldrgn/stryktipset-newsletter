@@ -1,0 +1,30 @@
+{
+ "event_id": 214211,
+ "xg_estimated": false,
+ "stats": {
+  "home": {
+   "xg": {
+    "actual": 1.15,
+    "estimated": false
+   },
+   "expected_goals": 1.15,
+   "total_shots": 15,
+   "shots_on_target": 8,
+   "ball_possession": 35,
+   "corner_kicks": 2,
+   "yellow_cards": 1
+  },
+  "away": {
+   "xg": {
+    "actual": 0.52,
+    "estimated": false
+   },
+   "expected_goals": 0.52,
+   "total_shots": 11,
+   "shots_on_target": 3,
+   "ball_possession": 65,
+   "corner_kicks": 9,
+   "yellow_cards": 3
+  }
+ }
+}

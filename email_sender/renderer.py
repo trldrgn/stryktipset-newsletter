@@ -167,10 +167,11 @@ def _absence_detail(a: PlayerAbsence, banned: bool) -> str:
 def _missing(stats: Optional[TeamStats]) -> dict:
     """{'players': [{name, detail, key}], 'empty': text} — every absent player, key players first."""
     if not stats:
-        return {}
+        return {"empty": "No data"}
     absences = [(a, False) for a in stats.injuries] + [(a, True) for a in stats.suspensions]
     if not absences:
-        return {"empty": "Nobody missing"} if stats.absences_checked_source else {}
+        # No checked source = we do not know; never let that read as a fit squad
+        return {"empty": "Nobody missing" if stats.absences_checked_source else "No data"}
     critical = {id(a) for a in stats.critical_absences}
     absences.sort(key=lambda ab: (id(ab[0]) not in critical, ab[0].status != InjuryStatus.OUT))
     return {
