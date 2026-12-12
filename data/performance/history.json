@@ -4634,5 +4634,200 @@
         "post_mortem": ""
       }
     ]
+  },
+  {
+    "draw_number": 4982,
+    "draw_date": "2026-12-04",
+    "appended_at": "2026-12-12T08:31:05.956242+00:00",
+    "total_correct": 9,
+    "total_games": 13,
+    "accuracy_pct": 69.2,
+    "singles_correct": 1,
+    "singles_total": 4,
+    "doubles_correct": 7,
+    "doubles_total": 8,
+    "full_covered": true,
+    "market_correct": 7,
+    "games": [
+      {
+        "game_number": 1,
+        "home_team": "Brentford",
+        "away_team": "Manchester City",
+        "our_prediction": [
+          "2",
+          "X"
+        ],
+        "selection_type": "double",
+        "actual_result": "X",
+        "correct": true,
+        "confidence": 0.63,
+        "post_mortem": ""
+      },
+      {
+        "game_number": 2,
+        "home_team": "Manchester United",
+        "away_team": "Coventry",
+        "our_prediction": [
+          "1",
+          "X",
+          "2"
+        ],
+        "selection_type": "full",
+        "actual_result": "1",
+        "correct": true,
+        "confidence": 0.59,
+        "post_mortem": ""
+      },
+      {
+        "game_number": 3,
+        "home_team": "Aston Villa",
+        "away_team": "Crystal Palace",
+        "our_prediction": [
+          "1"
+        ],
+        "selection_type": "single",
+        "actual_result": "X",
+        "correct": false,
+        "confidence": 0.8,
+        "post_mortem": "Predicted 1 (single, conf=0.80) but result was X. BORDERLINE SINGLE: This was a marginal single pick. Consider whether it should have been a double. IGNORED RISKS: Risk flags were noted but not weighted enough: DROPPED [2]: Palace have zero away wins in last five, lost 3+ in four of those games — no case to include the away win; H2H historically has been dangerous for Villa at home — Palace won 5-0 and 3-0 in earlier seasons — but that Palace side had Olise and a very different attacking unit. DRAW MISSED: Draws are underrated when teams are closely matched. Check if league position differential was <5 and odds were tight."
+      },
+      {
+        "game_number": 4,
+        "home_team": "Leeds",
+        "away_team": "Ipswich",
+        "our_prediction": [
+          "1"
+        ],
+        "selection_type": "single",
+        "actual_result": "1",
+        "correct": true,
+        "confidence": 0.78,
+        "post_mortem": ""
+      },
+      {
+        "game_number": 5,
+        "home_team": "Nottingham Forest",
+        "away_team": "Brighton",
+        "our_prediction": [
+          "2",
+          "X"
+        ],
+        "selection_type": "double",
+        "actual_result": "X",
+        "correct": true,
+        "confidence": 0.65,
+        "post_mortem": ""
+      },
+      {
+        "game_number": 6,
+        "home_team": "Bournemouth",
+        "away_team": "Hull",
+        "our_prediction": [
+          "1"
+        ],
+        "selection_type": "single",
+        "actual_result": "2",
+        "correct": false,
+        "confidence": 0.88,
+        "post_mortem": "Predicted 1 (single, conf=0.88) but result was 2. OVERCONFIDENCE: High-confidence single failed. Were multiple independent signals truly aligned, or were they correlated? IGNORED RISKS: Risk flags were noted but not weighted enough: DROPPED [2]: Hull missing McBurnie removes their primary goal threat — the away win has no meaningful supporting case; Bournemouth's odds of 1.4 price in the dominant position correctly — only real risk is an unlikely defensive collapse."
+      },
+      {
+        "game_number": 7,
+        "home_team": "Cardiff",
+        "away_team": "Lincoln",
+        "our_prediction": [
+          "1",
+          "X"
+        ],
+        "selection_type": "double",
+        "actual_result": "1",
+        "correct": true,
+        "confidence": 0.65,
+        "post_mortem": ""
+      },
+      {
+        "game_number": 8,
+        "home_team": "Charlton",
+        "away_team": "Birmingham",
+        "our_prediction": [
+          "2",
+          "X"
+        ],
+        "selection_type": "double",
+        "actual_result": "1",
+        "correct": false,
+        "confidence": 0.73,
+        "post_mortem": "Predicted 2/X (double, conf=0.73) but result was 1. IGNORED RISKS: Risk flags were noted but not weighted enough: DROPPED [1]: Charlton's home form does not establish a dominant home advantage against an in-form side of Birmingham's calibre; Doubts around Charlton's Bindon and Campbell (unverified via structured source) could further impact their defensive stability. WRONG DROPOUT: The dropped outcome (1) was the actual result. Market or form signals may have been misleading."
+      },
+      {
+        "game_number": 9,
+        "home_team": "Norwich",
+        "away_team": "Wrexham",
+        "our_prediction": [
+          "1"
+        ],
+        "selection_type": "single",
+        "actual_result": "X",
+        "correct": false,
+        "confidence": 0.78,
+        "post_mortem": "Predicted 1 (single, conf=0.78) but result was X. BORDERLINE SINGLE: This was a marginal single pick. Consider whether it should have been a double. IGNORED RISKS: Risk flags were noted but not weighted enough: DROPPED [2]: Wrexham missing three forwards through injury — the away win has almost no attacking mechanism to deliver it; Norwich's xG overperformance (+0.54 actual vs expected over 5 games) suggests some regression risk, but Wrexham's injuries mitigate this. DRAW MISSED: Draws are underrated when teams are closely matched. Check if league position differential was <5 and odds were tight."
+      },
+      {
+        "game_number": 10,
+        "home_team": "Portsmouth",
+        "away_team": "West Bromwich",
+        "our_prediction": [
+          "2",
+          "X"
+        ],
+        "selection_type": "double",
+        "actual_result": "2",
+        "correct": true,
+        "confidence": 0.75,
+        "post_mortem": ""
+      },
+      {
+        "game_number": 11,
+        "home_team": "Stoke",
+        "away_team": "Queens Park Rangers",
+        "our_prediction": [
+          "1",
+          "X"
+        ],
+        "selection_type": "double",
+        "actual_result": "1",
+        "correct": true,
+        "confidence": 0.68,
+        "post_mortem": ""
+      },
+      {
+        "game_number": 12,
+        "home_team": "Wolverhampton",
+        "away_team": "Southampton",
+        "our_prediction": [
+          "1",
+          "X"
+        ],
+        "selection_type": "double",
+        "actual_result": "1",
+        "correct": true,
+        "confidence": 0.73,
+        "post_mortem": ""
+      },
+      {
+        "game_number": 13,
+        "home_team": "Peterborough",
+        "away_team": "Oxford",
+        "our_prediction": [
+          "2",
+          "X"
+        ],
+        "selection_type": "double",
+        "actual_result": "X",
+        "correct": true,
+        "confidence": 0.63,
+        "post_mortem": ""
+      }
+    ]
   }
 ]

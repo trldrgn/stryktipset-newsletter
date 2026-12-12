@@ -1,0 +1,322 @@
+{
+  "draw_number": 4983,
+  "draw_date": "2026-12-12",
+  "saved_at": "2026-12-12T08:38:52.995281+00:00",
+  "executive_summary": "Draw #4983 is shaped by two dominant injury stories: Chelsea arrive at the Etihad missing five confirmed players including their top scorer, while Swansea travel to Charlton with six absentees gutting their midfield and attack. League-leading Wolves and a fully fit Man City are the clearest singles, though Wolves' own five reported absences (unverified by structured source) introduce modest doubt. Only two games confidently exceed the 0.80 singles threshold — analysts should treat Liverpool vs Leeds, Fulham vs Brentford, and the Championship mid-table clashes as doubles and tread carefully around Portsmouth vs Birmingham and Notts County vs Plymouth, where signals are genuinely muddled.",
+  "value_radar": [
+    "Game 7 (Charlton 1 at 3.40): Swansea carry six reportedly absent players into a fixture where their away form reads 1W in last 5 away — the market price implies Swansea are favourites, which looks structurally wrong given the context.",
+    "Game 4 (Brentford 2 at 2.45): Fulham have seven confirmed absentees from structured FPL data, including their top assister and their central defensive cover, while Brentford arrive comparatively fresh and in strong form — the draw/Brentford split looks more likely than the public 24/28/48 split suggests, with Brentford's 2 marginally underpriced.",
+    "Game 6 (Southampton 2 at 2.43): Cardiff's structured injury data shows zero absences, but Perplexity confirms a defensive crisis (four to five centre-backs out) leaving Bielik as sole recognised CB. Southampton's promotion-push motivation and superior quality should overcome their three-day rest disadvantage."
+  ],
+  "predictions": [
+    {
+      "game_number": 1,
+      "home_team": "Manchester City",
+      "away_team": "Chelsea",
+      "predicted_outcomes": [
+        "1"
+      ],
+      "selection_type": "single",
+      "confidence": 0.83,
+      "key_factors": [
+        "Chelsea missing top scorer João Pedro plus three confirmed defenders from FPL structured data",
+        "Man City fully fit — zero absences from official FPL feed",
+        "H2H: City unbeaten in four home fixtures vs Chelsea, winning three"
+      ],
+      "risk_flags": [
+        "Chelsea beat Liverpool 3-0 last week — form is volatile and they can click on their day",
+        "Lacroix availability is contested (ESPN vs BBC) — if he is fit Chelsea's defensive crisis is marginally less severe"
+      ],
+      "analysis": "Enzo Maresca's reunion with his former club could scarcely be more asymmetric in terms of squad resources. Manchester City report a clean bill of health from the official FPL feed — not a single player absent — and their home form, while not vintage, includes wins over Leeds and Ipswich plus draws with Arsenal and Fulham. City have the firepower, the depth and the familiarity of the Etihad to their advantage. Mateo Kovačić is listed doubtful by Perplexity's citing of ESPN, but since this is unverified by the structured FPL source, it carries reduced weight.\n\nChelsea's situation is frankly dire for a road trip to the champions. The FPL feed confirms four players out: João Pedro (five goals, three assists — their top scorer), Reece James (a set-piece taker and right flank organiser), Anselmino and Jorrel Hato in central defence. Perplexity adds Lacroix to the list though BBC reportedly say he is fit — the conflict should not mask the reality that Chelsea's defensive and attacking spine is compromised. Xabi Alonso himself confirmed James needs weeks and Pedro needs more training time.\n\nThe H2H record underlines City's dominance at this venue: 3-1, 2-0, 1-1 and 3-0 in the last four meetings, with Chelsea failing to score in two of the last three. Chelsea's away form is poor — one win in their last five on the road, against Everton — and they concede regularly on the counter. City's 14 shots per game average at home and 4.4 on target should prove too much for a makeshift visiting backline.\n\nThe 1.56 price for City is not generous, but given the absence of meaningful counter-signals — no injuries for the home side, depleted visitors, strong H2H, decent home record — this is about as reliable as Premier League singles get this week. The public sitting at 57% home is actually slightly low for a game this lopsided on paper.",
+      "value_note": "1.56 is tight but structurally correct given the asymmetry of absences and H2H weight.",
+      "home_absent_count": 0,
+      "away_absent_count": 4
+    },
+    {
+      "game_number": 2,
+      "home_team": "Liverpool",
+      "away_team": "Leeds",
+      "predicted_outcomes": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "confidence": 0.7,
+      "key_factors": [
+        "Mac Allister and Barcola both SUSPENDED — Liverpool's creative and pressing engine significantly weakened",
+        "Leeds UP-FORM and proved capable of big away results (4-1 at Chelsea)",
+        "Van Dijk 50-50 — if absent, Liverpool's defensive structure is compromised"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Leeds away form 1W in last 5 road trips; H2H at Anfield not established enough to back them",
+        "Liverpool's suspension crisis is genuine — this is not a full-strength home side"
+      ],
+      "analysis": "This is a considerably trickier proposition than the headlines suggest. Liverpool are flagged UP-FORM and sit third, but their injury and suspension list is daunting: Alexis Mac Allister is SUSPENDED until 19 December, Pierre-Ezequiel Barcola likewise suspended, Gravenberch is out, Bradley is out, and Virgil van Dijk is a 50-50 doubt after missing training. That is effectively two of Liverpool's most influential midfielders gone and a centre-back pairing in flux — a meaningful disruption to Arne Slot's preferred system.\n\nLeeds, meanwhile, arrive UP-FORM themselves and have shown they can beat anyone on their day — that 4-1 at Chelsea was not a fluke. Their own absences are real but less critical: Okafor and Aaronson are out, Daniel James is a doubt, Mateo Joseph is unavailable. The core of Farke's side remains largely intact. Leeds' away form is inconsistent (1W in last 5 away), but that one away win came against Chelsea in remarkable fashion.\n\nAt Anfield the structural advantage still lies with Liverpool. Even without Mac Allister and Barcola, Slot has sufficient quality in depth — Szoboszlai, Curtis Jones and others can step up. The 21 shots per game and 6.2 on target at home is a volume that most opponents cannot replicate, and Leeds' 3.6 on target away suggests they will be cautious defensively.\n\nThe draw at 4.1 is not to be dismissed given Liverpool's mid-selection and Leeds' ability to defend deep and frustrate, but the balance of probabilities still points to a home win. The absence of two midfielders keeps confidence from reaching singles territory — this belongs in a double where the draw can be excluded with moderate confidence.",
+      "value_note": "Leeds at 4.5 reflects their inconsistent away record, but their quality means 1X double is the safer coupon play.",
+      "home_absent_count": 7,
+      "away_absent_count": 3
+    },
+    {
+      "game_number": 3,
+      "home_team": "Ipswich",
+      "away_team": "Newcastle",
+      "predicted_outcomes": [
+        "2"
+      ],
+      "selection_type": "single",
+      "confidence": 0.73,
+      "key_factors": [
+        "Ipswich DOWN-FORM — four losses in last five, lowest SoT average in this coupon",
+        "H2H: Newcastle won 4-0 and 3-0 in the two previous meetings",
+        "Newcastle's depth and recent form (W over Man Utd and Brighton) outclasses Ipswich's depleted squad"
+      ],
+      "risk_flags": [
+        "DROPPED [1]: Ipswich haven't beaten Newcastle in recent memory, and their current form is dismal",
+        "Newcastle missing Dedić (suspended) and Livramento — right flank exposed, though Ipswich's attack is too blunt to exploit it"
+      ],
+      "analysis": "Ipswich are in freefall. The DOWN-FORM flag is backed by four losses in their last five, and even their two draws at home included a 2-2 against Aston Villa that might have been a defeat on another day. Their shot volume is worryingly low — 2.6 on target per game is bottom-of-the-table territory — and the absence of Palacios in midfield and Furlong in defence further limits Gary O'Neil's options.\n\nNewcastle come into this off a painful Tyne-Wear derby defeat to Sunderland, which will have sharpened focus. Eddie Howe's men have been difficult to beat in recent weeks — wins over Brighton and Manchester United, draws with Arsenal and Fulham — and their defensive solidity is genuine. Dedić is suspended, Livramento is out with a hamstring issue, and Jaouen is unavailable, meaning the right flank of Newcastle's defence will need reorganisation. But the depth in Howe's squad is considerably greater than O'Neil's.\n\nThe historical pattern between these clubs is damning for Ipswich: Newcastle won 4-0 and 3-0 in the two previous Premier League meetings at Portman Road and St James' Park respectively. Ipswich have not laid a glove on them. At 2.1 the away win is what the market endorses and the data supports it — Newcastle's 3.8 on-target average versus Ipswich's soft defence is a mismatch.\n\nThis is a game where the away price is fair value. Newcastle without Dedić and Livramento are not at full strength but are still comfortably the superior team. The double covering Newcastle and a draw is the prudent approach, though the case for a straight Newcastle selection is strong.",
+      "value_note": "2.1 on Newcastle is fair given the structural mismatch — not exceptional value but well-supported.",
+      "home_absent_count": 2,
+      "away_absent_count": 3
+    },
+    {
+      "game_number": 4,
+      "home_team": "Fulham",
+      "away_team": "Brentford",
+      "predicted_outcomes": [
+        "2",
+        "X"
+      ],
+      "selection_type": "double",
+      "confidence": 0.7,
+      "key_factors": [
+        "Fulham missing seven confirmed players including top assister King and suspended Bassey",
+        "Brentford in excellent recent form (D vs City, D vs Arsenal, W 4-0 vs Man Utd)",
+        "Fulham DOWN-FORM even before this injury crisis deepened"
+      ],
+      "risk_flags": [
+        "DROPPED [1]: Fulham's injury crisis is severe — first-team depth exhausted in multiple positions",
+        "H2H historically favours Fulham at home (3-1, 2-1 in last two home meetings) — small contrarian risk for Brentford"
+      ],
+      "analysis": "The west London derby arrives at Craven Cottage under extraordinary circumstances for Fulham. The FPL data confirms seven players unavailable: Josh King (top assister, out six weeks with ankle), Calvin Bassey (suspended, five yellow cards), Ryan Sessegnon (hamstring, eight weeks), Hugo Larsson (doubtful/likely out), Oscar Bobb, Emile Smith Rowe, and backup goalkeeper Lecomte. This is not squad rotation — this is a first-team core that has been hollowed out, particularly in midfield and wide positions.\n\nBrentford, in refreshing contrast, arrive comparatively healthy. The FPL list includes Collins, Wilson, Milambo, Hickey, Henry and Schuster as unavailable, but Thomas Frank's squad has the depth to absorb those losses — several of these are fringe contributors. Their recent form is excellent: they drew with Manchester City and Arsenal before dismantling Manchester United 4-0 away. At Craven Cottage they also drew last season and took a heavy defeat the year before that at their own ground, so this is not a fixture where Brentford simply roll over.\n\nFulham's home form has been patchy even at full strength — a 1-2 loss to Bournemouth, a draw with Newcastle, nothing convincing. Without King and Bassey in particular they lose both creative juice and defensive cover on the left. The DOWN-FORM flag is accurate and reinforced by this injury crisis.\n\nThe public sitting at 48% for Brentford despite them being away feels like honest assessment. At 2.45 Brentford are priced correctly or possibly slight value. The draw at 3.7 reflects the defensive solidity both sides can muster even in disrupted circumstances. Dropping the home win here is straightforward.",
+      "value_note": "Brentford 2 at 2.45 looks slightly undervalued given the scale of Fulham's absentee list.",
+      "home_absent_count": 7,
+      "away_absent_count": 6
+    },
+    {
+      "game_number": 5,
+      "home_team": "Blackburn",
+      "away_team": "Derby",
+      "predicted_outcomes": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "confidence": 0.7,
+      "key_factors": [
+        "Derby FATIGUE — only 3 days' rest, travelling from relegation zone",
+        "Derby's away form: 1W in last 5 road trips with heavy defeats at Wolves and Southampton",
+        "Blackburn's home record solid with rest advantage (4d vs 3d)"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Derby's away form and fatigue make the away win the least likely of the three outcomes",
+        "Carter reportedly out for Blackburn (unverified by structured data) — could disrupt defensive shape"
+      ],
+      "analysis": "Blackburn are managed by interim boss Damien Johnson — not long enough in post for the new manager bounce to register as a strong signal in either direction, but enough to generate some short-term organisational uncertainty. Perplexity reports Hayden Carter out with an injury sustained against Charlton, though this is unverified by the structured source which returned empty. If Carter is indeed out, Blackburn's defensive selection becomes a problem, but structurally the home side still carries the advantage of a decent home record and an opponent in deep trouble.\n\nDerby sit 23rd — in the Championship relegation zone — and carry a FATIGUE flag, having played three days ago with only three days' rest ahead of this fixture. Their away record over the last five reads 1W-1D-3L, with the losses coming at Wolves (3-0), Southampton (2-0) and Millwall (4-1). The improvement under John Eustace is real — Matt Clarke's return to fitness gives them a defensive anchor — but travelling to Ewood Park fatigued and with an away record this poor does not set up a strong away case.\n\nH2H is mixed: Derby won the last two meetings between these clubs (3-1 and 2-1), but Blackburn won 4-2 two seasons ago. This is a balanced rivalry historically, but the current circumstances tilt toward the home side. Blackburn's home form (3W-1D-1L in last five at home) is solid, their shot volume is healthy, and they have the rest advantage.\n\nThe 2.05 on Blackburn is not generous but represents fair value for a home team with rest and league position on their side against a fatigued relegation-zone visitor. This sits comfortably in a double rather than as a standalone single.",
+      "value_note": "2.05 is not eye-catching but structurally justified — combine in a double.",
+      "home_absent_count": 0,
+      "away_absent_count": 0
+    },
+    {
+      "game_number": 6,
+      "home_team": "Cardiff",
+      "away_team": "Southampton",
+      "predicted_outcomes": [
+        "2",
+        "X"
+      ],
+      "selection_type": "double",
+      "confidence": 0.72,
+      "key_factors": [
+        "Cardiff's defensive crisis (reportedly 5 defenders out, Bielik sole recognised CB) — corroborated by BBC Sport",
+        "Southampton promotion-chasing with superior quality across the pitch",
+        "Cardiff DOWN-FORM — 0-3, 0-4, 1-2 in recent away fixtures and losses at home too"
+      ],
+      "risk_flags": [
+        "DROPPED [1]: Cardiff's defensive emergency makes a home clean sheet almost impossible to envisage",
+        "Southampton FATIGUE (3d rest) could allow Cardiff to exploit early transitions — late game could get interesting"
+      ],
+      "analysis": "Cardiff City are navigating what can only be described as a defensive emergency. While the structured data returns empty for absences, Perplexity's preview — corroborated by BBC Sport's own framing — confirms that Will Fish, Dylan Lawlor, Gabriel Osho, Calum Chambers and Perry Ng are all out, leaving Krystian Bielik as the only recognised senior centre-back. Callum Robinson is also sidelined. This level of defensive depletion in a Championship club is extraordinary, and even though these absences come from Perplexity rather than structured source, the narrative is consistent and BBC-sourced — treat this as highly credible.\n\nCardiff have also managed only one competitive rest day more than Southampton, who arrive FATIGUED on three days' rest after their midweek fixture. Southampton's away form is mixed — a 4-1 thrashing at Wolves, a draw at Sheffield United, a loss at Preston — but they remain promotion-chasing and sit fifth in the Championship. The quality differential between a fully fit Southampton and a Cardiff side forced to field emergency defenders is stark.\n\nCardiff's home form in isolation has shown character — that 5-4 win over Burnley and 3-3 draw with West Ham suggest they can score — but they leak goals and their recent results (0-3 Swansea, 0-4 Preston, 1-2 Norwich) point to a team losing cohesion. The DOWN-FORM flag is deserved.\n\nSouthampton's fatigue is a genuine concern, but against a team unable to field a recognised centre-back pairing, they should have enough to manage. The 2.43 on the away win represents genuine value for a promotion outfit against a side in defensive crisis.",
+      "value_note": "Southampton 2 at 2.43 looks mispriced given Cardiff's reported defensive crisis — BBC-corroborated.",
+      "home_absent_count": 0,
+      "away_absent_count": 0
+    },
+    {
+      "game_number": 7,
+      "home_team": "Charlton",
+      "away_team": "Swansea",
+      "predicted_outcomes": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "confidence": 0.71,
+      "key_factors": [
+        "Swansea reportedly missing six players including striker Idah and two midfielders (unverified by structured source but BBC-corroborated)",
+        "Swansea away form: 1W in last 5 away, including a 0-5 at QPR",
+        "Charlton's strong home form: 3W in last 5 at The Valley with 5.6 SoT/g"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Swansea's away form and reported injury crisis make the away win the most dangerous outcome to include",
+        "Swansea absences are from Perplexity only — if any key players return, the market price may be more correct"
+      ],
+      "analysis": "Here is the clearest case of market mispricing on this coupon. Swansea are priced at 2.23 as away favourites, with Charlton available at 3.40 to win at home — yet the evidence for Swansea's superiority is severely undermined by their injury list and their catastrophic away form.\n\nPerplexity's preview — drawing on BBC and other Welsh sources — reports six Swansea players out: Jay Fulton (calf, up to a month), Gonçalo Franco (hamstring), Tiago Parente (hamstring), Moussa Yeo (hamstring, out until January), Adam Idah (ankle) and Cameron Burgess (Achilles, season over). That is their starting midfield, their striker and a central defender. Manager Freyr Alexandersson is rebuilding a selection on the fly. Crucially, structured data returns empty here, so these absences are Perplexity-only — but the detail is specific and attribution is BBC, raising credibility significantly.\n\nSwansea's away form makes grim reading regardless: 1W in their last five away fixtures, with a 0-5 thrashing at QPR, a 1-3 at Portsmouth and a 1-2 at Birmingham in the recent sequence. This is not a team comfortable on the road even at full strength.\n\nCharlton, by contrast, have won three of their last five at The Valley, including a 4-0 demolition of Lincoln and a 2-1 win over Birmingham. Their SoT at home (5.6/g) is genuinely impressive. The momentum and injury context both point toward the home side. The draw at 3.45 is similarly interesting. This is one of the most compelling contrarian cases on the coupon — Charlton 1 or X/1 double look like the plays.",
+      "value_note": "Charlton 1 at 3.40 is excellent value if Swansea's reported six absences are accurate — a genuinely contrarian play.",
+      "home_absent_count": 0,
+      "away_absent_count": 0
+    },
+    {
+      "game_number": 8,
+      "home_team": "Portsmouth",
+      "away_team": "Birmingham",
+      "predicted_outcomes": [
+        "1",
+        "X",
+        "2"
+      ],
+      "selection_type": "full",
+      "confidence": 0.52,
+      "key_factors": [
+        "Portsmouth FATIGUE — only 3 days' rest vs Birmingham's 4",
+        "Portsmouth's SoT of 2.2/g at home is worryingly low for a home favourite",
+        "Birmingham DOWN-FORM but historically strong at Fratton Park (4-0 win two seasons ago)"
+      ],
+      "risk_flags": [
+        "Injury data unavailable for both sides beyond structured empty — genuine information gap",
+        "Portsmouth's low attacking output may not be enough to break down Birmingham's shape"
+      ],
+      "analysis": "This is the least tractable fixture on the coupon. Neither the structured injury data nor the market provides a clear steer. Both squads report zero confirmed absences from structured sources, and injury data is essentially unavailable beyond that.\n\nPortsmouth carry a FATIGUE flag — three days' rest — and their home record is mixed: wins over West Ham and Millwall, but losses to West Brom and Stoke at Fratton Park and a loss at Wrexham away. John Mousinho's side are targeting the play-offs, but their SoT average of 2.2 per game at home is notably low, suggesting they grind results rather than dominate. Birmingham are DOWN-FORM — four losses in their last five overall, including a 2-4 home defeat to Bolton — but they carry a 5.0 SoT average away and can be dangerous in transition.\n\nH2H is intriguing: a 1-1 last season, but Birmingham won 4-0 at Fratton Park in the season before. Portsmouth's fatigue and low shot volume give Birmingham a real chance of extending their historically good record here. At 2.5 the away win is marginally preferred by the market, and Birmingham's shot numbers support their inclusion.\n\nThe draw at 3.35 is live given Portsmouth's tendency to grind narrow results and Birmingham's inconsistency. With no clear edge, the most honest assessment is a toss-up between draw and Birmingham win — this is the full on the coupon.",
+      "value_note": "",
+      "home_absent_count": 0,
+      "away_absent_count": 0
+    },
+    {
+      "game_number": 9,
+      "home_team": "Sheffield U",
+      "away_team": "Burnley",
+      "predicted_outcomes": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "confidence": 0.65,
+      "key_factors": [
+        "Burnley FATIGUE (3d rest) and relegation desperation — will defend stubbornly",
+        "Sheffield United's draw-heavy form (four draws in last five) — X at 3.8 is live",
+        "H2H: Burnley have won the last four meetings, including three at Bramall Lane"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Burnley's away form is mixed and their fatigue is real, but their H2H record makes outright exclusion uncomfortable — this double is risky",
+        "Sheffield United's draw tendency means 1 alone is not a confident single"
+      ],
+      "analysis": "Sheffield United are draw specialists this season to an almost comical degree. Their last five results read D-D-D-D-W, with the solitary win being a 4-0 dismantling of Watford. At home the pattern is similar: D vs West Ham, D vs Southampton, W vs Watford, W vs Wrexham, D vs Derby. They find ways to control games without necessarily winning them. At 1.97 they are slight favourites, and against a Burnley side in relegation trouble, the expectation is that they should convert at Bramall Lane.\n\nBurnley arrive with the FATIGUE flag — three days' rest — and sit 22nd, in acute relegation trouble. Away from home they have drawn at Southampton and QPR, beaten Millwall and lost at Cardiff and Lincoln. Their motivation is desperate: they need points. But their away SoT (5.2/g) is actually higher than Sheffield United's home SoT, which speaks to Burnley's willingness to attack rather than simply park.\n\nThe historical record is uncomfortable for United: Burnley have won the last four H2H meetings convincingly (5-0, 2-1, 2-0, 4-1 — three of which involved Sheffield United at Bramall Lane). That pattern warrants genuine respect. Against a motivated opponent with better historical record, Sheffield United's draw tendency is very real — the X at 3.8 looks like live value.\n\nNevertheless, the FATIGUE and relegation-zone context for Burnley, combined with Sheffield United's home advantage and need for three points in the play-off race, slightly tips the balance toward a narrow home win. This is a double play — 1X — rather than a confident single.",
+      "value_note": "X at 3.8 looks slightly undervalued given Sheffield United's draw pattern and Burnley's strong H2H record.",
+      "home_absent_count": 0,
+      "away_absent_count": 0
+    },
+    {
+      "game_number": 10,
+      "home_team": "West Ham",
+      "away_team": "Bristol City",
+      "predicted_outcomes": [
+        "1"
+      ],
+      "selection_type": "single",
+      "confidence": 0.76,
+      "key_factors": [
+        "Bristol City DOWN-FORM and FATIGUED — 3d rest, five losses in last six, dreadful away record",
+        "Bristol City managerless (Carey interim) — disruption rather than bounce",
+        "West Ham's shot volume (20.4/g) should overwhelm City's limited defensive resources"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Bristol City's away form, fatigue and managerial chaos make the away win the least viable of the three outcomes",
+        "Bowen reportedly out for West Ham (unverified) — if true, reduces attacking threat and may allow Bristol City to stay competitive longer"
+      ],
+      "analysis": "West Ham need this. Scott Parker's position is reportedly under scrutiny after a disappointing run — the BBC framing this as a must-win home game against the Championship's bottom side is accurate. Bristol City arrive without a manager, with Louis Carey taking interim charge after Michael Skubala's dismissal. The new manager bounce is a theoretical positive for Bristol City, but Carey is an interim appointment rather than a transformational hire, and the data provides little reason to back a struggling side on three days' rest.\n\nPerplexity reports Jarrod Bowen out with a calf injury — a significant loss for West Ham given his creativity — but this is unverified by the structured source which returned empty. If Bowen is indeed absent, West Ham's attack is blunted. Even so, their 20.4 shots per game and 4.6 on target at home speaks to a side that generates chances even when not at their best.\n\nBristol City are DOWN-FORM and FATIGUED: five losses in their last six, with the goal difference in those games being catastrophic (0-3, 2-4, 0-1, 0-2 in recent away matches). They have not won away from home in three straight road trips. The 7.5 price on a Bristol City win essentially concedes this is a home banker — and structurally, West Ham are right to be short-priced here despite their own inconsistency.\n\nThe West Ham home form has included frustrating draws and defeats, but against a rudderless, fatigued side this deep in trouble, the probability of a home win is high. At 1.43 the price is tight, but the confidence is reasonable. This belongs in a strong double rather than as a standalone single given West Ham's own shakiness.",
+      "value_note": "1.43 is tight; pair with another selection rather than take as a standalone.",
+      "home_absent_count": 0,
+      "away_absent_count": 0
+    },
+    {
+      "game_number": 11,
+      "home_team": "Wolverhampton",
+      "away_team": "Millwall",
+      "predicted_outcomes": [
+        "1"
+      ],
+      "selection_type": "single",
+      "confidence": 0.8,
+      "key_factors": [
+        "Wolves P1, UP-FORM, 5 consecutive home wins, 21.6 shots/g at home",
+        "Millwall DOWN-FORM with 1W in last 5 away fixtures",
+        "Wolves' home record is dominant regardless of opposition quality"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Millwall's away form and down-trend make the away win extremely unlikely",
+        "Five reported Wolves absences (unverified by structured source) could disrupt defensive and attacking shape if accurate"
+      ],
+      "analysis": "Wolves sit top of the Championship and have won five of their last five home fixtures, scoring freely across all of them: 4-1 Southampton, 3-0 Derby, 2-1 Charlton, 3-0 Cardiff, 1-0 Watford. This is a home record of dominant authority, and their UP-FORM flag reflects a side peaking at exactly the right time of the season. At 1.55 the market is pricing in something close to certainty, and much of the case supports that assessment.\n\nThe complication is in the injury list. Perplexity reports five Wolves absences — Jordan James (hamstring), Yerson Mosquera (hamstring), Jean-ic Nerlegarde (illness), Ghislain Konan (long-term) and Raúl Jiménez (out until new year), plus Sean Neave as a doubt. These are unverified by the structured source, which returned empty. If accurate, this would remove a midfielder, two defenders and their established striker. Gary O'Neil would need to reorganise significantly. That said, the structured empty source here may simply reflect the data feed's lack of Championship structured coverage — these Perplexity absences are plausible and BBC-attributed, so they should be treated as 'reportedly out, credible.'\n\nMillwall are DOWN-FORM — four defeats in their last five, their away record reading 1W-0D-4L — and they simply don't have the quality to outmanoeuvre a home side this cohesive even at reduced strength. Set-piece threat from Ladislav Krejčí and Wolves' organisational discipline should prove sufficient.\n\nThe 1.55 price reflects genuine, earned superiority. Even with five reported absentees, Wolves lead the Championship for a reason, and Millwall's away record and form do not suggest they can exploit any weaknesses. This is the second-strongest single on the coupon behind Man City.",
+      "value_note": "1.55 is fair — Wolves' home dominance is real and Millwall offer minimal away threat.",
+      "home_absent_count": 0,
+      "away_absent_count": 0
+    },
+    {
+      "game_number": 12,
+      "home_team": "Milton Keynes Dons",
+      "away_team": "Cambridge",
+      "predicted_outcomes": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "confidence": 0.7,
+      "key_factors": [
+        "MK Dons scored 12 goals in last two home games — 6-2 and 6-1",
+        "11 days' rest for both teams removes any fatigue differential",
+        "MK Dons' home SoT (6.2/g) the highest on the coupon"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Cambridge's away record is decent but their recent 0-3 at Leyton Orient and inconsistency away make an away win the weakest of the three options",
+        "H2H: last two meetings were both 1-1 draws — Cambridge are capable of frustrating MK Dons"
+      ],
+      "analysis": "MK Dons are playing with extraordinary confidence at Stadium MK right now. Back-to-back home results of 6-2 versus Burton and 6-1 versus Doncaster have been followed by a goalless draw with Notts County, and before that a 4-1 win over Bromley and 2-1 over Luton. The return to this fixture after eleven days' rest means Paul Warne's side are as fresh as they will be all month, and their 6.2 shots on target per home game is the most threatening home SoT figure on the entire coupon this week.\n\nCambridge arrive as a solid League One side sitting seventh, with a reasonable away record — 2W-2D-1L in their last five road trips — and the ability to cause problems on the counter, as evidenced by their 3-0 win over Leicester and 2-1 at Peterborough. Neil Harris is an experienced manager and his side is not to be taken lightly.\n\nStructured data confirms no injuries on either side, and both teams share the same eleven-day rest window. The edge comes almost entirely from MK Dons' home form — genuinely exceptional at the moment — and their shot volume advantage (6.2 vs Cambridge's 4.0 on target). H2H in this division has produced two 1-1 draws, which does introduce some draw risk.\n\nAt 1.97 MK Dons represent fair value for a home side in this run of form. Cambridge are good enough to nick a draw but not convincing enough in this form to win away at a side scoring 12 goals in their last two home games.",
+      "value_note": "MK Dons 1 at 1.97 is fair value — their home form is extraordinary and Cambridge can't match that firepower.",
+      "home_absent_count": 0,
+      "away_absent_count": 0
+    },
+    {
+      "game_number": 13,
+      "home_team": "Notts County",
+      "away_team": "Plymouth",
+      "predicted_outcomes": [
+        "X",
+        "1"
+      ],
+      "selection_type": "double",
+      "confidence": 0.55,
+      "key_factors": [
+        "Plymouth reportedly missing four players including Pleguezuelo (ankle surgery) — BBC-attributed, credible",
+        "Notts County's home draw tendency (4 draws in last 5 at home) suggests X is live",
+        "Plymouth DOWN-FORM with poor recent away record (1W in last 5 away)"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Plymouth's away record, down-form and reported absences make an away win the least supported outcome",
+        "Injury data for Notts County is structurally empty — no certainty about their own fitness state"
+      ],
+      "analysis": "This is the most genuinely uncertain fixture of the thirteen. Notts County sit 19th in League One and have drawn four of their last five home fixtures — a pattern that makes them serial frustrators rather than serial winners. Only one victory at Meadow Lane in the recent run, and their SoT average of 3.6 is modest. Manager Martin Paterson is building momentum but progress is slow.\n\nPlymouth are DOWN-FORM and reportedly missing four players: Julio Pleguezuelo (ankle surgery), Michael Baidoo, Wes Harding and Matthew Sorinola, all out for the Notts County match per BBC Sport. These absences are Perplexity-sourced but BBC-attributed and specific — treat them as credible. Plymouth have won only one of their last five away matches (a 3-2 at Cambridge), losing 3-0 at Sheffield Wednesday and 3-0 at Stevenage, suggesting they concede freely on the road.\n\nWith Plymouth depleted and DOWN-FORM, and Notts County's draw tendency meaning they rarely lose at home in this league, the most likely outcome is a low-scoring affair that ends level. The 3.60 on the draw is live and arguably the most honest assessment of a fixture where both teams are mediocre and poorly equipped to win decisively. A home win at 2.43 is the second most likely scenario, with Plymouth's absences making a clean away win less plausible.\n\nThis is a full-on-the-coupon level game — too many unknowns and too much competitive balance to pick a confident winner. Play the double covering home win and draw.",
+      "value_note": "X at 3.60 looks interesting given Notts County's draw pattern and Plymouth's depleted state — both pointing toward stalemate.",
+      "home_absent_count": 0,
+      "away_absent_count": 0
+    }
+  ]
+}
