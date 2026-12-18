@@ -1,0 +1,186 @@
+{
+  "draw_number": 4983,
+  "draw_date": "2026-12-12",
+  "evaluated_at": "2026-12-18T20:52:54.059724+00:00",
+  "results": [
+    {
+      "game_number": 1,
+      "home_team": "Manchester City",
+      "away_team": "Chelsea",
+      "our_prediction": [
+        "1"
+      ],
+      "selection_type": "single",
+      "actual_result": "X",
+      "correct": false,
+      "confidence": 0.8,
+      "post_mortem": "Predicted 1 (single, conf=0.80) but result was X. BORDERLINE SINGLE: This was a marginal single pick. Consider whether it should have been a double. IGNORED RISKS: Risk flags were noted but not weighted enough: City played UCL 3 days ago; rotation likely, may field weakened XI; DROPPED [X]: no genuine case for a draw — Chelsea's injury list removes their defensive backbone and attacking focal point, while City have quality to spare even with rotation. DRAW MISSED: Draws are underrated when teams are closely matched. Check if league position differential was <5 and odds were tight."
+    },
+    {
+      "game_number": 2,
+      "home_team": "Liverpool",
+      "away_team": "Leeds",
+      "our_prediction": [
+        "1",
+        "X",
+        "2"
+      ],
+      "selection_type": "full",
+      "actual_result": "X",
+      "correct": true,
+      "confidence": 0.57,
+      "post_mortem": ""
+    },
+    {
+      "game_number": 3,
+      "home_team": "Ipswich",
+      "away_team": "Newcastle",
+      "our_prediction": [
+        "2",
+        "X"
+      ],
+      "selection_type": "double",
+      "actual_result": "2",
+      "correct": true,
+      "confidence": 0.73,
+      "post_mortem": ""
+    },
+    {
+      "game_number": 4,
+      "home_team": "Fulham",
+      "away_team": "Brentford",
+      "our_prediction": [
+        "2",
+        "X"
+      ],
+      "selection_type": "double",
+      "actual_result": "2",
+      "correct": true,
+      "confidence": 0.72,
+      "post_mortem": ""
+    },
+    {
+      "game_number": 5,
+      "home_team": "Blackburn",
+      "away_team": "Derby",
+      "our_prediction": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "actual_result": "2",
+      "correct": false,
+      "confidence": 0.68,
+      "post_mortem": "Predicted 1/X (double, conf=0.68) but result was 2. IGNORED RISKS: Risk flags were noted but not weighted enough: H2H: Derby won the last two meetings between these sides — 3-1 and 2-1; Blackburn's midfield is decimated (Morsy, Forshaw, Alebiosu all out) which could restrict creativity; DROPPED [2]: Derby's away record is among the worst in the division; no structural basis to back them on the road. WRONG DROPOUT: The dropped outcome (2) was the actual result. Market or form signals may have been misleading."
+    },
+    {
+      "game_number": 6,
+      "home_team": "Cardiff",
+      "away_team": "Southampton",
+      "our_prediction": [
+        "2"
+      ],
+      "selection_type": "single",
+      "actual_result": "1",
+      "correct": false,
+      "confidence": 0.76,
+      "post_mortem": "Predicted 2 (single, conf=0.76) but result was 1. BORDERLINE SINGLE: This was a marginal single pick. Consider whether it should have been a double. IGNORED RISKS: Risk flags were noted but not weighted enough: Cardiff's home record (W5 D4 L1) is legitimately strong — their home support keeps them competitive; Southampton's away record W2 D4 L4 is inconsistent — not a dominant travelling side; DROPPED [1]: With potentially only one recognised senior CB, Cardiff's defence cannot contain a Championship-quality Southampton attack."
+    },
+    {
+      "game_number": 7,
+      "home_team": "Charlton",
+      "away_team": "Swansea",
+      "our_prediction": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "actual_result": "X",
+      "correct": true,
+      "confidence": 0.63,
+      "post_mortem": ""
+    },
+    {
+      "game_number": 8,
+      "home_team": "Portsmouth",
+      "away_team": "Birmingham",
+      "our_prediction": [
+        "2",
+        "X"
+      ],
+      "selection_type": "double",
+      "actual_result": "2",
+      "correct": true,
+      "confidence": 0.63,
+      "post_mortem": ""
+    },
+    {
+      "game_number": 9,
+      "home_team": "Sheffield U",
+      "away_team": "Burnley",
+      "our_prediction": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "actual_result": "1",
+      "correct": true,
+      "confidence": 0.65,
+      "post_mortem": ""
+    },
+    {
+      "game_number": 10,
+      "home_team": "West Ham",
+      "away_team": "Bristol City",
+      "our_prediction": [
+        "1"
+      ],
+      "selection_type": "single",
+      "actual_result": "1",
+      "correct": true,
+      "confidence": 0.86,
+      "post_mortem": ""
+    },
+    {
+      "game_number": 11,
+      "home_team": "Wolverhampton",
+      "away_team": "Millwall",
+      "our_prediction": [
+        "1"
+      ],
+      "selection_type": "single",
+      "actual_result": "X",
+      "correct": false,
+      "confidence": 0.87,
+      "post_mortem": "Predicted 1 (single, conf=0.87) but result was X. OVERCONFIDENCE: High-confidence single failed. Were multiple independent signals truly aligned, or were they correlated? IGNORED RISKS: Risk flags were noted but not weighted enough: Wolves missing five players including Jiménez and two key midfielders — depth tested; Millwall xGF underperformance of -0.46 in 5 games cuts both ways — they may be due a correction against a Wolves defence that could yield chances; DROPPED [2]: Millwall's away record and form make a road win near-impossible given the gap in quality and home form. DRAW MISSED: Draws are underrated when teams are closely matched. Check if league position differential was <5 and odds were tight."
+    },
+    {
+      "game_number": 12,
+      "home_team": "Milton Keynes Dons",
+      "away_team": "Cambridge",
+      "our_prediction": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "actual_result": "1",
+      "correct": true,
+      "confidence": 0.6,
+      "post_mortem": ""
+    },
+    {
+      "game_number": 13,
+      "home_team": "Notts County",
+      "away_team": "Plymouth",
+      "our_prediction": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "actual_result": "1",
+      "correct": true,
+      "confidence": 0.58,
+      "post_mortem": ""
+    }
+  ]
+}

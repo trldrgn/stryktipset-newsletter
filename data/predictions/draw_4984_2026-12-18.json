@@ -1,0 +1,360 @@
+{
+  "draw_number": 4984,
+  "draw_date": "2026-12-18",
+  "saved_at": "2026-12-18T21:03:41.258311+00:00",
+  "executive_summary": "A coupon dominated by Premier League injury crises and Championship promotion/relegation drama. Four games carry genuine single-worthy confidence — Man City's decimated Hull visitors, Middlesbrough's unbeaten home fortress against a battered Portsmouth, Southampton's immaculate home record against Blackburn's depleted travellers, and Leeds' UP-FORM surge against a DOWN-FORM Fulham. The standout analytical signal of the week is Liverpool's catastrophic xG underperformance (-1.11 over five games), suggesting a scoring regression is overdue despite a congested fixture schedule. Burnley's W0 D7 L3 home record is the most damning single-team statistic on the coupon and forces a contrarian lean against the public on that one.",
+  "value_radar": [
+    "Game 5 (Burnley vs Stoke): Burnley are priced as home favourites at 2.38 despite not winning a single home league game all season (W0 D7 L3). Stoke are third in the Championship with a decent away record and Burnley are ravaged by seven confirmed absences. The public backing Stoke at 40% looks well-reasoned and the 3.05 represents genuine value on the away win.",
+    "Game 8 (Norwich vs Wolves): Norwich are drifting between interim management and five straight draws while Wolves carry the best defensive xGA in the Championship (0.86 per game season average). The public correctly back Wolves at 47% and the 2.33 is fair value given Wolves' up-form tag and Norwich's managerial instability.",
+    "Game 12 (Reading vs Leicester): Leicester's xG underperformance of -0.86 over their last five games is the largest regression signal on the entire coupon. They are generating 1.76 xGF per game but converting only 1.0 actual goals. A correction is overdue, and the 2.75 for the away win offers value."
+  ],
+  "predictions": [
+    {
+      "game_number": 1,
+      "home_team": "Liverpool",
+      "away_team": "Tottenham",
+      "predicted_outcomes": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "confidence": 0.72,
+      "key_factors": [
+        "Liverpool xG underperformance of -1.11 over last 5 games — strong regression signal toward more goals",
+        "Van Dijk at 25% chance of playing — makeshift centre-back pairing against up-front pressure",
+        "Liverpool FATIGUE: only 2 days rest after EFL Cup, 3 games in 14 days",
+        "Tottenham missing three wide attackers (Sávio, Odobert, Mudryk) — blunted attack",
+        "H2H: Liverpool have beaten or drawn with Spurs in every recent Anfield fixture"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Tottenham W2 D2 L3 away this season, missing three wide players, Liverpool H2H dominance at Anfield",
+        "Van Dijk's absence (effectively confirmed out at 25% chance) leaves Liverpool's backline badly exposed — lifts draw probability"
+      ],
+      "analysis": "This is a game where the narrative of two rebuilding clubs obscures a significant contextual imbalance. Liverpool arrive having played just two days ago in the EFL Cup — a genuine fatigue flag on a fixture already complicated by seven confirmed absences. The most consequential of those is Virgil van Dijk, rated at only a 25% chance of playing, which forces a makeshift centre-back pairing that Tottenham's remaining forwards could exploit. Gravenberch's continued absence weakens the midfield engine room, and Bradley's knee injury limits Arne Slot's right-flank options. It is a heavily patched squad even by the standards of a squad player.\n\nAnd yet the analytical case for Liverpool remains compelling. Their last-five-games xG balance tells a story of dramatic bad luck: they have generated 1.91 xGF per game while scoring only 0.8 — an underperformance of -1.11, one of the starkest regression signals you will find in the Premier League. With Isak reportedly trying to end a scoring drought, a correction is overdue. Tottenham, meanwhile, arrive with six of their own absences including three of their wide attacking options (Sávio, Odobert, Mudryk), leaving Roberto De Zerbi short of the creativity that might have unsettled a tired Liverpool backline.\n\nThe H2H is as one-sided as it gets at Anfield over two seasons: 3-1, 1-1 (reverse fixture), 1-2 (at Spurs), 5-1, 4-0 — Liverpool are a machine when they face this opponent at home. Tottenham's away record this season reads W2 D2 L3, with their one comprehensive away defeat coming at Hull City. The 3.85 on Tottenham winning at Anfield is not a price that reflects the structural difficulty of this task.\n\nThe fatigue and van Dijk doubt are real dampeners on confidence and prevent this becoming a single. If van Dijk is fit, the prediction strengthens markedly. As it stands, Liverpool's xG regression, home dominance, and Tottenham's depleted attacking options point clearly toward a home win, but the fatigue flag and injury crisis mean the draw cannot be fully discarded.",
+      "value_note": "Liverpool's xG regression is overdue but fatigue and van Dijk's near-certain absence cap confidence. The draw at 3.95 is not without merit if van Dijk misses.",
+      "home_absent_count": 7,
+      "away_absent_count": 6
+    },
+    {
+      "game_number": 2,
+      "home_team": "Manchester City",
+      "away_team": "Hull",
+      "predicted_outcomes": [
+        "1"
+      ],
+      "selection_type": "single",
+      "confidence": 0.88,
+      "key_factors": [
+        "Hull missing McBurnie (7G/4A, top scorer and top assister) — devastating attacking loss",
+        "Hull seven confirmed absences in total, gutting midfield and wide options",
+        "Hull last-5 xG overperformance (+0.55) suggests recent results flatter their quality",
+        "Man City home record W5 D2 L1, strong home xGF of 1.95/game",
+        "Market pricing (1.23) aligned with analytical case — no contrarian signal"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Hull missing top scorer + six others; away record W3 D1 L3; Man City home dominance",
+        "DROPPED [X]: Hull's xG overperformance makes a stalemate unlikely without McBurnie; City's depth too strong even with fatigue",
+        "Man City FATIGUE (3d rest, 4 games in 14d) — theoretical rotation risk, but depth absorbs this"
+      ],
+      "analysis": "The headline statistic here is not Man City's quality — it is Hull's injury list. Oli McBurnie, their top scorer with seven goals and four assists, is confirmed out for three to four weeks with a thigh injury. That is not just a squad player lost; McBurnie is Hull's focal point in attack, their set-piece taker, and the fulcrum around which Sergej Jakirovic builds transitions. Alongside him, Hull are missing Giles, Morita, Targett, Iroegbunam, Matazo and Stroud — seven confirmed absences that gut their midfield depth and leave their attacking options threadbare.\n\nHull's UP-FORM tag and their recent results (wins over Tottenham, Bournemouth, Crystal Palace) deserve acknowledgement, but the xG data provides an important corrective: over the last five games their actual goals output (2.0 GA only 0.6) is running +0.55 ahead of their underlying xG model, with the season averages showing a weaker team (xGF 1.13, xGA 1.41 per game). They have been clinical and defensively fortunate; against City at the Etihad, that margin for error disappears.\n\nManchester City are carrying their own fatigue from EFL Cup action three days prior, and Kovačić is confirmed out. But Pep Guardiola — or in this universe, Enzo Maresca — has the depth to rotate and still field an overwhelming XI. City's home record stands at W5 D2 L1 this season and their season xGF of 1.95 per game is well above the Championship-crossover. This is the Premier League's second-placed side hosting a team missing seven players including their best forward.\n\nThe 1.23 is short, and the FATIGUE flag on City offers a theoretical pathway to a shock, but Hull's decimated squad makes an upset implausible. This is the most clear-cut single on the coupon.",
+      "value_note": "",
+      "home_absent_count": 1,
+      "away_absent_count": 7
+    },
+    {
+      "game_number": 3,
+      "home_team": "Leeds",
+      "away_team": "Fulham",
+      "predicted_outcomes": [
+        "1"
+      ],
+      "selection_type": "single",
+      "confidence": 0.78,
+      "key_factors": [
+        "Leeds unbeaten at home all season — W4 D3 L0 is genuine fortress form",
+        "Fulham DOWN-FORM: 0 wins in last 5, away record W1 D5 L2",
+        "King (top assister) and Bobb out for Fulham — blunted attack",
+        "Leeds home xG solid: 1.61 xGF, 1.02 xGA over last 5",
+        "Sessegnon absence weakens Fulham's left side vs Leeds' right-flank threat"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Fulham W1 D5 L2 away; DOWN-FORM; King and Bobb absent",
+        "Leeds missing Okafor (4G) and Aaronson — forward depth slightly stretched",
+        "Fulham's draw tendency away (5 from 8) means X cannot be entirely ignored"
+      ],
+      "analysis": "Leeds carry an UP-FORM flag into this fixture and their home record — W4 D3 L0 from eight games at Elland Road — is the foundation of their campaign. Their recent form reads: a creditable draw at Liverpool, a 2-1 win over Ipswich, a heavy defeat at Manchester City (the only blemish), a 3-0 rout of Coventry and then a stunning 4-1 at Chelsea. Under Daniel Farke, Elland Road has become a fortress. Their xG over the last five games (xGF 1.61, xGA 1.02) reflects a well-organised and productive side.\n\nFulham arrive wearing a DOWN-FORM badge and carrying four confirmed absences that cut into their attacking depth. Josh King (top assister, 2G/2A) and Oscar Bobb are both out until mid-January, Sessegnon is missing from the left side, and goalkeeper Lecomte is unavailable. Manager Álvaro Arbeloa is working without several first-team options and their recent form — 0 wins in their last five with a 1.68 xGA — speaks to a team conceding more than it creates. Their away record this season is W1 D5 L2, and four of those five away draws came against top-half opposition. Against Leeds at home, that draw tendency provides minor insulation.\n\nThe injury matchup matters directionally too: Fulham's missing left-back Sessegnon may be exposed by Leeds' right-sided runners, and the absence of King removes their primary creative threat from wide areas. Leeds missing Okafor and Aaronson is a concern in terms of forward options but their underlying depth — with the likes of Crysencio Summerville still available — absorbs those losses more comfortably.\n\nThis is a confident home win recommendation. Leeds have not lost at home all season, Fulham have won once away from home all season, and both injury lists and form arrows point in the same direction.",
+      "value_note": "",
+      "home_absent_count": 3,
+      "away_absent_count": 4
+    },
+    {
+      "game_number": 4,
+      "home_team": "Bournemouth",
+      "away_team": "Coventry",
+      "predicted_outcomes": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "confidence": 0.76,
+      "key_factors": [
+        "Coventry W1 D0 L6 away this season — the worst away record on the coupon outside the bottom three",
+        "Bournemouth xGF underperformance over last 5 (1.69 generated, 1.0 scored) — scoring correction due",
+        "Coventry defensive crisis: 2.30 xGA and 2.8 actual GA over last five away fixtures",
+        "Bournemouth FATIGUE (2d rest) and DOWN-FORM temper confidence meaningfully",
+        "H2H historically dominant for Bournemouth in this matchup"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Coventry W1 D0 L6 away; 4-confirmed absences including Awoniyi; conceded 9 in last 2",
+        "Bournemouth FATIGUE (2d rest from EFL Cup) increases rotation risk and energy concerns — boosts draw chance",
+        "Bournemouth DOWN-FORM across 4 consecutive losses — confidence in home performance is capped"
+      ],
+      "analysis": "This fixture pits Bournemouth's very real problems against Coventry's even more severe ones, and the resolution is fairly straightforward despite the caveats. Bournemouth carry a DOWN-FORM flag and a FATIGUE warning — they played just two days ago in the EFL Cup at Liverpool, losing 2-4, and before that suffered defeats to Arsenal, lost a Europa League home game to Plzeň and fell to Hull. Their last five results have produced only one point from a possible fifteen in league action. Their defensive xGA of 1.93 over those five games signals genuine structural vulnerability. These are facts.\n\nBut Coventry's away record this season is one of the worst in the Premier League: W1 D0 L6, with four goals scored in seven away games and sixteen conceded. Their five-game xGA of 2.30 and actual GA of 2.8 tells the story of a defence that has been shredded on the road. They conceded nine goals across their last two matches and are coming off a 6-0 home thrashing by Aston Villa, with four confirmed absences including Awoniyi and Wright up front.\n\nBournemouth's xGF of 1.69 per game over five matches but actual GF of 1.0 suggests they are due a goalscoring correction at precisely the right moment. Junior Kroupi is reportedly ready to start and the schedule — playing a Coventry side that has not won away from home in six attempts — provides the optimal conditions for Andoni Iraola's side to arrest their slump. The H2H record from the Championship era is comprehensively in Bournemouth's favour.\n\nThe 1.40 reflects confidence in the market. The DOWN-FORM flag and two-day turnaround mean this falls short of a single, but Coventry's historically poor away form in this campaign makes the draw the outcome to discard.",
+      "value_note": "",
+      "home_absent_count": 3,
+      "away_absent_count": 4
+    },
+    {
+      "game_number": 5,
+      "home_team": "Burnley",
+      "away_team": "Stoke",
+      "predicted_outcomes": [
+        "2",
+        "X"
+      ],
+      "selection_type": "double",
+      "confidence": 0.65,
+      "key_factors": [
+        "Burnley W0 D7 L3 at home — has not won a single home league game all season",
+        "Burnley seven confirmed absences including Mejbri, Trésor, Bruun Larsen",
+        "Stoke third in Championship, promotion motivation a significant driver",
+        "Stoke away record W5 D1 L4 — solid but not dominant",
+        "Burnley home xGF 1.12/game and xGA 2.33/game — cannot score or defend"
+      ],
+      "risk_flags": [
+        "DROPPED [1]: Burnley have not won a single home game all season — zero structural basis for a home win",
+        "Stoke missing Galbraith (top assister) reduces creative output — inflates draw probability alongside Burnley's draw tendency",
+        "Stoke's modest xG numbers (0.98 xGF/game) suggest table position slightly flatters underlying quality"
+      ],
+      "analysis": "The single most damning home record on this entire coupon belongs to Burnley: W0 D7 L3 from ten home Championship games this season. Not a single home victory. The public, to their credit, have read this correctly — 40% back Stoke at odds of 3.05, which provides genuine value. Burnley are twenty-third in the table and carrying seven confirmed absences including Mejbri, Trésor, Bruun Larsen, Walker and Hountondji — a combination that strips them of creativity, pace and scoring threat. Their five-game xGA of 2.33 at home reveals a team that cannot defend at this level, and their xGF of just 1.12 suggests they cannot score either.\n\nStoke sit third in the Championship table and arrive with the motivation of a team pushing hard for automatic promotion. Manager Mark Robins has spoken of the squad staying together during the push, and their travelling support will be significant. Stoke's away record (W5 D1 L4) is respectable, though their last two away results — losses at Lincoln and West Ham — are a note of caution. Their top assister Galbraith is confirmed out, alongside Johnson, Cissé, Ampah and Soumaré, which weakens their creative output on the road.\n\nThe xG picture slightly undermines both sides: Stoke's season averages are modest (xGF 0.98, xGA 1.34 per game) and their recent five-game performances (0.8 actual goals) are below what a promotion-chasing team needs. Their underlying quality relative to their position should not be overstated. Nevertheless, the structural case is clear: a team that never wins at home versus a promotion candidate with solid away fundamentals and genuine motivation.\n\nBurnley's draw tendency makes the X a live option — seven home draws is extraordinary — but Stoke's higher league standing, cleaner injury picture relative to Burnley, and promotion motivation tilt this toward the away win. I am playing X/2 as a double here, dropping the home win entirely.",
+      "value_note": "",
+      "home_absent_count": 7,
+      "away_absent_count": 5
+    },
+    {
+      "game_number": 6,
+      "home_team": "Derby",
+      "away_team": "Lincoln",
+      "predicted_outcomes": [
+        "1",
+        "X",
+        "2"
+      ],
+      "selection_type": "full",
+      "confidence": 0.57,
+      "key_factors": [
+        "Lincoln's away form: 1 point from last 4 away games, including 0-4 at Charlton",
+        "Derby's season xGA of 1.94/game — extremely leaky defensively",
+        "Derby five confirmed absences including Ozoh (key midfielder)",
+        "H2H this season: Lincoln won 1-2 at Derby in August — form guide undermines home advantage",
+        "Relegation motivation asymmetry — both teams desperate, keeps draw probability elevated"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Lincoln W3 D1 L6 away; losing 4 of last 5 away games heavily",
+        "Derby's home record W2 D3 L5 and high xGA means this is not a comfortable pick — draw is live",
+        "Multiple Derby injury doubts (Ozoh, Clarke, Fraulo) could significantly weaken their lineup on match day"
+      ],
+      "analysis": "This is a Championship relegation battle between two sides in the bottom half of the table, and both carry significant vulnerabilities. Derby sit twenty-first with a home record of W2 D3 L5 — not inspiring by any measure — and their season defensive metrics are alarming: 1.94 xGA per game, the kind of number that explains why they have conceded fifteen at home in ten games. Five confirmed absences complicate matters further, including David Ozoh who was a key midfield contributor, with Craig Forsyth, Langås and Meister also missing. The late doubts around Clarke and Fraulo add further uncertainty.\n\nLincoln, though, offer little comfort. Their away record is W3 D1 L6 and their recent away form is a string of heavy defeats: 2-3 at Cardiff, 0-4 at Charlton, 1-2 at QPR, 0-1 at Watford — only one point from their last four away games. Manager Michael Skubala's side have only two confirmed absences (Darikwa and McGrandles), which is a relatively clean bill of health, but their underlying away xG numbers are soft: 0.99 xGF and 1.62 xGA on the road.\n\nDerby's recent run shows some improvement — wins at Blackburn and 3-0 at home over Bristol City before recent stutters — and John Eustace's side have home advantage in what is fundamentally a six-pointer. The H2H this season has already gone Lincoln's way (1-2 at Derby in August), which introduces genuine doubt about Derby's ability to hold the fort at the Pride Park. Derby's xGA is so high that Lincoln, even as a poor away side, can find openings.\n\nThis is as close to a toss-up as the coupon offers. I lean marginally toward Derby given home advantage and Lincoln's catastrophic recent away form, but confidence is capped at 0.57. The draw is a credible outcome given both teams' cautious approaches in a relegation battle.",
+      "value_note": "",
+      "home_absent_count": 5,
+      "away_absent_count": 2
+    },
+    {
+      "game_number": 7,
+      "home_team": "Middlesbrough",
+      "away_team": "Portsmouth",
+      "predicted_outcomes": [
+        "1"
+      ],
+      "selection_type": "single",
+      "confidence": 0.83,
+      "key_factors": [
+        "Middlesbrough W7 D3 L0 at home — unbeaten at the Riverside all season",
+        "Portsmouth ten confirmed absences — gutted squad across all positions",
+        "Portsmouth actual GF of 0.4 per game over last five — almost completely toothless in attack",
+        "Boro season xGF 1.99 and xGA 0.91 — excellent both ends",
+        "UP-FORM tag and Championship leadership position reinforce home dominance"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Portsmouth missing 10 players; scoring 0.4 goals per game; W3 D4 L3 away — cannot build on H2H quirk with this squad",
+        "DROPPED [X]: Middlesbrough's underlying xG and Portsmouth's depleted attack make a draw structurally unlikely",
+        "Boro missing Lankshear (top scorer, 16G) — only meaningful check on confidence"
+      ],
+      "analysis": "Middlesbrough are Championship leaders and have not been beaten at the Riverside Stadium in the league all season — W7 D3 L0 from ten home games. Their xG profile is excellent: 1.99 xGF and 0.91 xGA per game across the season, with an UP-FORM tag and recent wins at Preston and West Ham to underline their quality. Kim Hellberg has built the most reliable home record in the second tier, and the structural evidence for a home win is comprehensive.\n\nPortsmouth have been decimated. The structured injury data confirms ten players unavailable or doubtful — a remarkable number for a mid-table side — with Murphy, Bishop, Milovanović, Anderson, Swift, Brooke-Smith, Waddingham, Meghoma, Shaughnessy and Bielica all out or doubtful. That is a squad strewn with absences across goalkeeper, defence, midfield and attack. Their five-game xGF of only 0.93 and actual GF of 0.4 — scoring less than half a goal per game — reflects the depth of their attacking crisis. Away from Fratton Park, Portsmouth have drawn four times and won three in ten attempts, but that record was set with a fuller squad.\n\nThe one notable Middlesbrough concern is the absence of Will Lankshear, their top scorer with sixteen goals. Losing your centre-forward is never trivial. But Lankshear's absence has been a known factor and Boro have continued to generate high xGF numbers without him — their underlying system is strong enough to absorb one forward absence. The H2H reads surprisingly well for Portsmouth (they have won the last two meetings at the Riverside), which introduces a minor note of caution, but that historical quirk looks hard to sustain against a leaderboard-topping side when you are missing ten players.\n\nThis is the second-clearest single on the coupon.",
+      "value_note": "",
+      "home_absent_count": 6,
+      "away_absent_count": 10
+    },
+    {
+      "game_number": 8,
+      "home_team": "Norwich",
+      "away_team": "Wolverhampton",
+      "predicted_outcomes": [
+        "2",
+        "X"
+      ],
+      "selection_type": "double",
+      "confidence": 0.73,
+      "key_factors": [
+        "Wolves second in Championship, UP-FORM, away record W5 D3 L2",
+        "Wolves season xGA of 0.86/game — best defensive record among Championship section of coupon",
+        "Norwich under interim management after Clement's absence — tactical preparation disrupted",
+        "Norwich last five results: five consecutive draws — scoring reliability is a persistent problem",
+        "Wolves shots/game (21.6) reflects genuine attacking dominance"
+      ],
+      "risk_flags": [
+        "DROPPED [1]: Norwich in managerial transition, 5 consecutive draws, home record W4 D4 — no structural basis for a confident home win against second-placed opposition",
+        "Wolves missing Jiménez, Jordan James, Bellegarde — reduces road firepower; inflates draw probability",
+        "Norwich's draw tendency means X is a credible fallback and should be retained in the double"
+      ],
+      "analysis": "The context surrounding Norwich is as important as any statistic here. Philippe Clement, their head coach, has stepped away from the dugout to undergo cancer treatment — a deeply human story that shapes the football picture. Ryan Garry, the interim manager, is stepping into an inherently destabilising situation. Regardless of Garry's competence, the managerial uncertainty breeds unpredictability in selection, tactical preparation and player confidence. This is not a new manager bounce — it is an unplanned managerial disruption, which carries different weight.\n\nNorwich's last five results tell the story: five consecutive draws. They are neither winning nor losing, occupying a kind of suspended animation in mid-table where their xG (1.28 xGF, 1.01 xGA over five games) reflects genuine competitiveness but their inability to convert creates a draw bias. At home they have won four and lost four this season — a mediocre record for a club expecting to challenge.\n\nWolveswanderers, by contrast, are second in the Championship table and tagged UP-FORM for good reason. Their five-game xGF of 1.49 and strikingly low xGA of 0.81 — with actual GA over five games of only 0.4 — illustrates a team that is both creating and suppressing. César Peixoto's side have W5 D3 L2 away from home this season, with recent wins at QPR, Bristol City and Burnley. Their shots total (21.6 per game) is by far the highest on the Championship section of this coupon.\n\nWolves are missing five players including Jiménez, Jordan James and Bellegarde, which slightly reduces their creative ceiling on the road. Fer Lopez's fitness is flagged but not confirmed as an absence. Nevertheless, the structural case overwhelmingly favours the away win. The 2.33 for Wolves and the public's 47% backing look well-calibrated, and this falls clearly into the double bracket alongside a draw (the safest fallback given Norwich's draw tendency).",
+      "value_note": "",
+      "home_absent_count": 5,
+      "away_absent_count": 5
+    },
+    {
+      "game_number": 9,
+      "home_team": "Southampton",
+      "away_team": "Blackburn",
+      "predicted_outcomes": [
+        "1"
+      ],
+      "selection_type": "single",
+      "confidence": 0.81,
+      "key_factors": [
+        "Southampton W8 D2 L0 at home — the Championship's best home record",
+        "Blackburn eight confirmed absences, heavily depleted squad",
+        "Blackburn away record W2 D4 L4 with recent heavy defeats at Swansea and Bolton",
+        "Jander suspension weakens Southampton but depth absorbs it at this level",
+        "Southampton's winless away run is irrelevant — this is a home fixture"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Blackburn W2 D4 L4 away; eight absences; recent heavy away defeats",
+        "DROPPED [X]: Southampton's home record (W8 D2 L0) gives the draw very little support in this specific venue context",
+        "Jander suspension is a real loss in Southampton's midfield — only meaningful risk flag for the home side"
+      ],
+      "analysis": "Southampton's home record in the Championship this season is extraordinary: W8 D2 L0 — the best home record of any team in the Championship, full stop. They have conceded only six goals at home in ten league games, an average of 0.6 per game, and have beaten Derby twice, QPR 4-1, Middlesbrough 2-0 and others within those results. Whatever the away form says, Tonda Eckert's side have made St Mary's a place where points are simply not given away.\n\nBlackburn arrive as a team in poor form with a heavily diminished squad. Eight players are unavailable or doubtful through the structured data — Wharton, Carter, Jørgensen, Tóth, Alebiosu, Forshaw (all confirmed out) plus Morsy and Afolayan listed as doubts with Morsy's return date listed as today (19 Dec, meaning genuine doubt). Their away record of W2 D4 L4 is mid-table mediocrity, with recent away losses at Bolton (1-3), Swansea (0-4) and West Brom (2-3) highlighting structural fragility on the road.\n\nSouthampton are themselves not entirely untroubled — Jander's suspension removes an important midfielder (confirmed by manager Eckert after his red card appeal failed), and Downes is long-term absent. But the bench depth at Championship level absorbs these losses for a top-seven side far more readily than Blackburn's eight absences can be managed. The BBC framing of this as a clash between two three-game winless runs is technically correct but misleading — Southampton's winless run has included two away losses at Cardiff and Wolves, while their home record has remained pristine throughout.\n\nThis is a confident home win. The 1.54 is appropriately priced and the structural evidence is clear.",
+      "value_note": "",
+      "home_absent_count": 2,
+      "away_absent_count": 8
+    },
+    {
+      "game_number": 10,
+      "home_team": "Wrexham",
+      "away_team": "Queens Park Rangers",
+      "predicted_outcomes": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "confidence": 0.62,
+      "key_factors": [
+        "Wrexham home record W5 D3 L2 — solid base despite being a Championship newcomer",
+        "Wrexham missing Windass, Smith, O'Hare — three attacking players removed from first-team picture",
+        "Wrexham five-game xGF of 0.82 — creative limitations are very real",
+        "QPR five missing players including Cirkin, Poku, Clarke-Salter — weakened defensive and wide options",
+        "Tactical battle framed around Moore's physicality vs QPR's midfield quality"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: QPR W3 D4 L3 away; season xGF 0.94 on the road; weakened squad; Wrexham strong at home",
+        "Wrexham's three attacking absences lower their ceiling — inflates draw probability significantly",
+        "H2H provides no directional signal — split 50/50 in recent encounters"
+      ],
+      "analysis": "This is a genuinely competitive Championship mid-table clash with meaningful absences on both sides and a public split that reflects the difficulty of the call. Wrexham at home have been a formidable unit — W5 D3 L2 this season, with Nathan Broadhead returning from injury and Kieffer Moore's physical presence providing a consistent aerial and hold-up threat. The Racecourse Ground, in its first Championship season in decades, has become a genuine home fortress against mid-table opposition.\n\nThe problem for Phil Parkinson's side is the injury list in the attacking third: Josh Windass (ankle), Sam Smith (season-ending knee) and the influential Callum O'Hare (sidelined indefinitely) are all confirmed out. That removes two of their most creative wide options and their secondary striker option. Their five-game xGF of 0.82 reflects just how limited their shot creation has become, and QPR manager Julien Stephan will have noted it.\n\nQPR sit ninth and carry injury problems of their own — Clarke-Salter, Cirkin, Mbengue, Lloyd and Poku are all unavailable, depleting their defensive depth and cutting into Stephan's wide options. Their away record is W3 D4 L3, and recent away results (L at Stoke, D at Norwich, W at Millwall, L at Southampton, L at Birmingham) are mixed. Their underlying away xG numbers (xGF 0.94, xGA 1.46 season average) suggest a team that struggles to create on the road despite higher production at home.\n\nThe H2H split — QPR won 1-3 at Wrexham last season but Wrexham won 2-3 at Loftus Road — adds no clarity. I lean to Wrexham at home as the slight favourite, with the draw a credible outcome given both teams' creative limitations and significant injury lists. The 2.55 for Wrexham offers a mild edge.",
+      "value_note": "",
+      "home_absent_count": 3,
+      "away_absent_count": 5
+    },
+    {
+      "game_number": 11,
+      "home_team": "Leyton Orient",
+      "away_team": "Notts County",
+      "predicted_outcomes": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "confidence": 0.63,
+      "key_factors": [
+        "Leyton Orient UP-FORM with strong home record W5 D0 L4",
+        "Notts County FATIGUE: 3 days rest, midweek FA Cup trip to Guiseley",
+        "Cal Roberts (winger) confirmed season-ending injury for Notts County",
+        "County away record W2 D4 L2 — modest away performer",
+        "Injury data unavailable for both sides — confidence capped"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Notts County W2 D4 L2 away; FATIGUE from midweek cup; Roberts confirmed out",
+        "NO INJURY DATA for Leyton Orient — squad fitness status genuinely unknown, cannot assume full availability",
+        "Notts County's strong defensive xGA (0.63/game) means Orient may struggle to open them up — inflates draw"
+      ],
+      "analysis": "Injury data is unavailable for both sides from structured sources, which forces a heavier reliance on form, market signals and the confirmed absence of Cal Roberts for Notts County — a winger out for the season with a knee injury confirmed by BBC Sport. The analytical picture is one of genuine competition between two UP-FORM sides, complicated by Notts County's fatigue flag (3 days rest, three games in 14 days).\n\nLeyton Orient's home form is impressive: W5 D0 L4 this season, with recent home victories over Peterborough 2-1, AFC Wimbledon 4-1, Cambridge 3-0 and Blackpool 2-0. Their five-game xGF of 1.72 and actual GF of 2.2 represents genuine attacking productivity at Brisbane Road. The overperformance (+0.48) is a minor caution — they may be finishing chances at an above-average rate — but it reflects a team in good goalscoring form rather than persistent luck.\n\nNotts County are also UP-FORM (wins over Peterborough 4-1 and Plymouth 1-0 in league action) but their away record of W2 D4 L2 is more modest and they carry the fatigue burden of a midweek trip to Guiseley in the FA Cup. Their five-game defensive numbers are encouraging (xGA 0.63, actual GA 0.6), but that efficiency will be tested against an Orient attack that has been clicking at home.\n\nWithout confirmed injury data for Orient, confidence is capped. The home advantage, Orient's UP-FORM, and County's fatigue and modest away record tilt this toward Orient. The draw, given County's recent defensive solidity, remains a live option.",
+      "value_note": "",
+      "home_absent_count": 0,
+      "away_absent_count": 1
+    },
+    {
+      "game_number": 12,
+      "home_team": "Reading",
+      "away_team": "Leicester",
+      "predicted_outcomes": [
+        "2",
+        "X"
+      ],
+      "selection_type": "double",
+      "confidence": 0.62,
+      "key_factors": [
+        "Leicester xG underperformance of -0.86 over last five games — the strongest regression signal in League One section",
+        "Leicester season xGF of 1.76/game — highest creative output in this section of the coupon",
+        "Reading home record W5 D1 L3 — mixed reliability at the Select Car Leasing Stadium",
+        "No injury data for either side — confidence structurally capped",
+        "Leicester UP-FORM with stated intent to win this fixture despite fixture congestion"
+      ],
+      "risk_flags": [
+        "DROPPED [1]: Reading home record W5 D1 L3 is inconsistent; Leicester's xG regression means they should outscore their recent output; home advantage alone is insufficient",
+        "NO INJURY DATA for either side — squad fitness completely unknown, genuine wildcard",
+        "Leicester's fixture congestion (5 games in 13 days) may force rotation — tempers confidence in away win"
+      ],
+      "analysis": "The analytical signal that dominates this fixture is Leicester's extraordinary xG underperformance over the past five games. They have generated 1.86 xGF per game — the highest creative output of any team in the League One section of this coupon — but converted only 1.0 actual goal per game, an underperformance of -0.86. That is a correction waiting to happen. Their season averages (1.76 xGF, 1.26 xGA per game) identify a team that generates quality chances consistently but has been let down by finishing, goalkeeper heroics or bad luck in front of goal.\n\nReading are a capable League One side — seventh, with home record W5 D1 L3 and a healthy season xGF of 1.99 per game. Their recent home results, however, show mixed form: wins over Barnsley and Leyton Orient sit alongside losses to Doncaster and Bromley on their own ground. The home environment is not as reliable as pure form suggests, and injury data is unavailable for both sides, which introduces uncertainty into any squad-based assumptions.\n\nLeicester are tagged UP-FORM and have Russell Martin in the dugout with an intent to win despite a congested festive schedule (five games in 13 days). Their UP-FORM tag reflects recent wins over Sheffield Wednesday and Mansfield, with the away loss at Cambridge being the notable outlier. Their away record of W3 D4 L2 is respectable for a League One club at the top end.\n\nThe xG regression case for Leicester, combined with their superior attacking output and Reading's unreliable home record, makes this a marginal away-win recommendation. The draw remains credible. I am playing X/2 as a double, dropping the home win.",
+      "value_note": "",
+      "home_absent_count": 0,
+      "away_absent_count": 0
+    },
+    {
+      "game_number": 13,
+      "home_team": "Wigan",
+      "away_team": "Peterborough",
+      "predicted_outcomes": [
+        "1",
+        "X"
+      ],
+      "selection_type": "double",
+      "confidence": 0.68,
+      "key_factors": [
+        "Peterborough DOWN-FORM (1 win from last 5) and FATIGUE (3d rest, 3 games in 14 days)",
+        "Peterborough away record W2 D2 L5 — struggling consistently on the road",
+        "Wigan UP-FORM: W3 from last 5 including 3-1 at Luton, playing at home",
+        "Wigan five-game overperformance (+0.64 on xGF) — finishing at above-expected rate, regression risk",
+        "No injury data for either side — adds uncertainty to confident assessment"
+      ],
+      "risk_flags": [
+        "DROPPED [2]: Peterborough W2 D2 L5 away; DOWN-FORM; FATIGUE from midweek action",
+        "Wigan xG overperformance (+0.64) suggests they may not score as freely if regression arrives — inflates draw",
+        "NO INJURY DATA for both sides — full squad status unknown for home and away team"
+      ],
+      "analysis": "Three factors converge in Wigan's favour for this League One fixture: an UP-FORM tag following three wins from five (including an impressive 3-1 at Luton), a home record of W4 D2 L3 that shows genuine reliability at the DW Stadium, and the opposition carrying a DOWN-FORM flag combined with a FATIGUE warning after playing three days ago. Peterborough have lost four of their last five competitive fixtures — 1-4 to Notts County at home, 1-2 to Leyton Orient, 1-2 to Cambridge — and their away record of W2 D2 L5 identifies a team that struggles to take points on the road.\n\nPeterborough's five-game xG data shows an underperformance in goals (xGF 1.23 vs GF 0.8) while conceding more than expected (xGA 1.56 vs GA 1.8), creating a double squeeze on results. Their DOWN-FORM trajectory combined with a 3-day turnaround suggests possible rotation and reduced intensity, particularly for a side travelling away from home.\n\nThe Wigan xG picture offers one meaningful caveat: their five-game overperformance of +0.64 (generating 1.16 xGF but scoring 1.8 actual goals) suggests they have been finishing above expectation and a correction could come. Their underlying defensive numbers (xGA 1.88/game) reflect genuine fragility at the back. This is not a structurally dominant team — they are a mid-table League One side riding form.\n\nInjury data is unavailable for both sides, which prevents confident squad-based analysis. The H2H is split (Peterborough 6-1 at home last season, Wigan 2-0 away) with no clear directional signal. The balance of form, fatigue and home advantage points toward Wigan, with the draw as a credible fallback.",
+      "value_note": "",
+      "home_absent_count": 0,
+      "away_absent_count": 0
+    }
+  ]
+}

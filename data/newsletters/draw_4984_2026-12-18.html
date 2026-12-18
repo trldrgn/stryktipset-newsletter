@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
+<title>Stryktipset week 51, draw 4984</title><style>
+.d { font-family: Arial Black, Arial, sans-serif; font-weight: 900; }
+.m { color: #3F555C; }
+.s { font-size: 13px; }
+.xs { font-size: 12px; }
+.lb { font-size: 13px; font-weight: 700; color: #3F555C; }
+.px { padding-left: 24px; padding-right: 24px; }
+.h { font-size: 22px; line-height: 1.1; padding-top: 36px; padding-bottom: 12px; }
+.card { background: #FFFFFF; border: 2px solid #001219; box-shadow: 5px 5px 0 #001219; }
+.grid { background: #FFFFFF; border: 2px solid #001219; }
+.sec { border-top: 2px solid #001219; }
+.in { padding: 12px 16px; }
+.cr { padding: 7px 4px; border-bottom: 1px solid #D5E6E8; font-size: 14px; }
+.cn { padding-left: 12px; font-size: 13px; color: #3F555C; }
+.ce { padding-right: 12px; text-align: right; white-space: nowrap; }
+.k { padding: 8px 8px 8px 16px; border-top: 1px solid #D5E6E8; font-weight: 600; color: #3F555C; vertical-align: top; }
+.v { padding: 8px; border-top: 1px solid #D5E6E8; vertical-align: top; }
+.v2 { padding: 8px 16px 8px 8px; border-top: 1px solid #D5E6E8; vertical-align: top; }
+.gn { width: 34px; height: 34px; line-height: 34px; text-align: center; background: #001219; color: #FFFFFF; font-size: 16px; }
+.tn { font-size: 20px; line-height: 1.1; letter-spacing: -0.5px; }
+.lw, .ll, .ld { display: inline-block; width: 19px; margin-right: 3px; text-align: center; font: 900 11px/19px Arial Black, Arial, sans-serif; }
+.bx { text-align: center; vertical-align: middle; border: 2px solid #001219; color: #3F555C; font-family: Arial Black, Arial, sans-serif; font-weight: 900; line-height: 1; }
+.b22 { width: 22px; height: 22px; font-size: 10px; }
+.b28 { width: 28px; height: 28px; font-size: 12px; }
+.ch { display: inline-block; margin: 0 6px 6px 0; padding: 3px 9px; font-size: 12px; font-weight: 600; line-height: 1.3; white-space: nowrap; }
+.oc { padding: 12px 16px; vertical-align: top; }
+.ol { display: inline-block; min-width: 22px; padding: 1px 6px; text-align: center; font-size: 12px; }
+.on { margin-top: 4px; font-size: 22px; line-height: 1; }
+.op { margin-top: 4px; font-size: 12px; line-height: 1.35; color: #3F555C; }
+.li { margin-top: 4px; font-size: 14px; line-height: 1.45; }
+.lw { color: #1F7548; background: #E2F2E8; }
+.ll { color: #B5302E; background: #FBE3E1; }
+.ld { color: #3F555C; background: #E6E5E0; }
+.k-positive { color: #1F7548; background: #E2F2E8; }
+.k-caution { color: #8C5A10; background: #FBEEDB; }
+.k-danger { color: #B5302E; background: #FBE3E1; }
+.k-special { color: #5A43B2; background: #ECE7FA; }
+.o1 { background: #005F73; color: #FFFFFF; }
+.oX { background: #E9D8A6; color: #001219; }
+.o2 { background: #94D2BD; color: #001219; }
+.bo { box-shadow: 2px 2px 0 #001219; }
+.b28.bo { box-shadow: 3px 3px 0 #001219; }
+.hb { display: inline-block; margin-bottom: 6px; border: 0; }
+.ab { display: inline-block; margin-bottom: 6px; border: 0; }
+.cha { margin: 0 0 6px 6px; }
+.vs { font-size: 13px; padding-bottom: 3px; }
+.sl { padding-right: 10px; }
+.gv { padding: 9px 0; vertical-align: top; }
+.gk { padding: 9px 6px; vertical-align: top; text-align: center; font-size: 12px; font-weight: 600; color: #3F555C; }
+.gr { text-align: right; }
+.bxt { margin: -4px; }
+.bt { border-top: 1px solid #D5E6E8; }
+.bdg { vertical-align: -5px; margin-right: 8px; border: 0; }
+.lg { vertical-align: -3px; margin-right: 6px; border: 0; }
+.ob { border-right: 1px solid #D5E6E8; }
+.pb { font-size: 10px; }
+.rf { font-size: 14px; white-space: nowrap; padding: 10px 0; }
+.wh { vertical-align: -3px; border: 0; }
+.crd { display: inline-block; width: 10px; height: 14px; vertical-align: -2px; border-radius: 2px; }
+@media screen and (max-width: 480px) {
+.px { padding-left: 14px !important; padding-right: 14px !important; }
+.wm { font-size: 28px !important; }
+.tn { font-size: 16px !important; }
+.lw, .ll, .ld { width: 16px !important; margin-right: 2px !important; }
+.k { padding-right: 4px !important; }
+.stack { display: block !important; width: 100% !important; padding: 0 0 10px 0 !important; }
+}
+</style>
+</head><body style="margin:0;padding:0;background:#E6E5E0;">
+<table cellpadding="0" cellspacing="0" width="100%" style="background:#E6E5E0;">
+<tr><td align="center" style="color:#001219;font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;">
+<table cellpadding="0" cellspacing="0" width="600" style="width:100%;max-width:600px;">
+<tr><td class="px" style="padding-top:28px;">
+<table cellpadding="0" cellspacing="0" width="100%" style="border-bottom:3px solid #001219;"><tr>
+<td valign="bottom" style="padding-bottom:12px;"><span class="wm d" style="font-size:34px;line-height:0.9;letter-spacing:-1px;">Stryktipset</span></td>
+<td valign="bottom" align="right" class="s m" style="padding-bottom:12px;line-height:1.4;">Week 51, draw 4984<br>768 kr system</td>
+</tr></table>
+</td></tr>
+<tr><td class="px" style="padding-top:20px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="card" style="box-shadow:4px 4px 0 #001219;"><tr>
+<td width="96" style="padding:12px 0 12px 16px;white-space:nowrap;"><span class="d" style="font-size:34px;line-height:1;color:#005F73;">9</span><span class="d m" style="font-size:16px;">/13</span></td>
+<td style="padding:12px 16px;font-size:14px;line-height:1.45;">Last week, draw 4983. Singles 1/4, doubles 7/8.<br><span class="m">Following the odds alone scored 8.</span></td>
+</tr></table>
+</td></tr>
+<tr><td class="px" style="padding-top:24px;font-size:16px;line-height:1.6;">A coupon dominated by Premier League injury crises and Championship promotion/relegation drama. Four games carry genuine single-worthy confidence — Man City&#39;s decimated Hull visitors, Middlesbrough&#39;s unbeaten home fortress against a battered Portsmouth, Southampton&#39;s immaculate home record against Blackburn&#39;s depleted travellers, and Leeds&#39; UP-FORM surge against a DOWN-FORM Fulham. The standout analytical signal of the week is Liverpool&#39;s catastrophic xG underperformance (-1.11 over five games), suggesting a scoring regression is overdue despite a congested fixture schedule. Burnley&#39;s W0 D7 L3 home record is the most damning single-team statistic on the coupon and forces a contrarian lean against the public on that one.</td></tr>
+<tr><td class="px h"><div class="d">This week&#39;s coupon</div><div class="s m" style="margin-top:4px;">768 kr: 4 singles, 8 doubles, 1 full. Filled boxes are our picks.</div></td></tr>
+<tr><td class="px">
+<table cellpadding="0" cellspacing="0" width="100%" class="grid">
+<tr><td width="26" class="cr cn d">1</td><td class="cr">Liverpool – Tottenham</td><td width="98" class="cr"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b22">2</td></tr></table></td><td width="44" class="cr ce" style="font-size:12px;color:#3F555C">72%</td></tr>
+<tr><td width="26" class="cr cn d">2</td><td class="cr">Manchester City – Hull</td><td width="98" class="cr"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b22">X</td><td class="bx b22">2</td></tr></table></td><td width="44" class="cr ce" style="font-size:12px;color:#3F555C">88%</td></tr>
+<tr><td width="26" class="cr cn d">3</td><td class="cr">Leeds – Fulham</td><td width="98" class="cr"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b22">X</td><td class="bx b22">2</td></tr></table></td><td width="44" class="cr ce" style="font-size:12px;color:#3F555C">78%</td></tr>
+<tr><td width="26" class="cr cn d">4</td><td class="cr">Bournemouth – Coventry</td><td width="98" class="cr"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b22">2</td></tr></table></td><td width="44" class="cr ce" style="font-size:12px;color:#3F555C">76%</td></tr>
+<tr><td width="26" class="cr cn d">5</td><td class="cr">Burnley – Stoke</td><td width="98" class="cr"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b22">1</td><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">2</td></tr></table></td><td width="44" class="cr ce" style="font-size:12px;color:#3F555C">65%</td></tr>
+<tr><td width="26" class="cr cn d">6</td><td class="cr">Derby – Lincoln</td><td width="98" class="cr"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">2</td></tr></table></td><td width="44" class="cr ce" style="font-size:12px;color:#3F555C">All</td></tr>
+<tr><td width="26" class="cr cn d">7</td><td class="cr">Middlesbrough – Portsmouth</td><td width="98" class="cr"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b22">X</td><td class="bx b22">2</td></tr></table></td><td width="44" class="cr ce" style="font-size:12px;color:#3F555C">83%</td></tr>
+<tr><td width="26" class="cr cn d">8</td><td class="cr">Norwich – Wolverhampton</td><td width="98" class="cr"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b22">1</td><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">2</td></tr></table></td><td width="44" class="cr ce" style="font-size:12px;color:#3F555C">73%</td></tr>
+<tr><td width="26" class="cr cn d">9</td><td class="cr">Southampton – Blackburn</td><td width="98" class="cr"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b22">X</td><td class="bx b22">2</td></tr></table></td><td width="44" class="cr ce" style="font-size:12px;color:#3F555C">81%</td></tr>
+<tr><td width="26" class="cr cn d">10</td><td class="cr">Wrexham – Queens Park Rangers</td><td width="98" class="cr"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b22">2</td></tr></table></td><td width="44" class="cr ce" style="font-size:12px;color:#3F555C">62%</td></tr>
+<tr><td width="26" class="cr cn d">11</td><td class="cr">Leyton Orient – Notts County</td><td width="98" class="cr"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b22">2</td></tr></table></td><td width="44" class="cr ce" style="font-size:12px;color:#3F555C">63%</td></tr>
+<tr><td width="26" class="cr cn d">12</td><td class="cr">Reading – Leicester</td><td width="98" class="cr"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b22">1</td><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">2</td></tr></table></td><td width="44" class="cr ce" style="font-size:12px;color:#3F555C">62%</td></tr>
+<tr><td width="26" class="cr cn d" style="border-bottom:0">13</td><td class="cr" style="border-bottom:0">Wigan – Peterborough</td><td width="98" class="cr" style="border-bottom:0"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b22 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b22">2</td></tr></table></td><td width="44" class="cr ce" style="border-bottom:0;font-size:12px;color:#3F555C">68%</td></tr>
+</table>
+<div class="xs m" style="margin-top:8px;">The percentage is how sure the model is of the pick.</div>
+</td></tr>
+<tr><td class="px h"><div class="d">Value picks</div></td></tr>
+<tr><td class="px">
+<div class="li"><b style="color:#5A43B2;">◆</b> Game 5 (Burnley vs Stoke): Burnley are priced as home favourites at 2.38 despite not winning a single home league game all season (W0 D7 L3). Stoke are third in the Championship with a decent away record and Burnley are ravaged by seven confirmed absences. The public backing Stoke at 40% looks well-reasoned and the 3.05 represents genuine value on the away win.</div>
+<div class="li"><b style="color:#5A43B2;">◆</b> Game 8 (Norwich vs Wolves): Norwich are drifting between interim management and five straight draws while Wolves carry the best defensive xGA in the Championship (0.86 per game season average). The public correctly back Wolves at 47% and the 2.33 is fair value given Wolves&#39; up-form tag and Norwich&#39;s managerial instability.</div>
+<div class="li"><b style="color:#5A43B2;">◆</b> Game 12 (Reading vs Leicester): Leicester&#39;s xG underperformance of -0.86 over their last five games is the largest regression signal on the entire coupon. They are generating 1.76 xGF per game but converting only 1.0 actual goals. A correction is overdue, and the 2.75 for the away win offers value.</div>
+</td></tr>
+<tr><td class="px h"><div class="d">Match by match</div></td></tr>
+<tr><td class="px xs m" style="padding-bottom:16px;line-height:1.55;">
+<b>Form</b>: last 5 games, all competitions, newest first.
+<b>Venue record</b>: this league season, at home for the home team and away for the away team.
+<b>xG last 5</b>: expected goals created / conceded per game over the last 5 games.
+<b>Points vs xPts</b>: league points this season against the points their chances deserved (xPts). Well above xPts often means luck that tends to even out.
+<b>Last 5 meetings</b>: any competition, each side's own result.
+<b>Missing</b>: every injured and suspended player, key players first in bold; G and A are league goals and assists this season.
+</td></tr>
+<tr><td class="px" style="padding-bottom:28px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="card">
+<tr><td style="padding:14px 16px 4px;">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="34"><div class="gn d">1</div></td>
+<td class="s m" style="padding-left:12px;"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/comp_english-premier-league.png" width="16" height="16" alt="" class="lg">Premier League, Saturday 18:30</td>
+<td align="right"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b28">2</td></tr></table></td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:8px 16px 12px;">
+<table cellpadding="0" cellspacing="0" width="100%">
+<tr><td width="38%" valign="bottom"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/liverpool.png" width="30" height="30" alt="" class="hb"></td><td width="24%"></td><td width="38%" valign="bottom" align="right"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/tottenham.png" width="30" height="30" alt="" class="ab"></td></tr>
+<tr><td valign="bottom" class="tn d">Liverpool</td><td valign="bottom" align="center" class="d m vs">v</td><td valign="bottom" align="right" class="tn d">Tottenham</td></tr>
+<tr><td valign="top" style="padding-top:8px;"><span class="ch k-caution"><b>⚡</b> 2 days rest</span><span class="ch k-danger"><b>✚</b> 7 missing</span></td><td></td><td valign="top" align="right" style="padding-top:8px;"><span class="ch cha k-danger"><b>✚</b> 6 missing</span></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec" style="padding:0 16px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="s" style="line-height:1.4;">
+<tr><td width="38%" class="gv"><b class="lw">W</b><b class="ld">D</b><b class="ll">L</b><b class="ll">L</b><b class="lw">W</b></td><td width="24%" class="gk">Form</td><td width="38%" class="gv gr"><b class="ll">L</b><b class="ld">D</b><b class="ld">D</b><b class="lw">W</b><b class="lw">W</b></td></tr><tr><td class="gv bt">W3 D3 L2, 10–7</td><td class="gk bt">Venue record</td><td class="gv gr bt">W2 D2 L3, 5–7</td></tr><tr><td class="gv bt">1.91 / 1.37</td><td class="gk bt">xG last 5</td><td class="gv gr bt">1.64 / 0.82</td></tr><tr><td class="gv bt">Ekitiké <span class="m">(FWD)</span>, Gravenberch <span class="m">(MID, 1A)</span>, Bradley <span class="m">(DEF)</span>, Endo <span class="m">(MID)</span>, Jaros <span class="m">(GK)</span>, Leoni <span class="m">(DEF)</span>, Virgil <span class="m">(DEF, doubt)</span></td><td class="gk bt">Missing</td><td class="gv gr bt">Sávio <span class="m">(MID)</span>, Xavi <span class="m">(MID)</span>, Odobert <span class="m">(MID)</span>, Mudryk <span class="m">(MID)</span>, Williams-Barnett <span class="m">(MID, 1G 1A)</span>, Tosin <span class="m">(DEF)</span></td></tr>      <tr><td class="gv bt"><b class="lw">W</b><b class="ld">D</b><b class="lw">W</b><b class="lw">W</b><b class="lw">W</b></td><td class="gk bt">Last 5 meetings<br><span style="font-weight:400">2025–2026</span></td><td class="gv gr bt"><b class="ll">L</b><b class="ld">D</b><b class="ll">L</b><b class="ll">L</b><b class="ll">L</b></td></tr>
+<tr><td colspan="3" align="center" class="gv bt rf"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/icons/whistle.png" width="16" height="16" alt="Ref" class="wh"> <b>Chris Kavanagh</b>&nbsp; <span class="crd" style="background:#F5C400;"></span> 4.4&nbsp; <span class="crd" style="background:#D32F2F;"></span> 0.18</td></tr>
+</table>
+</td></tr>
+<tr><td class="sec in">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="38%" valign="top" align="left" style="text-align:left;">
+<span class="ol d o1">1</span>
+<div class="on d">1.96</div>
+<div class="op">Odds 50%<br>Public 62%</div>
+</td>
+<td width="24%" valign="top" align="center" style="text-align:center;">
+<span class="ol d oX">X</span>
+<div class="on d">3.95</div>
+<div class="op">Odds 25%<br>Public 24%</div>
+</td>
+<td width="38%" valign="top" align="right" style="text-align:right;">
+<span class="ol d o2">2</span>
+<div class="on d">3.85</div>
+<div class="op">Odds 25%<br>Public 14%</div>
+<span class="ch k-special" style="margin:4px 0 0;padding:2px 6px;font-size:11px"><b>◆</b> value +11</span>      </td>
+</tr></table>
+</td></tr>
+<tr><td class="sec in" style="padding-top:14px;line-height:1.6;">This is a game where the narrative of two rebuilding clubs obscures a significant contextual imbalance. Liverpool arrive having played just two days ago in the EFL Cup — a genuine fatigue flag on a fixture already complicated by seven confirmed absences. The most consequential of those is Virgil van Dijk, rated at only a 25% chance of playing, which forces a makeshift centre-back pairing that Tottenham&#39;s remaining forwards could exploit. Gravenberch&#39;s continued absence weakens the midfield engine room, and Bradley&#39;s knee injury limits Arne Slot&#39;s right-flank options. It is a heavily patched squad even by the standards of a squad player.</td></tr>
+<tr><td style="padding:0 16px 10px;"><div class="lb">Why</div><div class="li"><b style="color:#1F7548;">▸</b> Liverpool xG underperformance of -1.11 over last 5 games — strong regression signal toward more goals</div><div class="li"><b style="color:#1F7548;">▸</b> Van Dijk at 25% chance of playing — makeshift centre-back pairing against up-front pressure</div></td></tr>
+<tr><td style="padding:0 16px 16px;"><div class="lb">Risks</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [2]: Tottenham W2 D2 L3 away this season, missing three wide players, Liverpool H2H dominance at Anfield</div><div class="li"><b style="color:#8C5A10;">◆</b> Van Dijk&#39;s absence (effectively confirmed out at 25% chance) leaves Liverpool&#39;s backline badly exposed — lifts draw probability</div></td></tr>
+</table>
+</td></tr>
+<tr><td class="px" style="padding-bottom:28px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="card">
+<tr><td style="padding:14px 16px 4px;">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="34"><div class="gn d">2</div></td>
+<td class="s m" style="padding-left:12px;"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/comp_english-premier-league.png" width="16" height="16" alt="" class="lg">Premier League, Saturday 16:00</td>
+<td align="right"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b28">X</td><td class="bx b28">2</td></tr></table></td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:8px 16px 12px;">
+<table cellpadding="0" cellspacing="0" width="100%">
+<tr><td width="38%" valign="bottom"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/manchester-city.png" width="30" height="30" alt="" class="hb"></td><td width="24%"></td><td width="38%" valign="bottom" align="right"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/hull-city.png" width="30" height="30" alt="" class="ab"></td></tr>
+<tr><td valign="bottom" class="tn d">Manchester City</td><td valign="bottom" align="center" class="d m vs">v</td><td valign="bottom" align="right" class="tn d">Hull</td></tr>
+<tr><td valign="top" style="padding-top:8px;"><span class="ch k-caution"><b>⚡</b> 3 days rest</span></td><td></td><td valign="top" align="right" style="padding-top:8px;"><span class="ch cha k-positive"><b>▲</b> Up-form</span><span class="ch cha k-danger"><b>✚</b> 7 missing</span></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec" style="padding:0 16px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="s" style="line-height:1.4;">
+<tr><td width="38%" class="gv"><b class="lw">W</b><b class="ld">D</b><b class="ll">L</b><b class="ld">D</b><b class="lw">W</b></td><td width="24%" class="gk">Form</td><td width="38%" class="gv gr"><b class="lw">W</b><b class="lw">W</b><b class="ld">D</b><b class="lw">W</b><b class="lw">W</b></td></tr><tr><td class="gv bt">W5 D2 L1, 17–11</td><td class="gk bt">Venue record</td><td class="gv gr bt">W3 D1 L3, 9–8</td></tr><tr><td class="gv bt">1.73 / 1.46</td><td class="gk bt">xG last 5</td><td class="gv gr bt">1.45 / 1.40</td></tr><tr><td class="gv bt">Kovačić <span class="m">(MID, 1A)</span></td><td class="gk bt">Missing</td><td class="gv gr bt"><b>McBurnie</b> <span class="m">(FWD, top scorer, set pieces)</span>, Iroegbunam <span class="m">(MID, 1G 1A)</span>, Morita <span class="m">(MID)</span>, Stroud <span class="m">(MID, 1A)</span>, Matazo <span class="m">(MID)</span>, Giles <span class="m">(DEF, 2A)</span>, Targett <span class="m">(DEF)</span></td></tr>      <tr><td class="gv bt"><b class="lw">W</b><b class="lw">W</b><b class="lw">W</b><b class="ld">D</b><b class="lw">W</b></td><td class="gk bt">Last 5 meetings<br><span style="font-weight:400">2014–2017</span></td><td class="gv gr bt"><b class="ll">L</b><b class="ll">L</b><b class="ll">L</b><b class="ld">D</b><b class="ll">L</b></td></tr>
+<tr><td colspan="3" align="center" class="gv bt rf"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/icons/whistle.png" width="16" height="16" alt="Ref" class="wh"> <b>Simon Hooper</b>&nbsp; <span class="crd" style="background:#F5C400;"></span> 4.5&nbsp; <span class="crd" style="background:#D32F2F;"></span> 0.12</td></tr>
+</table>
+</td></tr>
+<tr><td class="sec in">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="38%" valign="top" align="left" style="text-align:left;">
+<span class="ol d o1">1</span>
+<div class="on d">1.23</div>
+<div class="op">Odds 79%<br>Public 73%</div>
+<span class="ch k-special" style="margin:4px 0 0;padding:2px 6px;font-size:11px"><b>◆</b> value +6</span>      </td>
+<td width="24%" valign="top" align="center" style="text-align:center;">
+<span class="ol d oX">X</span>
+<div class="on d">7.50</div>
+<div class="op">Odds 13%<br>Public 17%</div>
+</td>
+<td width="38%" valign="top" align="right" style="text-align:right;">
+<span class="ol d o2">2</span>
+<div class="on d">13.00</div>
+<div class="op">Odds 8%<br>Public 10%</div>
+</td>
+</tr></table>
+</td></tr>
+<tr><td class="sec in" style="padding-top:14px;line-height:1.6;">The headline statistic here is not Man City&#39;s quality — it is Hull&#39;s injury list. Oli McBurnie, their top scorer with seven goals and four assists, is confirmed out for three to four weeks with a thigh injury. That is not just a squad player lost; McBurnie is Hull&#39;s focal point in attack, their set-piece taker, and the fulcrum around which Sergej Jakirovic builds transitions. Alongside him, Hull are missing Giles, Morita, Targett, Iroegbunam, Matazo and Stroud — seven confirmed absences that gut their midfield depth and leave their attacking options threadbare.</td></tr>
+<tr><td style="padding:0 16px 10px;"><div class="lb">Why</div><div class="li"><b style="color:#1F7548;">▸</b> Hull missing McBurnie (7G/4A, top scorer and top assister) — devastating attacking loss</div><div class="li"><b style="color:#1F7548;">▸</b> Hull seven confirmed absences in total, gutting midfield and wide options</div></td></tr>
+<tr><td style="padding:0 16px 16px;"><div class="lb">Risks</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [2]: Hull missing top scorer + six others; away record W3 D1 L3; Man City home dominance</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [X]: Hull&#39;s xG overperformance makes a stalemate unlikely without McBurnie; City&#39;s depth too strong even with fatigue</div></td></tr>
+</table>
+</td></tr>
+<tr><td class="px" style="padding-bottom:28px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="card">
+<tr><td style="padding:14px 16px 4px;">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="34"><div class="gn d">3</div></td>
+<td class="s m" style="padding-left:12px;"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/comp_english-premier-league.png" width="16" height="16" alt="" class="lg">Premier League, Saturday 16:00</td>
+<td align="right"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b28">X</td><td class="bx b28">2</td></tr></table></td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:8px 16px 12px;">
+<table cellpadding="0" cellspacing="0" width="100%">
+<tr><td width="38%" valign="bottom"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/leeds-united.png" width="30" height="30" alt="" class="hb"></td><td width="24%"></td><td width="38%" valign="bottom" align="right"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/fulham.png" width="30" height="30" alt="" class="ab"></td></tr>
+<tr><td valign="bottom" class="tn d">Leeds</td><td valign="bottom" align="center" class="d m vs">v</td><td valign="bottom" align="right" class="tn d">Fulham</td></tr>
+<tr><td valign="top" style="padding-top:8px;"><span class="ch k-positive"><b>▲</b> Up-form</span></td><td></td><td valign="top" align="right" style="padding-top:8px;"><span class="ch cha k-caution"><b>▼</b> Down-form</span><span class="ch cha k-danger"><b>✚</b> King out</span></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec" style="padding:0 16px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="s" style="line-height:1.4;">
+<tr><td width="38%" class="gv"><b class="ld">D</b><b class="lw">W</b><b class="ll">L</b><b class="lw">W</b><b class="lw">W</b></td><td width="24%" class="gk">Form</td><td width="38%" class="gv gr"><b class="ll">L</b><b class="ld">D</b><b class="ld">D</b><b class="ll">L</b><b class="ld">D</b></td></tr><tr><td class="gv bt">W4 D3 L0, 12–4</td><td class="gk bt">Venue record</td><td class="gv gr bt">W1 D5 L2, 7–8</td></tr><tr><td class="gv bt">1.61 / 1.02</td><td class="gk bt">xG last 5</td><td class="gv gr bt">1.37 / 1.68</td></tr><tr><td class="gv bt">Okafor <span class="m">(MID, 4G)</span>, Aaronson <span class="m">(MID, 1G)</span>, Mateo Joseph <span class="m">(FWD)</span></td><td class="gk bt">Missing</td><td class="gv gr bt"><b>King</b> <span class="m">(MID, top assister)</span>, Bobb <span class="m">(MID, 1G 1A)</span>, Sessegnon <span class="m">(DEF, 1G)</span>, Lecomte <span class="m">(GK)</span></td></tr>      <tr><td class="gv bt"><b class="lw">W</b><b class="ll">L</b><b class="ll">L</b><b class="ll">L</b><b class="ll">L</b></td><td class="gk bt">Last 5 meetings<br><span style="font-weight:400">2022–2026</span></td><td class="gv gr bt"><b class="ll">L</b><b class="lw">W</b><b class="lw">W</b><b class="lw">W</b><b class="lw">W</b></td></tr>
+<tr><td colspan="3" align="center" class="gv bt rf"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/icons/whistle.png" width="16" height="16" alt="Ref" class="wh"> <b>Peter Bankes</b>&nbsp; <span class="crd" style="background:#F5C400;"></span> 4.2&nbsp; <span class="crd" style="background:#D32F2F;"></span> 0.18</td></tr>
+</table>
+</td></tr>
+<tr><td class="sec in">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="38%" valign="top" align="left" style="text-align:left;">
+<span class="ol d o1">1</span>
+<div class="on d">1.84</div>
+<div class="op">Odds 53%<br>Public 63%</div>
+</td>
+<td width="24%" valign="top" align="center" style="text-align:center;">
+<span class="ol d oX">X</span>
+<div class="on d">3.80</div>
+<div class="op">Odds 26%<br>Public 24%</div>
+</td>
+<td width="38%" valign="top" align="right" style="text-align:right;">
+<span class="ol d o2">2</span>
+<div class="on d">4.70</div>
+<div class="op">Odds 21%<br>Public 13%</div>
+<span class="ch k-special" style="margin:4px 0 0;padding:2px 6px;font-size:11px"><b>◆</b> value +8</span>      </td>
+</tr></table>
+</td></tr>
+<tr><td class="sec in" style="padding-top:14px;line-height:1.6;">Leeds carry an UP-FORM flag into this fixture and their home record — W4 D3 L0 from eight games at Elland Road — is the foundation of their campaign. Their recent form reads: a creditable draw at Liverpool, a 2-1 win over Ipswich, a heavy defeat at Manchester City (the only blemish), a 3-0 rout of Coventry and then a stunning 4-1 at Chelsea. Under Daniel Farke, Elland Road has become a fortress. Their xG over the last five games (xGF 1.61, xGA 1.02) reflects a well-organised and productive side.</td></tr>
+<tr><td style="padding:0 16px 10px;"><div class="lb">Why</div><div class="li"><b style="color:#1F7548;">▸</b> Leeds unbeaten at home all season — W4 D3 L0 is genuine fortress form</div><div class="li"><b style="color:#1F7548;">▸</b> Fulham DOWN-FORM: 0 wins in last 5, away record W1 D5 L2</div></td></tr>
+<tr><td style="padding:0 16px 16px;"><div class="lb">Risks</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [2]: Fulham W1 D5 L2 away; DOWN-FORM; King and Bobb absent</div><div class="li"><b style="color:#8C5A10;">◆</b> Leeds missing Okafor (4G) and Aaronson — forward depth slightly stretched</div></td></tr>
+</table>
+</td></tr>
+<tr><td class="px" style="padding-bottom:28px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="card">
+<tr><td style="padding:14px 16px 4px;">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="34"><div class="gn d">4</div></td>
+<td class="s m" style="padding-left:12px;"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/comp_english-premier-league.png" width="16" height="16" alt="" class="lg">Premier League, Saturday 16:00</td>
+<td align="right"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b28">2</td></tr></table></td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:8px 16px 12px;">
+<table cellpadding="0" cellspacing="0" width="100%">
+<tr><td width="38%" valign="bottom"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/bournemouth.png" width="30" height="30" alt="" class="hb"></td><td width="24%"></td><td width="38%" valign="bottom" align="right"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/coventry-city.png" width="30" height="30" alt="" class="ab"></td></tr>
+<tr><td valign="bottom" class="tn d">Bournemouth</td><td valign="bottom" align="center" class="d m vs">v</td><td valign="bottom" align="right" class="tn d">Coventry</td></tr>
+<tr><td valign="top" style="padding-top:8px;"><span class="ch k-caution"><b>▼</b> Down-form</span><span class="ch k-caution"><b>⚡</b> 2 days rest</span></td><td></td><td valign="top" align="right" style="padding-top:8px;"></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec" style="padding:0 16px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="s" style="line-height:1.4;">
+<tr><td width="38%" class="gv"><b class="ll">L</b><b class="ll">L</b><b class="ll">L</b><b class="ll">L</b><b class="ld">D</b></td><td width="24%" class="gk">Form</td><td width="38%" class="gv gr"><b class="ll">L</b><b class="ll">L</b><b class="lw">W</b><b class="ll">L</b><b class="lw">W</b></td></tr><tr><td class="gv bt">W3 D3 L2, 9–6</td><td class="gk bt">Venue record</td><td class="gv gr bt">W1 D0 L6, 4–16</td></tr><tr><td class="gv bt">1.69 / 1.93</td><td class="gk bt">xG last 5</td><td class="gv gr bt">1.35 / 2.30</td></tr><tr><td class="gv bt">Tóth.A <span class="m">(MID)</span>, J.Araujo <span class="m">(DEF)</span>, Sanchez <span class="m">(DEF)</span></td><td class="gk bt">Missing</td><td class="gv gr bt">Awoniyi <span class="m">(FWD, 2G)</span>, Wright <span class="m">(FWD)</span>, Eccles <span class="m">(MID)</span>, Woolfenden <span class="m">(DEF)</span></td></tr>      <tr><td class="gv bt"><b class="lw">W</b><b class="ld">D</b><b class="lw">W</b><b class="lw">W</b><b class="ll">L</b></td><td class="gk bt">Last 5 meetings<br><span style="font-weight:400">2013–2022</span></td><td class="gv gr bt"><b class="ll">L</b><b class="ld">D</b><b class="ll">L</b><b class="ll">L</b><b class="lw">W</b></td></tr>
+<tr><td colspan="3" align="center" class="gv bt rf"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/icons/whistle.png" width="16" height="16" alt="Ref" class="wh"> <b>Craig Pawson</b>&nbsp; <span class="crd" style="background:#F5C400;"></span> 3.7&nbsp; <span class="crd" style="background:#D32F2F;"></span> 0.15</td></tr>
+</table>
+</td></tr>
+<tr><td class="sec in">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="38%" valign="top" align="left" style="text-align:left;">
+<span class="ol d o1">1</span>
+<div class="on d">1.40</div>
+<div class="op">Odds 70%<br>Public 74%</div>
+</td>
+<td width="24%" valign="top" align="center" style="text-align:center;">
+<span class="ol d oX">X</span>
+<div class="on d">5.40</div>
+<div class="op">Odds 18%<br>Public 15%</div>
+<span class="ch k-special" style="margin:4px 0 0;padding:2px 6px;font-size:11px"><b>◆</b> value +3</span>      </td>
+<td width="38%" valign="top" align="right" style="text-align:right;">
+<span class="ol d o2">2</span>
+<div class="on d">8.00</div>
+<div class="op">Odds 12%<br>Public 11%</div>
+</td>
+</tr></table>
+</td></tr>
+<tr><td class="sec in" style="padding-top:14px;line-height:1.6;">This fixture pits Bournemouth&#39;s very real problems against Coventry&#39;s even more severe ones, and the resolution is fairly straightforward despite the caveats. Bournemouth carry a DOWN-FORM flag and a FATIGUE warning — they played just two days ago in the EFL Cup at Liverpool, losing 2-4, and before that suffered defeats to Arsenal, lost a Europa League home game to Plzeň and fell to Hull. Their last five results have produced only one point from a possible fifteen in league action. Their defensive xGA of 1.93 over those five games signals genuine structural vulnerability. These are facts.</td></tr>
+<tr><td style="padding:0 16px 10px;"><div class="lb">Why</div><div class="li"><b style="color:#1F7548;">▸</b> Coventry W1 D0 L6 away this season — the worst away record on the coupon outside the bottom three</div><div class="li"><b style="color:#1F7548;">▸</b> Bournemouth xGF underperformance over last 5 (1.69 generated, 1.0 scored) — scoring correction due</div></td></tr>
+<tr><td style="padding:0 16px 16px;"><div class="lb">Risks</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [2]: Coventry W1 D0 L6 away; 4-confirmed absences including Awoniyi; conceded 9 in last 2</div><div class="li"><b style="color:#8C5A10;">◆</b> Bournemouth FATIGUE (2d rest from EFL Cup) increases rotation risk and energy concerns — boosts draw chance</div></td></tr>
+</table>
+</td></tr>
+<tr><td class="px" style="padding-bottom:28px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="card">
+<tr><td style="padding:14px 16px 4px;">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="34"><div class="gn d">5</div></td>
+<td class="s m" style="padding-left:12px;"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/comp_efl-championship.png" width="16" height="16" alt="" class="lg">Championship, Saturday 16:00</td>
+<td align="right"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b28">1</td><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">2</td></tr></table></td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:8px 16px 12px;">
+<table cellpadding="0" cellspacing="0" width="100%">
+<tr><td width="38%" valign="bottom"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/burnley.png" width="30" height="30" alt="" class="hb"></td><td width="24%"></td><td width="38%" valign="bottom" align="right"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/stoke-city.png" width="30" height="30" alt="" class="ab"></td></tr>
+<tr><td valign="bottom" class="tn d">Burnley</td><td valign="bottom" align="center" class="d m vs">v</td><td valign="bottom" align="right" class="tn d">Stoke</td></tr>
+<tr><td valign="top" style="padding-top:8px;"><span class="ch k-danger"><b>✚</b> 7 missing</span></td><td></td><td valign="top" align="right" style="padding-top:8px;"><span class="ch cha k-danger"><b>✚</b> 5 missing</span></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec" style="padding:0 16px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="s" style="line-height:1.4;">
+<tr><td width="38%" class="gv"><b class="ll">L</b><b class="ld">D</b><b class="ld">D</b><b class="lw">W</b><b class="ll">L</b></td><td width="24%" class="gk">Form</td><td width="38%" class="gv gr"><b class="lw">W</b><b class="ll">L</b><b class="lw">W</b><b class="ll">L</b><b class="lw">W</b></td></tr><tr><td class="gv bt">W0 D7 L3, 11–15</td><td class="gk bt">Venue record</td><td class="gv gr bt">W5 D1 L4, 12–15</td></tr><tr><td class="gv bt">1.12 / 2.33</td><td class="gk bt">xG last 5</td><td class="gv gr bt">1.13 / 1.22</td></tr><tr><td class="gv bt">Kyle Walker <span class="m">(DEF)</span>, Hjalmar Ekdal <span class="m">(DEF)</span>, Jacob Bruun Larsen <span class="m">(FWD)</span>, Dastan Satpaev <span class="m">(FWD)</span>, Andreas Hountondji <span class="m">(FWD)</span>, Hannibal Mejbri <span class="m">(MID)</span>, Mike Trésor <span class="m">(MID)</span></td><td class="gk bt">Missing</td><td class="gv gr bt"><b>Ethan Galbraith</b> <span class="m">(MID, top assister)</span>, Ben Johnson <span class="m">(DEF)</span>, Lamine Cissé <span class="m">(FWD)</span>, Ato Ampah <span class="m">(MID)</span>, Djibril Soumaré <span class="m">(MID)</span></td></tr>      <tr><td class="gv bt"><b class="ld">D</b><b class="lw">W</b><b class="lw">W</b><b class="ld">D</b><b class="ld">D</b></td><td class="gk bt">Last 5 meetings<br><span style="font-weight:400">2018–2025</span></td><td class="gv gr bt"><b class="ld">D</b><b class="ll">L</b><b class="ll">L</b><b class="ld">D</b><b class="ld">D</b></td></tr>
+<tr><td colspan="3" align="center" class="gv bt rf"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/icons/whistle.png" width="16" height="16" alt="Ref" class="wh"> <b>Sam Allison</b>&nbsp; <span class="crd" style="background:#F5C400;"></span> 3.8&nbsp; <span class="crd" style="background:#D32F2F;"></span> 0.10</td></tr>
+</table>
+</td></tr>
+<tr><td class="sec in">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="38%" valign="top" align="left" style="text-align:left;">
+<span class="ol d o1">1</span>
+<div class="on d">2.38</div>
+<div class="op">Odds 41%<br>Public 31%</div>
+<span class="ch k-special" style="margin:4px 0 0;padding:2px 6px;font-size:11px"><b>◆</b> value +10</span>      </td>
+<td width="24%" valign="top" align="center" style="text-align:center;">
+<span class="ol d oX">X</span>
+<div class="on d">3.55</div>
+<div class="op">Odds 27%<br>Public 29%</div>
+</td>
+<td width="38%" valign="top" align="right" style="text-align:right;">
+<span class="ol d o2">2</span>
+<div class="on d">3.05</div>
+<div class="op">Odds 32%<br>Public 40%</div>
+</td>
+</tr></table>
+</td></tr>
+<tr><td class="sec in" style="padding-top:14px;line-height:1.6;">The single most damning home record on this entire coupon belongs to Burnley: W0 D7 L3 from ten home Championship games this season. Not a single home victory. The public, to their credit, have read this correctly — 40% back Stoke at odds of 3.05, which provides genuine value. Burnley are twenty-third in the table and carrying seven confirmed absences including Mejbri, Trésor, Bruun Larsen, Walker and Hountondji — a combination that strips them of creativity, pace and scoring threat. Their five-game xGA of 2.33 at home reveals a team that cannot defend at this level, and their xGF of just 1.12 suggests they cannot score either.</td></tr>
+<tr><td style="padding:0 16px 10px;"><div class="lb">Why</div><div class="li"><b style="color:#1F7548;">▸</b> Burnley W0 D7 L3 at home — has not won a single home league game all season</div><div class="li"><b style="color:#1F7548;">▸</b> Burnley seven confirmed absences including Mejbri, Trésor, Bruun Larsen</div></td></tr>
+<tr><td style="padding:0 16px 16px;"><div class="lb">Risks</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [1]: Burnley have not won a single home game all season — zero structural basis for a home win</div><div class="li"><b style="color:#8C5A10;">◆</b> Stoke missing Galbraith (top assister) reduces creative output — inflates draw probability alongside Burnley&#39;s draw tendency</div></td></tr>
+</table>
+</td></tr>
+<tr><td class="px" style="padding-bottom:28px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="card">
+<tr><td style="padding:14px 16px 4px;">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="34"><div class="gn d">6</div></td>
+<td class="s m" style="padding-left:12px;"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/comp_efl-championship.png" width="16" height="16" alt="" class="lg">Championship, Saturday 16:00</td>
+<td align="right"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">2</td></tr></table></td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:8px 16px 12px;">
+<table cellpadding="0" cellspacing="0" width="100%">
+<tr><td width="38%" valign="bottom"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/derby-county.png" width="30" height="30" alt="" class="hb"></td><td width="24%"></td><td width="38%" valign="bottom" align="right"></td></tr>
+<tr><td valign="bottom" class="tn d">Derby</td><td valign="bottom" align="center" class="d m vs">v</td><td valign="bottom" align="right" class="tn d">Lincoln</td></tr>
+<tr><td valign="top" style="padding-top:8px;"><span class="ch k-danger"><b>✚</b> 5 missing</span></td><td></td><td valign="top" align="right" style="padding-top:8px;"></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec" style="padding:0 16px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="s" style="line-height:1.4;">
+<tr><td width="38%" class="gv"><b class="lw">W</b><b class="lw">W</b><b class="ld">D</b><b class="ld">D</b><b class="ll">L</b></td><td width="24%" class="gk">Form</td><td width="38%" class="gv gr"><b class="ld">D</b><b class="lw">W</b><b class="ll">L</b><b class="ld">D</b><b class="ll">L</b></td></tr><tr><td class="gv bt">W2 D3 L5, 10–15</td><td class="gk bt">Venue record</td><td class="gv gr bt">W3 D1 L6, 9–17</td></tr><tr><td class="gv bt">1.16 / 1.64</td><td class="gk bt">xG last 5</td><td class="gv gr bt">0.99 / 1.62</td></tr><tr><td class="gv bt">Craig Forsyth <span class="m">(DEF)</span>, Sondre Langås <span class="m">(DEF)</span>, Henrik Wendel Meister <span class="m">(FWD)</span>, Ryan Hedges <span class="m">(MID)</span>, David Ozoh <span class="m">(MID, doubt)</span></td><td class="gk bt">Missing</td><td class="gv gr bt">Tendayi Darikwa <span class="m">(DEF)</span>, Conor McGrandles <span class="m">(MID)</span></td></tr>      <tr><td class="gv bt"><b class="ll">L</b><b class="ld">D</b><b class="lw">W</b><b class="ld">D</b><b class="ll">L</b></td><td class="gk bt">Last 5 meetings<br><span style="font-weight:400">2022–2026</span></td><td class="gv gr bt"><b class="lw">W</b><b class="ld">D</b><b class="ll">L</b><b class="ld">D</b><b class="lw">W</b></td></tr>
+<tr><td colspan="3" align="center" class="gv bt rf"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/icons/whistle.png" width="16" height="16" alt="Ref" class="wh"> <b>Stephen Martin</b>&nbsp; <span class="crd" style="background:#F5C400;"></span> 4.2&nbsp; <span class="crd" style="background:#D32F2F;"></span> 0.07</td></tr>
+</table>
+</td></tr>
+<tr><td class="sec in">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="38%" valign="top" align="left" style="text-align:left;">
+<span class="ol d o1">1</span>
+<div class="on d">2.38</div>
+<div class="op">Odds 41%<br>Public 51%</div>
+</td>
+<td width="24%" valign="top" align="center" style="text-align:center;">
+<span class="ol d oX">X</span>
+<div class="on d">3.40</div>
+<div class="op">Odds 29%<br>Public 27%</div>
+</td>
+<td width="38%" valign="top" align="right" style="text-align:right;">
+<span class="ol d o2">2</span>
+<div class="on d">3.15</div>
+<div class="op">Odds 31%<br>Public 22%</div>
+<span class="ch k-special" style="margin:4px 0 0;padding:2px 6px;font-size:11px"><b>◆</b> value +9</span>      </td>
+</tr></table>
+</td></tr>
+<tr><td class="sec in" style="padding-top:14px;line-height:1.6;">This is a Championship relegation battle between two sides in the bottom half of the table, and both carry significant vulnerabilities. Derby sit twenty-first with a home record of W2 D3 L5 — not inspiring by any measure — and their season defensive metrics are alarming: 1.94 xGA per game, the kind of number that explains why they have conceded fifteen at home in ten games. Five confirmed absences complicate matters further, including David Ozoh who was a key midfield contributor, with Craig Forsyth, Langås and Meister also missing. The late doubts around Clarke and Fraulo add further uncertainty.</td></tr>
+<tr><td style="padding:0 16px 10px;"><div class="lb">Why</div><div class="li"><b style="color:#1F7548;">▸</b> Lincoln&#39;s away form: 1 point from last 4 away games, including 0-4 at Charlton</div><div class="li"><b style="color:#1F7548;">▸</b> Derby&#39;s season xGA of 1.94/game — extremely leaky defensively</div></td></tr>
+<tr><td style="padding:0 16px 16px;"><div class="lb">Risks</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [2]: Lincoln W3 D1 L6 away; losing 4 of last 5 away games heavily</div><div class="li"><b style="color:#8C5A10;">◆</b> Derby&#39;s home record W2 D3 L5 and high xGA means this is not a comfortable pick — draw is live</div></td></tr>
+</table>
+</td></tr>
+<tr><td class="px" style="padding-bottom:28px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="card">
+<tr><td style="padding:14px 16px 4px;">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="34"><div class="gn d">7</div></td>
+<td class="s m" style="padding-left:12px;"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/comp_efl-championship.png" width="16" height="16" alt="" class="lg">Championship, Saturday 16:00</td>
+<td align="right"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b28">X</td><td class="bx b28">2</td></tr></table></td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:8px 16px 12px;">
+<table cellpadding="0" cellspacing="0" width="100%">
+<tr><td width="38%" valign="bottom"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/middlesbrough.png" width="30" height="30" alt="" class="hb"></td><td width="24%"></td><td width="38%" valign="bottom" align="right"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/portsmouth.png" width="30" height="30" alt="" class="ab"></td></tr>
+<tr><td valign="bottom" class="tn d">Middlesbrough</td><td valign="bottom" align="center" class="d m vs">v</td><td valign="bottom" align="right" class="tn d">Portsmouth</td></tr>
+<tr><td valign="top" style="padding-top:8px;"><span class="ch k-positive"><b>▲</b> Up-form</span><span class="ch k-danger"><b>✚</b> 6 missing</span></td><td></td><td valign="top" align="right" style="padding-top:8px;"><span class="ch cha k-danger"><b>✚</b> 10 missing</span></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec" style="padding:0 16px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="s" style="line-height:1.4;">
+<tr><td width="38%" class="gv"><b class="lw">W</b><b class="lw">W</b><b class="ld">D</b><b class="ll">L</b><b class="lw">W</b></td><td width="24%" class="gk">Form</td><td width="38%" class="gv gr"><b class="ll">L</b><b class="lw">W</b><b class="ll">L</b><b class="ll">L</b><b class="lw">W</b></td></tr><tr><td class="gv bt">W7 D3 L0, 22–11</td><td class="gk bt">Venue record</td><td class="gv gr bt">W3 D4 L3, 8–7</td></tr><tr><td class="gv bt">1.94 / 0.92</td><td class="gk bt">xG last 5</td><td class="gv gr bt">0.93 / 0.96</td></tr><tr><td class="gv bt"><b>Will Lankshear</b> <span class="m">(FWD, top scorer)</span>, Riley McGree <span class="m">(MID, 3A)</span>, Alfie Jones <span class="m">(DEF)</span>, Luke Ayling <span class="m">(DEF)</span>, Myles Peart-Harris <span class="m">(MID)</span>, Connor Barron <span class="m">(MID)</span></td><td class="gk bt">Missing</td><td class="gv gr bt">Jayden Meghoma <span class="m">(DEF)</span>, Colby Bishop <span class="m">(FWD)</span>, Thomas Waddingham <span class="m">(FWD)</span>, Luke Brooke-Smith <span class="m">(FWD)</span>, Marko Milovanović <span class="m">(FWD)</span>, John Swift <span class="m">(MID)</span>, Keshi Anderson <span class="m">(MID)</span>, Josh Murphy <span class="m">(MID)</span>, Conor Shaughnessy <span class="m">(DEF, doubt)</span>, Daniel Bielica <span class="m">(GK, doubt)</span></td></tr>      <tr><td class="gv bt"><b class="ll">L</b><b class="ll">L</b><b class="ll">L</b><b class="ld">D</b><b class="lw">W</b></td><td class="gk bt">Last 5 meetings<br><span style="font-weight:400">2012–2026</span></td><td class="gv gr bt"><b class="lw">W</b><b class="lw">W</b><b class="lw">W</b><b class="ld">D</b><b class="ll">L</b></td></tr>
+<tr><td colspan="3" align="center" class="gv bt rf"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/icons/whistle.png" width="16" height="16" alt="Ref" class="wh"> <b>Farai Hallam</b>&nbsp; <span class="crd" style="background:#F5C400;"></span> 3.7&nbsp; <span class="crd" style="background:#D32F2F;"></span> 0.02</td></tr>
+</table>
+</td></tr>
+<tr><td class="sec in">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="38%" valign="top" align="left" style="text-align:left;">
+<span class="ol d o1">1</span>
+<div class="on d">1.44</div>
+<div class="op">Odds 68%<br>Public 73%</div>
+</td>
+<td width="24%" valign="top" align="center" style="text-align:center;">
+<span class="ol d oX">X</span>
+<div class="on d">4.80</div>
+<div class="op">Odds 20%<br>Public 16%</div>
+<span class="ch k-special" style="margin:4px 0 0;padding:2px 6px;font-size:11px"><b>◆</b> value +4</span>      </td>
+<td width="38%" valign="top" align="right" style="text-align:right;">
+<span class="ol d o2">2</span>
+<div class="on d">8.00</div>
+<div class="op">Odds 12%<br>Public 11%</div>
+</td>
+</tr></table>
+</td></tr>
+<tr><td class="sec in" style="padding-top:14px;line-height:1.6;">Middlesbrough are Championship leaders and have not been beaten at the Riverside Stadium in the league all season — W7 D3 L0 from ten home games. Their xG profile is excellent: 1.99 xGF and 0.91 xGA per game across the season, with an UP-FORM tag and recent wins at Preston and West Ham to underline their quality. Kim Hellberg has built the most reliable home record in the second tier, and the structural evidence for a home win is comprehensive.</td></tr>
+<tr><td style="padding:0 16px 10px;"><div class="lb">Why</div><div class="li"><b style="color:#1F7548;">▸</b> Middlesbrough W7 D3 L0 at home — unbeaten at the Riverside all season</div><div class="li"><b style="color:#1F7548;">▸</b> Portsmouth ten confirmed absences — gutted squad across all positions</div></td></tr>
+<tr><td style="padding:0 16px 16px;"><div class="lb">Risks</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [2]: Portsmouth missing 10 players; scoring 0.4 goals per game; W3 D4 L3 away — cannot build on H2H quirk with this squad</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [X]: Middlesbrough&#39;s underlying xG and Portsmouth&#39;s depleted attack make a draw structurally unlikely</div></td></tr>
+</table>
+</td></tr>
+<tr><td class="px" style="padding-bottom:28px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="card">
+<tr><td style="padding:14px 16px 4px;">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="34"><div class="gn d">8</div></td>
+<td class="s m" style="padding-left:12px;"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/comp_efl-championship.png" width="16" height="16" alt="" class="lg">Championship, Saturday 16:00</td>
+<td align="right"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b28">1</td><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">2</td></tr></table></td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:8px 16px 12px;">
+<table cellpadding="0" cellspacing="0" width="100%">
+<tr><td width="38%" valign="bottom"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/norwich-city.png" width="30" height="30" alt="" class="hb"></td><td width="24%"></td><td width="38%" valign="bottom" align="right"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/wolves.png" width="30" height="30" alt="" class="ab"></td></tr>
+<tr><td valign="bottom" class="tn d">Norwich</td><td valign="bottom" align="center" class="d m vs">v</td><td valign="bottom" align="right" class="tn d">Wolverhampton</td></tr>
+<tr><td valign="top" style="padding-top:8px;"><span class="ch k-danger"><b>✚</b> 5 missing</span></td><td></td><td valign="top" align="right" style="padding-top:8px;"><span class="ch cha k-positive"><b>▲</b> Up-form</span><span class="ch cha k-danger"><b>✚</b> 5 missing</span></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec" style="padding:0 16px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="s" style="line-height:1.4;">
+<tr><td width="38%" class="gv"><b class="ld">D</b><b class="ld">D</b><b class="ld">D</b><b class="ld">D</b><b class="ld">D</b></td><td width="24%" class="gk">Form</td><td width="38%" class="gv gr"><b class="ld">D</b><b class="lw">W</b><b class="lw">W</b><b class="ld">D</b><b class="lw">W</b></td></tr><tr><td class="gv bt">W4 D2 L4, 17–15</td><td class="gk bt">Venue record</td><td class="gv gr bt">W5 D3 L2, 14–11</td></tr><tr><td class="gv bt">1.28 / 1.01</td><td class="gk bt">xG last 5</td><td class="gv gr bt">1.49 / 0.81</td></tr><tr><td class="gv bt">Mohamed Touré <span class="m">(FWD, 5G)</span>, Ruairi McConville <span class="m">(DEF)</span>, Pelle Mattsson <span class="m">(MID)</span>, Anis Ben Slimane <span class="m">(MID)</span>, Oscar Schwartau <span class="m">(MID)</span></td><td class="gk bt">Missing</td><td class="gv gr bt">Yerson Mosquera <span class="m">(DEF)</span>, Ghislain Konan <span class="m">(DEF)</span>, Raúl Jiménez <span class="m">(FWD)</span>, Jordan James <span class="m">(MID)</span>, Jean-Ricner Bellegarde <span class="m">(MID)</span></td></tr>      <tr><td class="gv bt"><b class="ld">D</b><b class="lw">W</b><b class="ld">D</b><b class="ll">L</b><b class="ll">L</b></td><td class="gk bt">Last 5 meetings<br><span style="font-weight:400">2019–2022</span></td><td class="gv gr bt"><b class="ld">D</b><b class="ll">L</b><b class="ld">D</b><b class="lw">W</b><b class="lw">W</b></td></tr>
+<tr><td colspan="3" align="center" class="gv bt rf"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/icons/whistle.png" width="16" height="16" alt="Ref" class="wh"> <b>Thomas Kirk</b>&nbsp; <span class="crd" style="background:#F5C400;"></span> 4.6&nbsp; <span class="crd" style="background:#D32F2F;"></span> 0.13</td></tr>
+</table>
+</td></tr>
+<tr><td class="sec in">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="38%" valign="top" align="left" style="text-align:left;">
+<span class="ol d o1">1</span>
+<div class="on d">3.05</div>
+<div class="op">Odds 32%<br>Public 23%</div>
+<span class="ch k-special" style="margin:4px 0 0;padding:2px 6px;font-size:11px"><b>◆</b> value +9</span>      </td>
+<td width="24%" valign="top" align="center" style="text-align:center;">
+<span class="ol d oX">X</span>
+<div class="on d">3.65</div>
+<div class="op">Odds 27%<br>Public 30%</div>
+</td>
+<td width="38%" valign="top" align="right" style="text-align:right;">
+<span class="ol d o2">2</span>
+<div class="on d">2.33</div>
+<div class="op">Odds 42%<br>Public 47%</div>
+</td>
+</tr></table>
+</td></tr>
+<tr><td class="sec in" style="padding-top:14px;line-height:1.6;">The context surrounding Norwich is as important as any statistic here. Philippe Clement, their head coach, has stepped away from the dugout to undergo cancer treatment — a deeply human story that shapes the football picture. Ryan Garry, the interim manager, is stepping into an inherently destabilising situation. Regardless of Garry&#39;s competence, the managerial uncertainty breeds unpredictability in selection, tactical preparation and player confidence. This is not a new manager bounce — it is an unplanned managerial disruption, which carries different weight.</td></tr>
+<tr><td style="padding:0 16px 10px;"><div class="lb">Why</div><div class="li"><b style="color:#1F7548;">▸</b> Wolves second in Championship, UP-FORM, away record W5 D3 L2</div><div class="li"><b style="color:#1F7548;">▸</b> Wolves season xGA of 0.86/game — best defensive record among Championship section of coupon</div></td></tr>
+<tr><td style="padding:0 16px 16px;"><div class="lb">Risks</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [1]: Norwich in managerial transition, 5 consecutive draws, home record W4 D4 — no structural basis for a confident home win against second-placed opposition</div><div class="li"><b style="color:#8C5A10;">◆</b> Wolves missing Jiménez, Jordan James, Bellegarde — reduces road firepower; inflates draw probability</div></td></tr>
+</table>
+</td></tr>
+<tr><td class="px" style="padding-bottom:28px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="card">
+<tr><td style="padding:14px 16px 4px;">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="34"><div class="gn d">9</div></td>
+<td class="s m" style="padding-left:12px;"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/comp_efl-championship.png" width="16" height="16" alt="" class="lg">Championship, Saturday 16:00</td>
+<td align="right"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b28">X</td><td class="bx b28">2</td></tr></table></td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:8px 16px 12px;">
+<table cellpadding="0" cellspacing="0" width="100%">
+<tr><td width="38%" valign="bottom"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/southampton.png" width="30" height="30" alt="" class="hb"></td><td width="24%"></td><td width="38%" valign="bottom" align="right"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/blackburn-rovers.png" width="30" height="30" alt="" class="ab"></td></tr>
+<tr><td valign="bottom" class="tn d">Southampton</td><td valign="bottom" align="center" class="d m vs">v</td><td valign="bottom" align="right" class="tn d">Blackburn</td></tr>
+<tr><td valign="top" style="padding-top:8px;"></td><td></td><td valign="top" align="right" style="padding-top:8px;"><span class="ch cha k-danger"><b>✚</b> 8 missing</span></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec" style="padding:0 16px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="s" style="line-height:1.4;">
+<tr><td width="38%" class="gv"><b class="ll">L</b><b class="ld">D</b><b class="ll">L</b><b class="lw">W</b><b class="ld">D</b></td><td width="24%" class="gk">Form</td><td width="38%" class="gv gr"><b class="ll">L</b><b class="ld">D</b><b class="ll">L</b><b class="lw">W</b><b class="lw">W</b></td></tr><tr><td class="gv bt">W8 D2 L0, 25–6</td><td class="gk bt">Venue record</td><td class="gv gr bt">W2 D4 L4, 12–18</td></tr><tr><td class="gv bt">1.23 / 2.20</td><td class="gk bt">xG last 5</td><td class="gv gr bt">1.34 / 1.15</td></tr><tr><td class="gv bt">Flynn Downes <span class="m">(MID)</span>, Caspar Jander <span class="m">(MID, banned)</span></td><td class="gk bt">Missing</td><td class="gv gr bt">Scott Wharton <span class="m">(DEF)</span>, Hayden Carter <span class="m">(DEF)</span>, Mathias Jørgensen <span class="m">(FWD)</span>, Balázs Tóth <span class="m">(GK)</span>, Ryan Alebiosu <span class="m">(MID)</span>, Adam Forshaw <span class="m">(MID)</span>, Oladapo Afolayan <span class="m">(MID, 5G, doubt)</span>, Sam Morsy <span class="m">(MID, doubt)</span></td></tr>      <tr><td class="gv bt"><b class="lw">W</b><b class="ll">L</b><b class="ld">D</b><b class="lw">W</b><b class="ll">L</b></td><td class="gk bt">Last 5 meetings<br><span style="font-weight:400">2005–2026</span></td><td class="gv gr bt"><b class="ll">L</b><b class="lw">W</b><b class="ld">D</b><b class="ll">L</b><b class="lw">W</b></td></tr>
+<tr><td colspan="3" align="center" class="gv bt rf"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/icons/whistle.png" width="16" height="16" alt="Ref" class="wh"> <b>Stuart Attwell</b>&nbsp; <span class="crd" style="background:#F5C400;"></span> 4.5&nbsp; <span class="crd" style="background:#D32F2F;"></span> 0.13</td></tr>
+</table>
+</td></tr>
+<tr><td class="sec in">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="38%" valign="top" align="left" style="text-align:left;">
+<span class="ol d o1">1</span>
+<div class="on d">1.54</div>
+<div class="op">Odds 63%<br>Public 71%</div>
+</td>
+<td width="24%" valign="top" align="center" style="text-align:center;">
+<span class="ol d oX">X</span>
+<div class="on d">4.60</div>
+<div class="op">Odds 21%<br>Public 17%</div>
+<span class="ch k-special" style="margin:4px 0 0;padding:2px 6px;font-size:11px"><b>◆</b> value +4</span>      </td>
+<td width="38%" valign="top" align="right" style="text-align:right;">
+<span class="ol d o2">2</span>
+<div class="on d">6.10</div>
+<div class="op">Odds 16%<br>Public 12%</div>
+</td>
+</tr></table>
+</td></tr>
+<tr><td class="sec in" style="padding-top:14px;line-height:1.6;">Southampton&#39;s home record in the Championship this season is extraordinary: W8 D2 L0 — the best home record of any team in the Championship, full stop. They have conceded only six goals at home in ten league games, an average of 0.6 per game, and have beaten Derby twice, QPR 4-1, Middlesbrough 2-0 and others within those results. Whatever the away form says, Tonda Eckert&#39;s side have made St Mary&#39;s a place where points are simply not given away.</td></tr>
+<tr><td style="padding:0 16px 10px;"><div class="lb">Why</div><div class="li"><b style="color:#1F7548;">▸</b> Southampton W8 D2 L0 at home — the Championship&#39;s best home record</div><div class="li"><b style="color:#1F7548;">▸</b> Blackburn eight confirmed absences, heavily depleted squad</div></td></tr>
+<tr><td style="padding:0 16px 16px;"><div class="lb">Risks</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [2]: Blackburn W2 D4 L4 away; eight absences; recent heavy away defeats</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [X]: Southampton&#39;s home record (W8 D2 L0) gives the draw very little support in this specific venue context</div></td></tr>
+</table>
+</td></tr>
+<tr><td class="px" style="padding-bottom:28px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="card">
+<tr><td style="padding:14px 16px 4px;">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="34"><div class="gn d">10</div></td>
+<td class="s m" style="padding-left:12px;"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/comp_efl-championship.png" width="16" height="16" alt="" class="lg">Championship, Saturday 16:00</td>
+<td align="right"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b28">2</td></tr></table></td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:8px 16px 12px;">
+<table cellpadding="0" cellspacing="0" width="100%">
+<tr><td width="38%" valign="bottom"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/wrexham.png" width="30" height="30" alt="" class="hb"></td><td width="24%"></td><td width="38%" valign="bottom" align="right"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/queens-park-rangers.png" width="30" height="30" alt="" class="ab"></td></tr>
+<tr><td valign="bottom" class="tn d">Wrexham</td><td valign="bottom" align="center" class="d m vs">v</td><td valign="bottom" align="right" class="tn d">Queens Park Rangers</td></tr>
+<tr><td valign="top" style="padding-top:8px;"></td><td></td><td valign="top" align="right" style="padding-top:8px;"><span class="ch cha k-danger"><b>✚</b> 5 missing</span></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec" style="padding:0 16px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="s" style="line-height:1.4;">
+<tr><td width="38%" class="gv"><b class="ll">L</b><b class="lw">W</b><b class="ld">D</b><b class="lw">W</b><b class="ld">D</b></td><td width="24%" class="gk">Form</td><td width="38%" class="gv gr"><b class="lw">W</b><b class="ll">L</b><b class="ll">L</b><b class="ld">D</b><b class="ld">D</b></td></tr><tr><td class="gv bt">W5 D3 L2, 16–9</td><td class="gk bt">Venue record</td><td class="gv gr bt">W3 D4 L3, 10–13</td></tr><tr><td class="gv bt">0.82 / 0.76</td><td class="gk bt">xG last 5</td><td class="gv gr bt">0.94 / 1.46</td></tr><tr><td class="gv bt">Josh Windass <span class="m">(FWD)</span>, Sam Smith <span class="m">(FWD)</span>, Callum O&#39;Hare <span class="m">(MID)</span></td><td class="gk bt">Missing</td><td class="gv gr bt">Jake Clarke-Salter <span class="m">(DEF)</span>, Dennis Cirkin <span class="m">(DEF)</span>, Amadou Salif Mbengue <span class="m">(DEF)</span>, Alfie Lloyd <span class="m">(FWD)</span>, Kwame Poku <span class="m">(MID)</span></td></tr>      <tr><td class="gv bt"><b class="lw">W</b><b class="ll">L</b></td><td class="gk bt">Last 2 meetings<br><span style="font-weight:400">2025–2026</span></td><td class="gv gr bt"><b class="ll">L</b><b class="lw">W</b></td></tr>
+<tr><td colspan="3" align="center" class="gv bt rf"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/icons/whistle.png" width="16" height="16" alt="Ref" class="wh"> <b>Tom Reeves</b>&nbsp; <span class="crd" style="background:#F5C400;"></span> 3.4&nbsp; <span class="crd" style="background:#D32F2F;"></span> 0.08</td></tr>
+</table>
+</td></tr>
+<tr><td class="sec in">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="38%" valign="top" align="left" style="text-align:left;">
+<span class="ol d o1">1</span>
+<div class="on d">2.55</div>
+<div class="op">Odds 38%<br>Public 45%</div>
+</td>
+<td width="24%" valign="top" align="center" style="text-align:center;">
+<span class="ol d oX">X</span>
+<div class="on d">3.45</div>
+<div class="op">Odds 28%<br>Public 29%</div>
+</td>
+<td width="38%" valign="top" align="right" style="text-align:right;">
+<span class="ol d o2">2</span>
+<div class="on d">2.85</div>
+<div class="op">Odds 34%<br>Public 26%</div>
+<span class="ch k-special" style="margin:4px 0 0;padding:2px 6px;font-size:11px"><b>◆</b> value +8</span>      </td>
+</tr></table>
+</td></tr>
+<tr><td class="sec in" style="padding-top:14px;line-height:1.6;">This is a genuinely competitive Championship mid-table clash with meaningful absences on both sides and a public split that reflects the difficulty of the call. Wrexham at home have been a formidable unit — W5 D3 L2 this season, with Nathan Broadhead returning from injury and Kieffer Moore&#39;s physical presence providing a consistent aerial and hold-up threat. The Racecourse Ground, in its first Championship season in decades, has become a genuine home fortress against mid-table opposition.</td></tr>
+<tr><td style="padding:0 16px 10px;"><div class="lb">Why</div><div class="li"><b style="color:#1F7548;">▸</b> Wrexham home record W5 D3 L2 — solid base despite being a Championship newcomer</div><div class="li"><b style="color:#1F7548;">▸</b> Wrexham missing Windass, Smith, O&#39;Hare — three attacking players removed from first-team picture</div></td></tr>
+<tr><td style="padding:0 16px 16px;"><div class="lb">Risks</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [2]: QPR W3 D4 L3 away; season xGF 0.94 on the road; weakened squad; Wrexham strong at home</div><div class="li"><b style="color:#8C5A10;">◆</b> Wrexham&#39;s three attacking absences lower their ceiling — inflates draw probability significantly</div></td></tr>
+</table>
+</td></tr>
+<tr><td class="px" style="padding-bottom:28px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="card">
+<tr><td style="padding:14px 16px 4px;">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="34"><div class="gn d">11</div></td>
+<td class="s m" style="padding-left:12px;"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/comp_efl-league-one.png" width="16" height="16" alt="" class="lg">League One, Saturday 16:00</td>
+<td align="right"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b28">2</td></tr></table></td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:8px 16px 12px;">
+<table cellpadding="0" cellspacing="0" width="100%">
+<tr><td width="38%" valign="bottom"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/leyton-orient.png" width="30" height="30" alt="" class="hb"></td><td width="24%"></td><td width="38%" valign="bottom" align="right"></td></tr>
+<tr><td valign="bottom" class="tn d">Leyton Orient</td><td valign="bottom" align="center" class="d m vs">v</td><td valign="bottom" align="right" class="tn d">Notts County</td></tr>
+<tr><td valign="top" style="padding-top:8px;"><span class="ch k-positive"><b>▲</b> Up-form</span></td><td></td><td valign="top" align="right" style="padding-top:8px;"><span class="ch cha k-positive"><b>▲</b> Up-form</span><span class="ch cha k-caution"><b>⚡</b> 3 days rest</span></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec" style="padding:0 16px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="s" style="line-height:1.4;">
+<tr><td width="38%" class="gv"><b class="ll">L</b><b class="ld">D</b><b class="lw">W</b><b class="lw">W</b><b class="lw">W</b></td><td width="24%" class="gk">Form</td><td width="38%" class="gv gr"><b class="lw">W</b><b class="lw">W</b><b class="lw">W</b><b class="ld">D</b><b class="ld">D</b></td></tr><tr><td class="gv bt">W5 D0 L4, 16–12</td><td class="gk bt">Venue record</td><td class="gv gr bt">W2 D4 L2, 10–9</td></tr><tr><td class="gv bt">1.72 / 1.52</td><td class="gk bt">xG last 5</td><td class="gv gr bt">1.27 / 0.63</td></tr><tr><td class="gv bt">No data</td><td class="gk bt">Missing</td><td class="gv gr bt">No data</td></tr>      <tr><td class="gv bt"><b class="ll">L</b><b class="ll">L</b><b class="lw">W</b><b class="lw">W</b><b class="ll">L</b></td><td class="gk bt">Last 5 meetings<br><span style="font-weight:400">2015–2017</span></td><td class="gv gr bt"><b class="lw">W</b><b class="lw">W</b><b class="ll">L</b><b class="ll">L</b><b class="lw">W</b></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec in">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="38%" valign="top" align="left" style="text-align:left;">
+<span class="ol d o1">1</span>
+<div class="on d">2.25</div>
+<div class="op">Odds 42%<br>Public 49%</div>
+</td>
+<td width="24%" valign="top" align="center" style="text-align:center;">
+<span class="ol d oX">X</span>
+<div class="on d">3.35</div>
+<div class="op">Odds 28%<br>Public 27%</div>
+</td>
+<td width="38%" valign="top" align="right" style="text-align:right;">
+<span class="ol d o2">2</span>
+<div class="on d">3.10</div>
+<div class="op">Odds 30%<br>Public 24%</div>
+<span class="ch k-special" style="margin:4px 0 0;padding:2px 6px;font-size:11px"><b>◆</b> value +6</span>      </td>
+</tr></table>
+</td></tr>
+<tr><td class="sec in" style="padding-top:14px;line-height:1.6;">Injury data is unavailable for both sides from structured sources, which forces a heavier reliance on form, market signals and the confirmed absence of Cal Roberts for Notts County — a winger out for the season with a knee injury confirmed by BBC Sport. The analytical picture is one of genuine competition between two UP-FORM sides, complicated by Notts County&#39;s fatigue flag (3 days rest, three games in 14 days).</td></tr>
+<tr><td style="padding:0 16px 10px;"><div class="lb">Why</div><div class="li"><b style="color:#1F7548;">▸</b> Leyton Orient UP-FORM with strong home record W5 D0 L4</div><div class="li"><b style="color:#1F7548;">▸</b> Notts County FATIGUE: 3 days rest, midweek FA Cup trip to Guiseley</div></td></tr>
+<tr><td style="padding:0 16px 16px;"><div class="lb">Risks</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [2]: Notts County W2 D4 L2 away; FATIGUE from midweek cup; Roberts confirmed out</div><div class="li"><b style="color:#8C5A10;">◆</b> NO INJURY DATA for Leyton Orient — squad fitness status genuinely unknown, cannot assume full availability</div></td></tr>
+</table>
+</td></tr>
+<tr><td class="px" style="padding-bottom:28px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="card">
+<tr><td style="padding:14px 16px 4px;">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="34"><div class="gn d">12</div></td>
+<td class="s m" style="padding-left:12px;"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/comp_efl-league-one.png" width="16" height="16" alt="" class="lg">League One, Saturday 16:00</td>
+<td align="right"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b28">1</td><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">2</td></tr></table></td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:8px 16px 12px;">
+<table cellpadding="0" cellspacing="0" width="100%">
+<tr><td width="38%" valign="bottom"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/reading.png" width="30" height="30" alt="" class="hb"></td><td width="24%"></td><td width="38%" valign="bottom" align="right"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/leicester.png" width="30" height="30" alt="" class="ab"></td></tr>
+<tr><td valign="bottom" class="tn d">Reading</td><td valign="bottom" align="center" class="d m vs">v</td><td valign="bottom" align="right" class="tn d">Leicester</td></tr>
+<tr><td valign="top" style="padding-top:8px;"></td><td></td><td valign="top" align="right" style="padding-top:8px;"><span class="ch cha k-positive"><b>▲</b> Up-form</span></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec" style="padding:0 16px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="s" style="line-height:1.4;">
+<tr><td width="38%" class="gv"><b class="lw">W</b><b class="lw">W</b><b class="ll">L</b><b class="lw">W</b><b class="ll">L</b></td><td width="24%" class="gk">Form</td><td width="38%" class="gv gr"><b class="lw">W</b><b class="lw">W</b><b class="ll">L</b><b class="lw">W</b><b class="ld">D</b></td></tr><tr><td class="gv bt">W5 D1 L3, 18–10</td><td class="gk bt">Venue record</td><td class="gv gr bt">W3 D4 L2, 13–11</td></tr><tr><td class="gv bt">2.43 / 1.13</td><td class="gk bt">xG last 5</td><td class="gv gr bt">1.86 / 1.27</td></tr><tr><td class="gv bt">No data</td><td class="gk bt">Missing</td><td class="gv gr bt">No data</td></tr>      <tr><td class="gv bt"><b class="ld">D</b><b class="ll">L</b><b class="lw">W</b><b class="lw">W</b><b class="lw">W</b></td><td class="gk bt">Last 5 meetings<br><span style="font-weight:400">2011–2014</span></td><td class="gv gr bt"><b class="ld">D</b><b class="lw">W</b><b class="ll">L</b><b class="ll">L</b><b class="ll">L</b></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec in">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="38%" valign="top" align="left" style="text-align:left;">
+<span class="ol d o1">1</span>
+<div class="on d">2.32</div>
+<div class="op">Odds 40%<br>Public 41%</div>
+</td>
+<td width="24%" valign="top" align="center" style="text-align:center;">
+<span class="ol d oX">X</span>
+<div class="on d">3.70</div>
+<div class="op">Odds 25%<br>Public 25%</div>
+</td>
+<td width="38%" valign="top" align="right" style="text-align:right;">
+<span class="ol d o2">2</span>
+<div class="on d">2.75</div>
+<div class="op">Odds 34%<br>Public 34%</div>
+</td>
+</tr></table>
+</td></tr>
+<tr><td class="sec in" style="padding-top:14px;line-height:1.6;">The analytical signal that dominates this fixture is Leicester&#39;s extraordinary xG underperformance over the past five games. They have generated 1.86 xGF per game — the highest creative output of any team in the League One section of this coupon — but converted only 1.0 actual goal per game, an underperformance of -0.86. That is a correction waiting to happen. Their season averages (1.76 xGF, 1.26 xGA per game) identify a team that generates quality chances consistently but has been let down by finishing, goalkeeper heroics or bad luck in front of goal.</td></tr>
+<tr><td style="padding:0 16px 10px;"><div class="lb">Why</div><div class="li"><b style="color:#1F7548;">▸</b> Leicester xG underperformance of -0.86 over last five games — the strongest regression signal in League One section</div><div class="li"><b style="color:#1F7548;">▸</b> Leicester season xGF of 1.76/game — highest creative output in this section of the coupon</div></td></tr>
+<tr><td style="padding:0 16px 16px;"><div class="lb">Risks</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [1]: Reading home record W5 D1 L3 is inconsistent; Leicester&#39;s xG regression means they should outscore their recent output; home advantage alone is insufficient</div><div class="li"><b style="color:#8C5A10;">◆</b> NO INJURY DATA for either side — squad fitness completely unknown, genuine wildcard</div></td></tr>
+</table>
+</td></tr>
+<tr><td class="px" style="padding-bottom:28px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="card">
+<tr><td style="padding:14px 16px 4px;">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="34"><div class="gn d">13</div></td>
+<td class="s m" style="padding-left:12px;"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/comp_efl-league-one.png" width="16" height="16" alt="" class="lg">League One, Saturday 16:00</td>
+<td align="right"><table cellpadding="0" cellspacing="4" class="bxt"><tr><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">1</td><td class="bx b28 bo" style="background:#005F73;color:#FFFFFF">X</td><td class="bx b28">2</td></tr></table></td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:8px 16px 12px;">
+<table cellpadding="0" cellspacing="0" width="100%">
+<tr><td width="38%" valign="bottom"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/wigan.png" width="30" height="30" alt="" class="hb"></td><td width="24%"></td><td width="38%" valign="bottom" align="right"><img src="https://trldrgn.github.io/stryktipset-newsletter/static/badges/peterborough.png" width="30" height="30" alt="" class="ab"></td></tr>
+<tr><td valign="bottom" class="tn d">Wigan</td><td valign="bottom" align="center" class="d m vs">v</td><td valign="bottom" align="right" class="tn d">Peterborough</td></tr>
+<tr><td valign="top" style="padding-top:8px;"><span class="ch k-positive"><b>▲</b> Up-form</span></td><td></td><td valign="top" align="right" style="padding-top:8px;"><span class="ch cha k-caution"><b>▼</b> Down-form</span><span class="ch cha k-caution"><b>⚡</b> 3 days rest</span></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec" style="padding:0 16px;">
+<table cellpadding="0" cellspacing="0" width="100%" class="s" style="line-height:1.4;">
+<tr><td width="38%" class="gv"><b class="lw">W</b><b class="lw">W</b><b class="ld">D</b><b class="ld">D</b><b class="lw">W</b></td><td width="24%" class="gk">Form</td><td width="38%" class="gv gr"><b class="ll">L</b><b class="ld">D</b><b class="ld">D</b><b class="ll">L</b><b class="ll">L</b></td></tr><tr><td class="gv bt">W4 D2 L3, 10–12</td><td class="gk bt">Venue record</td><td class="gv gr bt">W2 D2 L5, 9–16</td></tr><tr><td class="gv bt">1.16 / 1.88</td><td class="gk bt">xG last 5</td><td class="gv gr bt">1.23 / 1.56</td></tr><tr><td class="gv bt">No data</td><td class="gk bt">Missing</td><td class="gv gr bt">No data</td></tr>      <tr><td class="gv bt"><b class="ll">L</b><b class="lw">W</b><b class="ll">L</b><b class="lw">W</b><b class="lw">W</b></td><td class="gk bt">Last 5 meetings<br><span style="font-weight:400">2024–2026</span></td><td class="gv gr bt"><b class="lw">W</b><b class="ll">L</b><b class="lw">W</b><b class="ll">L</b><b class="ll">L</b></td></tr>
+</table>
+</td></tr>
+<tr><td class="sec in">
+<table cellpadding="0" cellspacing="0" width="100%"><tr>
+<td width="38%" valign="top" align="left" style="text-align:left;">
+<span class="ol d o1">1</span>
+<div class="on d">2.20</div>
+<div class="op">Odds 43%<br>Public 55%</div>
+</td>
+<td width="24%" valign="top" align="center" style="text-align:center;">
+<span class="ol d oX">X</span>
+<div class="on d">3.70</div>
+<div class="op">Odds 25%<br>Public 28%</div>
+</td>
+<td width="38%" valign="top" align="right" style="text-align:right;">
+<span class="ol d o2">2</span>
+<div class="on d">2.95</div>
+<div class="op">Odds 32%<br>Public 17%</div>
+<span class="ch k-special" style="margin:4px 0 0;padding:2px 6px;font-size:11px"><b>◆</b> value +15</span>      </td>
+</tr></table>
+</td></tr>
+<tr><td class="sec in" style="padding-top:14px;line-height:1.6;">Three factors converge in Wigan&#39;s favour for this League One fixture: an UP-FORM tag following three wins from five (including an impressive 3-1 at Luton), a home record of W4 D2 L3 that shows genuine reliability at the DW Stadium, and the opposition carrying a DOWN-FORM flag combined with a FATIGUE warning after playing three days ago. Peterborough have lost four of their last five competitive fixtures — 1-4 to Notts County at home, 1-2 to Leyton Orient, 1-2 to Cambridge — and their away record of W2 D2 L5 identifies a team that struggles to take points on the road.</td></tr>
+<tr><td style="padding:0 16px 10px;"><div class="lb">Why</div><div class="li"><b style="color:#1F7548;">▸</b> Peterborough DOWN-FORM (1 win from last 5) and FATIGUE (3d rest, 3 games in 14 days)</div><div class="li"><b style="color:#1F7548;">▸</b> Peterborough away record W2 D2 L5 — struggling consistently on the road</div></td></tr>
+<tr><td style="padding:0 16px 16px;"><div class="lb">Risks</div><div class="li"><b style="color:#8C5A10;">◆</b> DROPPED [2]: Peterborough W2 D2 L5 away; DOWN-FORM; FATIGUE from midweek action</div><div class="li"><b style="color:#8C5A10;">◆</b> Wigan xG overperformance (+0.64) suggests they may not score as freely if regression arrives — inflates draw</div></td></tr>
+</table>
+</td></tr>
+<tr><td class="px h"><div class="d">Last week&#39;s coupon</div><div class="s m" style="margin-top:4px;">Draw 4983, our picks against the results.</div></td></tr>
+<tr><td class="px">
+<table cellpadding="0" cellspacing="0" width="100%" class="grid">
+<tr><td width="26" class="cr cn d">1</td><td class="cr">Manchester City – Chelsea</td><td width="96" class="cr ce d">1 <span class="m">→</span> <span style="color:#B5302E">X ✗</span></td></tr>
+<tr><td width="26" class="cr cn d">2</td><td class="cr">Liverpool – Leeds</td><td width="96" class="cr ce d">1X2 <span class="m">→</span> <span style="color:#1F7548">X ✓</span></td></tr>
+<tr><td width="26" class="cr cn d">3</td><td class="cr">Ipswich – Newcastle</td><td width="96" class="cr ce d">2X <span class="m">→</span> <span style="color:#1F7548">2 ✓</span></td></tr>
+<tr><td width="26" class="cr cn d">4</td><td class="cr">Fulham – Brentford</td><td width="96" class="cr ce d">2X <span class="m">→</span> <span style="color:#1F7548">2 ✓</span></td></tr>
+<tr><td width="26" class="cr cn d">5</td><td class="cr">Blackburn – Derby</td><td width="96" class="cr ce d">1X <span class="m">→</span> <span style="color:#B5302E">2 ✗</span></td></tr>
+<tr><td width="26" class="cr cn d">6</td><td class="cr">Cardiff – Southampton</td><td width="96" class="cr ce d">2 <span class="m">→</span> <span style="color:#B5302E">1 ✗</span></td></tr>
+<tr><td width="26" class="cr cn d">7</td><td class="cr">Charlton – Swansea</td><td width="96" class="cr ce d">1X <span class="m">→</span> <span style="color:#1F7548">X ✓</span></td></tr>
+<tr><td width="26" class="cr cn d">8</td><td class="cr">Portsmouth – Birmingham</td><td width="96" class="cr ce d">2X <span class="m">→</span> <span style="color:#1F7548">2 ✓</span></td></tr>
+<tr><td width="26" class="cr cn d">9</td><td class="cr">Sheffield U – Burnley</td><td width="96" class="cr ce d">1X <span class="m">→</span> <span style="color:#1F7548">1 ✓</span></td></tr>
+<tr><td width="26" class="cr cn d">10</td><td class="cr">West Ham – Bristol City</td><td width="96" class="cr ce d">1 <span class="m">→</span> <span style="color:#1F7548">1 ✓</span></td></tr>
+<tr><td width="26" class="cr cn d">11</td><td class="cr">Wolverhampton – Millwall</td><td width="96" class="cr ce d">1 <span class="m">→</span> <span style="color:#B5302E">X ✗</span></td></tr>
+<tr><td width="26" class="cr cn d">12</td><td class="cr">Milton Keynes Dons – Cambridge</td><td width="96" class="cr ce d">1X <span class="m">→</span> <span style="color:#1F7548">1 ✓</span></td></tr>
+<tr><td width="26" class="cr cn d" style="border-bottom:0">13</td><td class="cr" style="border-bottom:0">Notts County – Plymouth</td><td width="96" class="cr ce d" style="border-bottom:0">1X <span class="m">→</span> <span style="color:#1F7548">1 ✓</span></td></tr>
+</table>
+</td></tr>
+<tr><td class="px xs m" style="padding-top:32px;padding-bottom:40px;line-height:1.6;">
+Generated 18 Dec 2026, 22:03 for draw 4984. Data: Svenska Spel, FotMob, Fantasy Premier League, football-data.co.uk.<br>
+&copy; 2026 Stryktipset Newsletter
+</td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>
